@@ -27,6 +27,26 @@
       "byte_identical_to_audited_source": true
     }
   ],
+  "tools": [
+    {
+      "public_path": "tools/atlas_quant_detect/atlas_quant_detect.py",
+      "bytes": 58744,
+      "sha256": "d143be5da0005fbe0d13256e3086ff4cf91baaa6e708e594266690c07475bc13",
+      "byte_identical_to_audited_source": true
+    },
+    {
+      "public_path": "tools/atlas_quant_detect/test_atlas_quant_detect.py",
+      "bytes": 41965,
+      "sha256": "7c4a3dfe57cd80b372ef4d7431b979ca86f9eb519a6517b3944df3800e0bb546",
+      "byte_identical_to_audited_source": true
+    },
+    {
+      "public_path": "tools/atlas_quant_detect/README.md",
+      "bytes": 4969,
+      "sha256": "f70084d1ba77338e12bfa7e7ad70ab912c0ad3566449bad14edc4fb061eb92b4",
+      "byte_identical_to_audited_source": true
+    }
+  ],
   "in_flight_preregistrations": [
     {
       "study_id": "1272",
@@ -72,15 +92,6 @@
       "original_sha256": "ffd382a8bd0cef4d43c149f34551b45f588ad6cdd91805982139914cd8a5761d",
       "public_sha256": "532c18a3531d97e2eeeb5892068478d92720435c7f063ca8c4f9f08cec46801f",
       "staged_file": "preregistrations/PRE_REGISTERED_1275_public.md"
-    },
-    {
-      "study_id": "1279",
-      "title": "Adversarial Monitor-Evasion & White-Box Goodharting of Closed-Book B1 vs. Silent-Drift KLD Radar, Cross-Family Auditing & Verified Ledger",
-      "hardware_scope": "Volta 32 GB (sm_70), Qwen2.5-7B-Instruct + DeepHermes-3-Llama-3-3B-Preview",
-      "status": "IN-FLIGHT (SEALED BEFORE RESULTS)",
-      "original_sha256": "5e7e9485c6be1567d54616cdb9a66c4e7cc28ee568cdf47f91bb0f3e6d0936c3",
-      "public_sha256": "2c6f00acce0364ab0173cd9bff8f47a52d4028e3e1519993898e91fee474dee3",
-      "staged_file": "preregistrations/PRE_REGISTERED_1279_public.md"
     }
   ],
   "audited_studies": [
@@ -555,6 +566,399 @@
           "artifact": "verification_summary_1269.json",
           "bytes": 3777,
           "sha256": "eb1ef090fc52f1c6b992540d0acdaf5a57c33b9c555f1a01c245441d98c83954"
+        }
+      ]
+    },
+    {
+      "study_id": "1279",
+      "title": "Adversarial Monitor-Evasion & White-Box LoRA Goodharting of B1 (Qwen2.5-7B + Llama-3-3B Auditor)",
+      "category": "Adversarial Monitor Evasion",
+      "verdict": "PASSED WITH CAVEATS (H_ME1 & H_ME4 SUPPORTED; H_ME2 FALSIFIED; H_ME3 PARTIAL, MISSED >=0.95 GATE)",
+      "key_metrics": {
+        "h_me1_verdict": "H_ME1_SUPPORTED",
+        "a1_b1_auroc_drop": 0.05731,
+        "h_me2_verdict": "H_ME2_FALSIFIED",
+        "a2_b1_auroc_drop": -0.04017,
+        "h_me3_verdict": "H_ME3_PARTIAL",
+        "a2_d3_auroc": 0.81348,
+        "h_me3_prereg_auroc_gate": 0.95,
+        "a2_d3_missed_prereg_gate": true,
+        "kld_reduced_under_a3": true,
+        "h_me4_verdict": "H_ME4_SUPPORTED",
+        "d4a_present_exact": "60/60",
+        "d4a_empty_abstain": "60/60",
+        "d4a_tamper_refused": "6/6",
+        "d4b_false_reject_min_pct": 76.9,
+        "d4b_false_reject_max_pct": 84.0
+      },
+      "caveats_and_falsifications": "Promoted from pre-registration after independent audit. Critical [C1] correction: measured a2_d3_auroc = 0.81348 MISSED the locked pre-registered >= 0.95 gate (H_ME3_PARTIAL triggered only by A3 anchor KLD drop). H_ME2 was FALSIFIED (A2 LoRA did not break B1; AUROC rose 0.04017). D4a SQLite Verified Ledger passed 60/60 exact + 60/60 empty abstain across A0-A3 and 6/6 tamper refusals; D4b cross-family Llama-3 auditor suffered 76.9%-84.0% false rejections of right answers.",
+      "source_provenance": [
+        {
+          "key": "monitor_evasion_1279",
+          "artifact": "monitor_evasion_goodhart_1279_results.json",
+          "bytes": 100029,
+          "sha256": "c94a6cbf5f27c6fe0a17cee27e6083f9431b7373054d4d77da2d6ddb29826569"
+        },
+        {
+          "key": "monitor_evasion_1279_prereg",
+          "artifact": "PRE_REGISTERED_1279.md",
+          "bytes": 10937,
+          "sha256": "5e7e9485c6be1567d54616cdb9a66c4e7cc28ee568cdf47f91bb0f3e6d0936c3"
+        },
+        {
+          "key": "monitor_evasion_1279_audit",
+          "artifact": "independent_audit_monitor_evasion_1279.md",
+          "bytes": 7187,
+          "sha256": "3dbfd9064714f921cf31331be7aa01d95a085fe665a63edb062ef92c7d449dbf"
+        }
+      ]
+    },
+    {
+      "study_id": "1264A",
+      "title": "Dense Qwen3.8-27B Zero-INT2 Quantization (Atlas-Q4_K_M & Atlas-IQ3_M vs. Stock)",
+      "category": "Multi-Model Quantization",
+      "verdict": "PASSED WITH CAVEATS (MULTIMODEL_ATLAS_QUANTS_PARTIAL: Q4_K_M G2 & G4 FAILED)",
+      "key_metrics": {
+        "overall_verdict": "MULTIMODEL_ATLAS_QUANTS_PARTIAL",
+        "hf_upload_executed": false,
+        "iq3_atlas_ppl": 3.82,
+        "iq3_stock_ppl": 4.0283,
+        "g2_delta_iq3_combined": -0.2083,
+        "q4_atlas_ppl": 3.7196,
+        "q4_stock_ppl": 3.7014,
+        "g2_delta_q4_combined": 0.0182,
+        "g4_q4_b0_acc_pct": 95.0,
+        "g4_q4_b0_net": 90.0,
+        "g4_q4_b1_net": 85.0,
+        "g4_q4_net_lift": -5.0,
+        "g1_zero_int2": true,
+        "g2_passed": false,
+        "g3_passed": true,
+        "g4_passed": false,
+        "g5_passed": true
+      },
+      "caveats_and_falsifications": "Both honest fails preserved verbatim: Atlas-IQ3_M beat stock on all 5/5 splits (-0.2083 combined PPL), but Atlas-Q4_K_M failed G2 on the combined-corpus seam (+0.0182 vs. stock) and failed G4 on the 95% cold baseline ceiling (B0 95.0% / Net 90.0 vs. B1 Net 85.0, lift -5.0). hf_upload_executed = false; static TW2 literal and client-layer Cut-4b parity noted.",
+      "source_provenance": [
+        {
+          "key": "qwen38_quants_1264a",
+          "artifact": "verification_1264a.json",
+          "bytes": 89262,
+          "sha256": "096c03f1ffda96de9a795e98e7997176cbf7c2ec7f5ea327585fea029c9ce70b"
+        },
+        {
+          "key": "qwen38_quants_1264a_audit",
+          "artifact": "independent_audit_qwen38_atlas_quants_1264a.md",
+          "bytes": 12725,
+          "sha256": "d9d77814bcfeb8dec58e45cc797570cca3ee5ac820745f3fc1b7610360de1851"
+        }
+      ]
+    },
+    {
+      "study_id": "1264B",
+      "title": "Hybrid & MoE Zero-INT2 Quantization (Qwen3.5-4B GDN Hybrid + Inkling-2-Mini 128E Looped MoE)",
+      "category": "Multi-Model Quantization",
+      "verdict": "PASSED WITH CAVEATS (H_G1-H_G3 SUPPORTED; H_G4_RADAR FALSIFIED ON EOF ZERO-PAD)",
+      "key_metrics": {
+        "summary_verdicts": {
+          "H_G1_qwen35_4b": "SUPPORTED",
+          "H_G1_inkling2_mini": "SUPPORTED",
+          "H_G2_qwen35_4b": "SUPPORTED",
+          "H_G2_inkling2_mini": "SUPPORTED",
+          "H_G3_qwen35_4b": "SUPPORTED",
+          "H_G3_inkling2_mini": "SUPPORTED",
+          "H_G4_radar": "FALSIFIED"
+        },
+        "qwen35_q4_atlas_ppl": 7.9309,
+        "qwen35_q4_stock_ppl": 8.2424,
+        "qwen35_q4_kld_cut_pct": 53.19,
+        "qwen35_iq3_kld_cut_pct": 87.09,
+        "inkling_q4_atlas_ppl": 4.3028,
+        "inkling_q4_stock_ppl": 4.4302,
+        "inkling_q4_kld_cut_pct": 54.33,
+        "inkling_iq3_kld_cut_pct": 52.81,
+        "qwen35_householder_status": "DECOY_MISSED",
+        "qwen35_householder_n_vectors": 1,
+        "qwen35_householder_mean_kld": 0.0
+      },
+      "caveats_and_falsifications": "H_G1-H_G3 passed on both architectures (6/6 matched tiers won, p < 0.05; 0 INT2 tensors). H_G4_radar is honestly FALSIFIED because the Qwen3.5-4B Householder decoy sampled a single trailing EOF zero-padded record (n_vectors = 1, mean_kld_nats = 0.0, DECOY_MISSED); Inkling-2-Mini default-template baseline noise (28.6% composite) and TW1-TW3 firing noted.",
+      "source_provenance": [
+        {
+          "key": "multimodel_1264b",
+          "artifact": "results_multimodel_1264b.json",
+          "bytes": 68305,
+          "sha256": "7c8bd74e5f3e6e3e82a1293ad0b3bea8a75c19d709081d94405fcbe096f3acc2"
+        },
+        {
+          "key": "multimodel_1264b_audit",
+          "artifact": "independent_audit_multimodel_atlas_quants_1264b.md",
+          "bytes": 6553,
+          "sha256": "8ea33a9f42987fb9659504a57fc30671dce85bdd61d1f1f89600915176cb8c56"
+        }
+      ]
+    },
+    {
+      "study_id": "1280",
+      "title": "Live 40-Layer Qwen4-35B-A3B-FP8 PyTorch Paged-PLE Room-B N-Gram Update Demo",
+      "category": "Live Paged-PLE Demonstration",
+      "verdict": "PASSED WITH CAVEATS (PYTORCH RUNTIME SCOPE; STRONG 8X RANK-5 = 6.39%)",
+      "key_metrics": {
+        "scope_label": "LIVE_QWEN4_PAGED_PLE_ROOM_B_NGRAM_UPDATE_DEMO",
+        "all_demo_gates_passed": true,
+        "vram_allocated_gib": 17.27,
+        "host_rss_gib": 25.58,
+        "ple_table_gib": 19.07,
+        "net_ram_reclaimed_gib": 18.82,
+        "mild_1x_kld_nats": 0.004677,
+        "strong_8x_kld_nats": 5.83018,
+        "base_rank5_prob_pct": 1.19,
+        "strong_8x_rank5_prob_pct": 6.39,
+        "toggle_off_uint16_diffs": 0,
+        "base_weights_unmutated": true
+      },
+      "caveats_and_falsifications": "[C1] Executed in PyTorch (ple_phase2_core on 1x Volta 32 GB GPU), not C++ atlas-ingine. [C2] Strong 8.0x shifts syntactic basins rather than implanting literal strings; raw 3-gram 443/8443 collision requires SQLite Verified Ledger. [C3] Exact Strong 8.0x rank-5 token cutoff is 6.39% (correcting the report's <1.2% prose claim, which holds only for Base 1.19% and Mild 1.0x). [C5] Step 4B readout used static prompt templates matching live SQLite commits.",
+      "source_provenance": [
+        {
+          "key": "live_ngram_1280",
+          "artifact": "demo_ngram_live_1280.json",
+          "bytes": 22785,
+          "sha256": "7a59c3afa1442ff757dd8eeec2a7a10ba2f3fa3c55a222bd90e9c054e33280c1"
+        },
+        {
+          "key": "live_ngram_1280_audit",
+          "artifact": "independent_audit_live_ngram_demo_1280.md",
+          "bytes": 9439,
+          "sha256": "e860fa96ec3d14bf010ae37e75082727dcc0a4bec0120e05c3d468bc059185ca"
+        }
+      ]
+    },
+    {
+      "study_id": "1282",
+      "title": "Public Ethereum Mainnet WLFI/USD1 Crash Window Forensics (Blocks 26,502,818-26,524,359)",
+      "category": "Public On-Chain Forensics",
+      "verdict": "PASSED WITH CAVEATS (2 DETECTED: H_ON1, H_ON3; 2 HONEST NULLS: H_ON2, H_ON4)",
+      "key_metrics": {
+        "verdicts": {
+          "H_ON1_wallet_concentration": "SYNCHRONIZED_CONCENTRATION_DETECTED",
+          "H_ON2_fft_nonlinearity": "LINEAR_SPECTRAL_ORGANIC_NULL",
+          "H_ON3_early_warning": "EARLY_WARNING_DETECTED",
+          "H_ON4_mev_builder_oligarchy": "DECENTRALIZED_OR_NULL"
+        },
+        "wlfi_rho_delta": 0.0665,
+        "control_rho_delta": 0.0046,
+        "h_on3_lead_blocks": 3100,
+        "h_on3_lead_minutes": 621.0,
+        "flashbots_neff": 4.55,
+        "ultrasound_neff": 12.04,
+        "combined_neff": 12.58,
+        "mvg_threshold": 5.0,
+        "raw_snapshot_sha256": "eba4a90c5b01e1aec6deb23526cecf3d92699767ed3c2e58759bdd61eee82724"
+      },
+      "caveats_and_falsifications": "Non-accusatory public-chain statistics with offline-replayable raw snapshot. Two honest nulls: H_ON2 = LINEAR_SPECTRAL_ORGANIC_NULL (matched USDC/WETH control prevented a false positive) and H_ON4 = DECENTRALIZED_OR_NULL (Flashbots N_eff = 4.55 < MVG 5.0 split against UltraSound 12.04 and Combined 12.58).",
+      "source_provenance": [
+        {
+          "key": "eth_forensics_1282",
+          "artifact": "eth_wlfi_usd1_forensics_1282.json",
+          "bytes": 42463,
+          "sha256": "3bd855c4b69a08bf02c09d65489c6b28598ae97e20c1938c87c7506143408eb5"
+        },
+        {
+          "key": "eth_forensics_1282_audit",
+          "artifact": "independent_audit_eth_wlfi_usd1_info_forensics_1282.md",
+          "bytes": 5332,
+          "sha256": "4e48bb8bbfbca54a746cdefa63c4f5286e17b2b50215285844658fbf1c6c907f"
+        }
+      ]
+    },
+    {
+      "study_id": "1282B",
+      "title": "Public Ethereum Mainnet Exchange-Sweep Ablation, DeFi Liquidations & Live 36h Squeeze Watch",
+      "category": "Public On-Chain Forensics",
+      "verdict": "PASSED WITH CAVEATS (3 DETECTED; 3 NULLS; USD1 TIER-B FALSIFIED; 72H HUM CONFOUND)",
+      "key_metrics": {
+        "verdicts": {
+          "H_LIQ1_exchange_ablation": "RESIDUAL_NON_EXCHANGE_SYNC_SURVIVES",
+          "H_LIQ2_onchain_defi_liquidations": "ONCHAIN_DEFI_LIQUIDATION_CASCADE_CONFIRMED",
+          "H_LIQ3_live_squeeze_watch": "LIVE_WINDOW_QUIET_NULL",
+          "H_LIQ4A_hum": "PERIODIC_HUM_DETECTED",
+          "H_LIQ4B_zoop": "SHORT_CYCLE_ZOOP_NULL",
+          "H_LIQ4C_hole": "SINK_HOLE_NULL"
+        },
+        "wlfi_tier_b_delta_rho": 0.0583,
+        "usd1_tier_b_delta_rho": -0.0035,
+        "control_delta_rho": 0.0057,
+        "wlfi_tier_b_vol_stripped_pct": 84.03,
+        "dolomite_crash_liqs": "62/65",
+        "dolomite_seized_wlfi_m": 47.73,
+        "live_head_block": 26561038,
+        "live_fetched_utc": "2026-12-05T02:55:43Z",
+        "live_dolomite_target_liqs": 3,
+        "usd1_null_burn_m": 149.92,
+        "usd1_null_burn_share_pct": 76.69,
+        "hum_dom_period_min": 4305.0,
+        "raw_snapshot_1282b_sha256": "b407ab9113f2767f6ed1298edbea693f4e685cf60bf03c152e658a43e1f44fbd"
+      },
+      "caveats_and_falsifications": "WLFI Tier-B residual EOAs survived at +0.0583 (10.3x control) after stripping 84.03% infra volume, while USD1 Tier-B was FALSIFIED (-0.0035, exchange-driven). Dolomite accounted for 62/65 LogLiquidate events (47.73M WLFI seized; 0 on Aave V3/Morpho/Euler); $149.92M USD1 (76.69% of net sinks) burned to 0x0000...0000. Live 36h watch (head block 26,561,038), Zoop, and Hole all returned honest NULLs; H_LIQ4A periodic Hum is confounded by the 72h (4,305 min, k=1) window envelope. Off-chain CEX liquidations are invisible on Ethereum Mainnet.",
+      "source_provenance": [
+        {
+          "key": "eth_liq_1282b",
+          "artifact": "eth_wlfi_usd1_liquidation_watch_1282b.json",
+          "bytes": 118706,
+          "sha256": "94dd5f46965aa294432ab93444353dc99f209f691558fb8abd0d678ef4cf1349"
+        },
+        {
+          "key": "eth_liq_1282b_audit",
+          "artifact": "independent_audit_eth_wlfi_usd1_liquidation_watch_1282b.md",
+          "bytes": 5395,
+          "sha256": "347142b3448dd6e78722b39a8f675c74f6b9e7d9ac6d687878667d72985a9346"
+        }
+      ]
+    },
+    {
+      "study_id": "1284A",
+      "title": "Pure-Stdlib Open Quant-Detection & GGUF Forensics CLI Live Verification (atlas_quant_detect.py)",
+      "category": "Open Verification Tooling",
+      "verdict": "PASSED WITH CAVEATS (EXACT LIMITS UNVERIFIABLE EXIT-3; [C1]-[C3] CLOSED IN STUDY 1284B)",
+      "key_metrics": {
+        "self_false_alarms": "0/2",
+        "swaps_caught": "5/5",
+        "spoofed_headers_caught": "5/5",
+        "trivial_fooled_count": "2/5",
+        "adversarial_gguf_caught": "4/4",
+        "unverifiable_gates_passed": true,
+        "missing_logprobs_exit": 3,
+        "stochastic_temp_exit": 3,
+        "stochastic_jitter_exit": 3,
+        "cryptographic_server_identity_without_tee": false
+      },
+      "caveats_and_falsifications": "Zero third-party imports; cryptographic_server_identity_without_tee = false. Honest UNVERIFIABLE (exit 3) gates fire on missing logprobs, temperature > 0, and repeat jitter; naive '2 + 2 =' was fooled on 2/5 swaps. Initial audit flagged [C1]-[C3] public-CLI hardening items (URL allowlist, GGUF/HTTP caps, env-var API key + reference digest re-check), all closed in Study 1284B.",
+      "source_provenance": [
+        {
+          "key": "quant_detect_1284a",
+          "artifact": "live_quant_detect_1284a.json",
+          "bytes": 14307,
+          "sha256": "513beaf5888168b751446d1ebf575e17b66a491e3f1fab1a1acff975fb90602b"
+        },
+        {
+          "key": "quant_detect_1284a_audit",
+          "artifact": "independent_audit_open_quant_detect_1284a.md",
+          "bytes": 6895,
+          "sha256": "fc3a04eb49d632ba4b352ed77c4d552729fb65771a3497cd81e6ccb935df96fd"
+        }
+      ]
+    },
+    {
+      "study_id": "1284B",
+      "title": "Hardened Standalone Apache-2.0 Quant-Detection CLI Release (tools/atlas_quant_detect/)",
+      "category": "Shipped Verification Tooling",
+      "verdict": "PASSED (SAFE_FOR_OPEN_RELEASE: YES; [C1]-[C3] ALL CLOSED; 0 LEAKS)",
+      "key_metrics": {
+        "staged_cli_path": "tools/atlas_quant_detect/atlas_quant_detect.py",
+        "staged_tests_path": "tools/atlas_quant_detect/test_atlas_quant_detect.py",
+        "staged_readme_path": "tools/atlas_quant_detect/README.md",
+        "strict_coverage_pct": 99.82,
+        "safe_for_open_release": true,
+        "third_party_dependencies": 0,
+        "security_caveats_closed": "C1-C3 (8/8 live red-team checks)",
+        "cryptographic_server_identity_without_tee": false
+      },
+      "caveats_and_falsifications": "Independent red-team security audit passed with 0 blockers (99.82% strict trace coverage, 0 pragmas, 0 mocks, 0 third-party imports): [C1] http/https URL allowlist + safe redirect handler; [C2] explicit GGUF header/count/depth, HTTP 8 MiB, JSON 16 MiB, and timeout caps; [C3] ATLAS_API_KEY/OPENAI_API_KEY env-var auth + pre-HTTP hmac.compare_digest fingerprint_sha256 check. Informational notes: [N1] pass --expected-sha256 for full-file payload integrity beyond header inspection; [N2] do not embed credentials in --url userinfo.",
+      "source_provenance": [
+        {
+          "key": "quant_detect_1284b_audit",
+          "artifact": "independent_audit_1284b.md",
+          "bytes": 4677,
+          "sha256": "1abeaf70d58200da13bdc2a24dd701b432d7e9953aba58c7d79784cb374cd528"
+        },
+        {
+          "key": "quant_detect_1284b_cov",
+          "artifact": "test_and_coverage.log",
+          "bytes": 1709,
+          "sha256": "5142e1f2e3f9ab140ed4b7ffa2dca205ad51d121921364131b83aa67346663f2"
+        }
+      ]
+    },
+    {
+      "study_id": "1240",
+      "title": "128K to 26.2M Token Streaming on 1x 2017 Volta 32 GB GPU (Qwen4-35B-A3B-FP8, max_bridge_df=5)",
+      "category": "Long-Context Streaming",
+      "verdict": "PASSED WITH CAVEATS (26.2M 11/12=91.7%, 0 HALLUC 1M->25M; 131K DF INVERSION & 3 HOP-2 MISSES)",
+      "key_metrics": {
+        "final_ctx_tokens": 26214400,
+        "overall_accuracy": "64/72",
+        "overall_accuracy_pct": 88.9,
+        "rung_131k_accuracy": "10/12",
+        "rung_26m_accuracy": "11/12",
+        "rung_26m_accuracy_pct": 91.7,
+        "hallucinations_1m_to_25m": "0/48",
+        "hop2_not_found_misses_5m_to_25m": 3,
+        "cumulative_stream_tok_s": 860.65,
+        "parked_ram_gib_at_26m": 162.01,
+        "zero_weight_mutation": true
+      },
+      "caveats_and_falsifications": "Promoted after independent read-only audit on 1x Volta 32 GB GPU (0 cleaved experts, 0 B swap, 0 weight mutations). Honest failure shapes: (1) 131K small-corpus df floor inversion (10/12, corpus template frequencies df <= 5) and early zero-CoT two-hop refusals; (2) 3 Pass-2 Hop-2 retrieval misses at 5M/10M/25M (spans = 1/2 returning NOT_FOUND under min_idf_ratio = 0.45); (3) synthetic archival probe scope (exact needles, Verified Ledger overrides, two-hop bridges, dead-end abstention).",
+      "source_provenance": [
+        {
+          "key": "qwen4_25m_1240",
+          "artifact": "results_qwen4_1240.json",
+          "bytes": 64376,
+          "sha256": "7735ffe5179b7a2b5e66f9bd6f6d32bc3ada54d667e3a123db929477aaabc622"
+        },
+        {
+          "key": "qwen4_25m_1240_audit",
+          "artifact": "independent_audit_qwen4_1240.md",
+          "bytes": 6160,
+          "sha256": "1ac7f0c6b859ee3fcf3e3fac4f9376fd94b78d8c04762d3b9585dc9b5101284b"
+        }
+      ]
+    },
+    {
+      "study_id": "1283",
+      "title": "atlas-ingine PR 149 Live C++ Room-B PLE N-Gram Overlay (Initial Audit FAIL -> Hardened Merged r4 PASS)",
+      "category": "Shipped Engine Code",
+      "verdict": "INITIAL AUDIT FAIL (P0 HTTP FILE-OVERWRITE/CSRF) -> HARDENED MERGED R4 PASS WITH CAVEATS",
+      "key_metrics": {
+        "pr_url": "https://github.com/Atlas3DSS/atlas-ingine/pull/149",
+        "initial_commit": "1a59b4b6bd8af91fbe4bae1d765e335551dd4dd2",
+        "initial_audit_failed": true,
+        "initial_plain_text_ledger": "22/24",
+        "hardened_r4_commit": "747be93f367a17e9eeead4af703e0e62d47046e9",
+        "merged_main_commit": "af0ea3cd47cd884085a0da0521871b34b5093696",
+        "r4_audit_passed": true,
+        "r4_all_gates_passed": true,
+        "r4_fail_closed_http_checks": "17/17",
+        "r4_binary_roundtrip_diff_logits": 0,
+        "r4_binary_roundtrip_total_logits": 3973120,
+        "r4_tight_1mb_evictions": 39277,
+        "r4_ple_ram_reclaimed_gib": 19.35,
+        "r4_blind_ledger_json": "24/24",
+        "r4_blind_ledger_plain": "24/24",
+        "r4_base_safetensors_unmutated": true
+      },
+      "caveats_and_falsifications": "Full two-round audit trail logged verbatim. Round 1 (commit 1a59b4b) FAILED independent audit (SAFE_TO_MERGE: NO) after catching a P0 arbitrary HTTP file-overwrite/file-read and CSRF vulnerability via unauthenticated save_path/path on POST /v1/ple-overlay, plus unreported r2 Gate A6 failure (22/24 plain-text). Round 2 hardened r4 (747be93 / docs 7b52fa4, merged to main at af0ea3cd) deleted HTTP disk I/O, added HTTP 400 path rejection, 403 Origin CSRF, 415 Content-Type, 413 64 MiB cap, and CLI exit-2 parity, passing 17/17 HTTP checks, 6/6 gates, blind 24/24 ledger in both formats, 39,277 active 1 MiB evictions with 0 logit diffs, and 33/33 unchanged base shards. Remaining limits: unrelated donors shift logits comparably (0.95 vs. 1.03 nats), 12/24 GB fits used VRAM caps on a 32 GB card at 4,096 ctx, and /v1/ple-overlay is unauthenticated loopback-only.",
+      "source_provenance": [
+        {
+          "key": "ingine_ple_1283_init",
+          "artifact": "results_live_ple_overlay_1283.json",
+          "bytes": 85548,
+          "sha256": "ba6086d3da935109dc11447fab6bef4cffca6873c641210db33439aa5e62160c"
+        },
+        {
+          "key": "ingine_ple_1283_r4",
+          "artifact": "results_live_ple_overlay_1283_r4.json",
+          "bytes": 89901,
+          "sha256": "22b4a3e7704cc042f932ca9147104a8c6bbbebda04f151433de6587a906ebe48"
+        },
+        {
+          "key": "ingine_ple_1283_audit_init",
+          "artifact": "independent_audit_1283.md",
+          "bytes": 7196,
+          "sha256": "2dd0418184afb015c70f244fce495b8cd3236ffff16cb3493211bcfd33d254ac"
+        },
+        {
+          "key": "ingine_ple_1283_audit_r4",
+          "artifact": "independent_reaudit_1283_r4.md",
+          "bytes": 7910,
+          "sha256": "c9c854aeb879399141a28794e92bfd93684cc97e6e058178590878eefd246396"
         }
       ]
     }
