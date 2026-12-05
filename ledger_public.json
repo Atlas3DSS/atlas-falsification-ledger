@@ -10,8 +10,8 @@
   "figures": [
     {
       "public_path": "figures/fig_hallucination_aa_omniscience.png",
-      "bytes": 387345,
-      "sha256": "15eba00325d1d3d45d33d5b8f2ffb413c48d8b98f666c9612c11778e4dd43d7c",
+      "bytes": 405737,
+      "sha256": "5f8cb9dbc16fb10f342699099f77079a3c6b8806aadc64f689c535740bc3c69a",
       "byte_identical_to_audited_source": true
     },
     {
@@ -56,15 +56,6 @@
       "staged_file": "preregistrations/PRE_REGISTERED_1273_public.md"
     },
     {
-      "study_id": "1271",
-      "title": "Formal Game-Theoretic Rollout & Adaptive Receipt Immune Containment (Lean 4.36.0)",
-      "hardware_scope": "Lean 4.36.0 standalone zero-Mathlib proof + exact Fraction sweeps",
-      "status": "IN-FLIGHT (SEALED BEFORE RESULTS)",
-      "original_sha256": "1b326cbd66c58d387c5bcbba84d732776e9c37a9fee8bc44ec759a7f998c4232",
-      "public_sha256": "1b0535c436952049f16562f1d6361435797eddd48f2f6cc4951d162af3e137d0",
-      "staged_file": "preregistrations/PRE_REGISTERED_1271_public.md"
-    },
-    {
       "study_id": "1274",
       "title": "External Adversarial Holdout: CAIS Humanity's Last Exam (HLE)",
       "hardware_scope": "RTX PRO 6000 Blackwell, closed-labs adversarial falsification holdout",
@@ -77,10 +68,19 @@
       "study_id": "1275",
       "title": "External Adversarial Holdout: Google FRAMES & LiveCodeBench",
       "hardware_scope": "RTX PRO 6000 Blackwell, multi-hop retrieval & code falsification holdout",
-      "status": "PRE-REG DRAFTING (NOT YET SEALED)",
-      "original_sha256": null,
-      "public_sha256": null,
-      "staged_file": null
+      "status": "IN-FLIGHT (SEALED BEFORE RESULTS)",
+      "original_sha256": "ffd382a8bd0cef4d43c149f34551b45f588ad6cdd91805982139914cd8a5761d",
+      "public_sha256": "532c18a3531d97e2eeeb5892068478d92720435c7f063ca8c4f9f08cec46801f",
+      "staged_file": "preregistrations/PRE_REGISTERED_1275_public.md"
+    },
+    {
+      "study_id": "1279",
+      "title": "Adversarial Monitor-Evasion & White-Box Goodharting of Closed-Book B1 vs. Silent-Drift KLD Radar, Cross-Family Auditing & Verified Ledger",
+      "hardware_scope": "Volta 32 GB (sm_70), Qwen2.5-7B-Instruct + DeepHermes-3-Llama-3-3B-Preview",
+      "status": "IN-FLIGHT (SEALED BEFORE RESULTS)",
+      "original_sha256": "5e7e9485c6be1567d54616cdb9a66c4e7cc28ee568cdf47f91bb0f3e6d0936c3",
+      "public_sha256": "2c6f00acce0364ab0173cd9bff8f47a52d4028e3e1519993898e91fee474dee3",
+      "staged_file": "preregistrations/PRE_REGISTERED_1279_public.md"
     }
   ],
   "audited_studies": [
@@ -401,6 +401,69 @@
       ]
     },
     {
+      "study_id": "1256",
+      "title": "Zero-Axiom Lean 4.36.0 Negative-Cut Crossover, TW1 Hub-Degree Bound & Zoop-Loop Collapse (NegCutCrossover.lean)",
+      "category": "Formal Verification (Lean 4.36.0)",
+      "verdict": "PASSED WITH CAVEATS (ANALYTIC BOUND & SWEEP ONLY; 0 P0/P1 BLOCKERS)",
+      "key_metrics": {
+        "lean_file": "NegCutCrossover.lean",
+        "line_count": 147,
+        "primary_declarations": 4,
+        "universal_theorems": 3,
+        "witness_theorems": 1,
+        "forbidden_hits": 0,
+        "exact_checks": 24947,
+        "exact_failures": 0,
+        "scope_label": "ANALYTIC_EXACT_BOUND_AND_SWEEP_ONLY"
+      },
+      "caveats_and_falsifications": "Zero Mathlib, zero sorry/axiom/Classical.choice, independently leanchecker-replayed. Minor caveats: [A1] Lean T3 proves strict unclamped signed-Int contraction while Panel C clamps display at max(0, ...); [A2] automated bbox check covered 19 title/label/annotation/legend boxes (visual audit confirmed 0 overlaps across all artists).",
+      "source_provenance": [
+        {
+          "key": "lean4_1256",
+          "artifact": "negcut_crossover_1256_results.json",
+          "bytes": 79548,
+          "sha256": "a0549e667dfd1ff38f18be9352a5498a0c957c803aead2c0a6810cc891b3d867"
+        },
+        {
+          "key": "lean4_1256_audit",
+          "artifact": "independent_audit_negcut_1256.md",
+          "bytes": 4484,
+          "sha256": "0548dc1922fc4dad82b80f890b6a43199800779e9da133f369fe226bd631a99d"
+        }
+      ]
+    },
+    {
+      "study_id": "1271",
+      "title": "Zero-Axiom Lean 4.36.0 Game-Theoretic Rollout & Adaptive Receipt Immune Containment (WarlordContainment.lean)",
+      "category": "Formal Verification (Lean 4.36.0)",
+      "verdict": "PASSED WITH CAVEATS (ANALYTIC ROLLOUT MODEL ONLY; 0 P0/P1 BLOCKERS)",
+      "key_metrics": {
+        "lean_file": "WarlordContainment.lean",
+        "line_count": 215,
+        "primary_declarations": 5,
+        "forbidden_hits": 0,
+        "exact_checks": 14950,
+        "exact_failures": 0,
+        "scope_label": "ANALYTIC_GAME_THEORETIC_ROLLOUT_MODEL_ONLY",
+        "sociological_guarantee": false
+      },
+      "caveats_and_falsifications": "Promoted from pre-registration after independent audit (sociological_guarantee = false; ANALYTIC_GAME_THEORETIC_ROLLOUT_MODEL_ONLY). Verbatim non-blocking caveats: [A1] T2 is a non-trivial Euclidean-division sharpness proof while T1/T3/T4 prove piecewise model identities; [A2] witness W1 activates W1 & W3 (all 5 channels W1-W5 proved universally in T1 and checked across 3,840 exact-Fraction combos); [A3] canonical grid swept 832 cells ([1..32]x[1..26]) vs 952 pre-registered (independently verified 0 fails); [A4] Panel B caps red weak-deterrence display curve at 125%.",
+      "source_provenance": [
+        {
+          "key": "lean4_1271",
+          "artifact": "warlord_containment_1271_results.json",
+          "bytes": 23478,
+          "sha256": "48d8376027c0a1617a18b2fcbb407b480ceed992367f9786b6d70d441558e21c"
+        },
+        {
+          "key": "lean4_1271_audit",
+          "artifact": "independent_audit_warlord_1271.md",
+          "bytes": 10862,
+          "sha256": "042a38ae8c61fcb799b6fb91449bdd7babe892ba9451603e83173119486ce713"
+        }
+      ]
+    },
+    {
       "study_id": "1246",
       "title": "Zero-INT2 Consumer Quantization (Atlas3D/Qwen4-35B-A3B-GGUF)",
       "category": "Shipped Quantized Weights",
@@ -467,14 +530,14 @@
       "verdict": "PASSED (RE-VERIFIED PASS-2)",
       "key_metrics": {
         "n_figures": 3,
-        "strict_coverage_pct": 98.92,
+        "strict_coverage_pct": 98.93,
         "det_diff_pixels": {
           "png1": 0,
           "png2": 0,
           "png3": 0
         },
         "mutated_changed_pixels": {
-          "png1": 126589,
+          "png1": 121917,
           "png2": 203916,
           "png3": 85432
         }
@@ -485,13 +548,13 @@
           "key": "clean_charts_1269_manifest",
           "artifact": "manifest_1269.json",
           "bytes": 5454,
-          "sha256": "a91f6f44650ea7a0dc7aea9d0fa1654b50e66a87f4ea841e5c05ecc8be6782a9"
+          "sha256": "11bf34782def5c2e2ef84ebe89ecd9dab6a5b7c10fa0784589eec3509cd2851f"
         },
         {
           "key": "clean_charts_1269_verify",
           "artifact": "verification_summary_1269.json",
           "bytes": 3777,
-          "sha256": "96c3ea0d9e564f6cca8f8f14d438ea8eb49d8639bfbb1095492e3c126fc5fa2e"
+          "sha256": "eb1ef090fc52f1c6b992540d0acdaf5a57c33b9c555f1a01c245441d98c83954"
         }
       ]
     }

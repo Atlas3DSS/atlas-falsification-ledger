@@ -12,9 +12,9 @@ Global invariant: `certifies_zero_unknowns = false`.
 
 ## 1. Audited Visual Evidence (300-DPI, 100% JSON-Driven)
 
-All three standalone figures below are byte-identical copies of the audited Study 1269 release (`98.92%` strict zero-pragma coverage, `0` text/bar/line overlaps, `0` metadata leaks).
+All three standalone figures below are byte-identical copies of the audited Study 1269 release (`98.93%` strict zero-pragma coverage, `0` text/bar/line overlaps, `0` metadata leaks).
 
-### Hallucination Suppression (`Qwen4-35B`, AA-Omniscience)
+### Hallucination Suppression (`Qwen4-35B`, AA-Omniscience Hard Closed-Book Test)
 
 ![Stopping Hallucination on Qwen4-35B](figures/fig_hallucination_aa_omniscience.png)
 
@@ -38,9 +38,9 @@ Full SHA-256 digests (both unmodified original and public scrubbed copies) are p
 | `Study 1272` | Mega-Scale Closed-Book Hallucination Elimination & Verified Ledger (SimpleQA N=4,000 + AA-Omniscience N=300 on Atlas-Q4_K_M & Atlas-IQ3_M) | `IN-FLIGHT (SEALED BEFORE RESULTS)` | `d3d2c13042289c2a...` | `b116ad747a0df992...` | [`preregistrations/PRE_REGISTERED_1272_public.md`](preregistrations/PRE_REGISTERED_1272_public.md) |
 | `Study 1266` | Official SemiAnalysis AgentX + Full Information-Theoretic Hostile Falsification & Real-vs-Synthetic Gradient Hunt | `IN-FLIGHT (SEALED BEFORE RESULTS)` | `4e281b9a84c8a0c3...` | `7bb623a673467ebb...` | [`preregistrations/PRE_REGISTERED_1266_public.md`](preregistrations/PRE_REGISTERED_1266_public.md) |
 | `Study 1273` | Giant Dense Non-Qwen Counterfactual (Mistral-Medium-3.5-128B Q4_K_L vs IQ3_M, AA-Omniscience + SimpleQA) | `IN-FLIGHT (SEALED BEFORE RESULTS)` | `64eb90bb609a82e6...` | `66cf369e79ecbc62...` | [`preregistrations/PRE_REGISTERED_1273_public.md`](preregistrations/PRE_REGISTERED_1273_public.md) |
-| `Study 1271` | Formal Game-Theoretic Rollout & Adaptive Receipt Immune Containment (Lean 4.36.0) | `IN-FLIGHT (SEALED BEFORE RESULTS)` | `1b326cbd66c58d38...` | `1b0535c436952049...` | [`preregistrations/PRE_REGISTERED_1271_public.md`](preregistrations/PRE_REGISTERED_1271_public.md) |
 | `Study 1274` | External Adversarial Holdout: CAIS Humanity's Last Exam (HLE) | `IN-FLIGHT (SEALED BEFORE RESULTS)` | `3d1157e03aabd40e...` | `cd4faab81392e730...` | [`preregistrations/PRE_REGISTERED_1274_public.md`](preregistrations/PRE_REGISTERED_1274_public.md) |
-| `Study 1275` | External Adversarial Holdout: Google FRAMES & LiveCodeBench | `PRE-REG DRAFTING (NOT YET SEALED)` | Not yet sealed | Not yet sealed | Pending pre-registration seal |
+| `Study 1275` | External Adversarial Holdout: Google FRAMES & LiveCodeBench | `IN-FLIGHT (SEALED BEFORE RESULTS)` | `ffd382a8bd0cef4d...` | `532c18a3531d97e2...` | [`preregistrations/PRE_REGISTERED_1275_public.md`](preregistrations/PRE_REGISTERED_1275_public.md) |
+| `Study 1279` | Adversarial Monitor-Evasion & White-Box Goodharting of Closed-Book B1 vs. Silent-Drift KLD Radar, Cross-Family Auditing & Verified Ledger | `IN-FLIGHT (SEALED BEFORE RESULTS)` | `5e7e9485c6be1567...` | `2c6f00acce0364ab...` | [`preregistrations/PRE_REGISTERED_1279_public.md`](preregistrations/PRE_REGISTERED_1279_public.md) |
 
 ---
 
@@ -57,6 +57,8 @@ Full SHA-256 digests (both unmodified original and public scrubbed copies) are p
 | `Study 1249` | Double-blind cross-substrate signal check (CWRU bearing, MIT-BIH ECG, LLM Room B) | `ALL 5/5 FALSIFIED` | Bearing AUROC `1.000` (lift `+0.030`), ECG `0.547` (`+0.016`), LLM Room B `0.486` (`-0.015`) | All 5/5 cross-substrate gates (`G1`–`G5`) FALSIFIED under leave-load-out, patient-disjoint, and blind Room-B tests (`Cut-4b` passed). |
 | `Study 1254` | X Community Notes (`250,000` notes / `21,794,205` ratings) & Wikipedia governance | `MIXED (4 SUPPORTED; 3 FALSIFIED)` | `336,331` users, `13.67%` CRH; Wikipedia protection cut established revert rate `68.6% -> 22.8%` | `H1b` (correlated `N_eff` ceiling), `H2b` (`Cut-4a` sockpuppet resistance), and fixed Dunbar-150 threshold were FALSIFIED. |
 | `Study 1243 / 1251 / 1270` | Zero-axiom `Lean 4.36.0` bounds (`leanchecker` replayed, zero Mathlib) | `PASSED WITH CAVEATS` | `Study 1243`: `32` theorems + `7` witnesses (`4,380` checks); `Study 1251`: `4` + `1` (`18,576` checks); `Study 1270`: `5` decls / `205` LOC (`12,767` checks, `0` forbidden tokens) | Analytic model bounds only. `Study 1270` retrospective ledger (`N=187`): broad regex hit `139/187` via `'0 blockers'` collisions; strict auditor-hardened failure rates are `31/187` (status column) and `70/187` (`RE_STRICT_FAILURE`). |
+| `Study 1256` | Zero-axiom `Lean 4.36.0` negative-cut crossover, `TW1` hub bound & zoop-loop collapse (`NegCutCrossover.lean`) | `PASSED WITH CAVEATS` | `147` LOC, `4` decls (`3` theorems + `1` witness), `0` forbidden tokens, `24,947` exact-`Fraction` checks (`0` fails) | `ANALYTIC_EXACT_BOUND_AND_SWEEP_ONLY`. Minor notes: `[A1]` Lean `T3` proves unclamped signed-`Int` contraction while Panel C clamps display at `max(0, ...)`; `[A2]` bbox check scanned `19` label boxes (`0` visual overlaps). |
+| `Study 1271` | Zero-axiom `Lean 4.36.0` game-theoretic rollout & immune containment (`WarlordContainment.lean`, promoted from pre-reg) | `PASSED WITH CAVEATS` | `215` LOC, `5` decls (`4` theorems + `1` witness), `0` forbidden tokens, `14,950` exact-`Fraction` checks (`0` fails) | `ANALYTIC_GAME_THEORETIC_ROLLOUT_MODEL_ONLY` (`sociological_guarantee = false`). Caveats: `[A1]` `T2` is Euclidean sharpness while `T1`/`T3`/`T4` are piecewise model identities; `[A2]` `W1` activates `W1`&`W3` (`3,840` `T1` sweep checks); `[A3]` `832` vs `952` canonical cells (`0` fails on both); `[A4]` Panel B caps red curve at `125%`. |
 | `Study 1246` | Zero-INT2 consumer GGUFs (`Atlas3D/Qwen4-35B-A3B-GGUF`) | `PASSED (SHIPPED)` | Peak VRAM `55.2 GiB` (FP8) -> `22.6 GiB` (`Atlas-Q4_K_M`), `9.6 GiB` (`Atlas-IQ3_M`), `9.4 GiB` (`Atlas-Q3_K_M`); `37/37` HF files | `0` INT2 experts across all variants; 12 GB fit uses split PLE plus CPU offload verified on Volta 32 GB and capped 24 GB GPUs. |
 | `Study 1247` | `atlas-ingine` main integration (`PR 146`) | `PASSED WITH CAVEATS` | `298/298` rebuild, `0` touched-file warnings, `27/27 in 24.36s` live CTests | `0` code blockers; commit `45d9b5709531` verified cleanly. |
 
