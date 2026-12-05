@@ -1,0 +1,89 @@
+{
+  "notice": "Strictly local non-commercial research use only. Raw third-party archives are referenced read-only in <excluded-local-non-commercial-archive> without duplication and MUST NOT be redistributed in public code repositories.",
+  "raw_data_dir_relative_to_repo": "<excluded-local-non-commercial-archive>",
+  "pgp": {
+    "repo": "https://github.com/princetongenizalab/pgp-metadata",
+    "commit": "8fb7b2b86e09184b592ac50961161493c4eba713",
+    "datapackage_version": "1.2",
+    "citation_cff_version": "1.1",
+    "doi": "10.5281/zenodo.15839055",
+    "license": "CC-BY-NC-4.0 (https://creativecommons.org/licenses/by-nc/4.0/)",
+    "authors": [
+      "Marina Rustow",
+      "Rebecca Sutton Koeser",
+      "Rachel Richman",
+      "Ksenia Ryzhova",
+      "Amel Bensalim",
+      "Mohamed Abdellatif"
+    ],
+    "credit": "Marina Rustow, Rebecca Sutton Koeser, Rachel Richman, Ksenia Ryzhova, Amel Bensalim, and Mohamed Abdellatif (Princeton Geniza Lab, Princeton University; DOI: 10.5281/zenodo.15839055)",
+    "files": [
+      {
+        "source_path": "pgp_datapackage.json",
+        "local_file": "pgp_datapackage.json",
+        "bytes": 28065,
+        "sha256": "fa02350bf721a24a72a7288c46f0d825f78899a2d4944364d85b491ed4431cf3"
+      },
+      {
+        "source_path": "CITATION.cff",
+        "local_file": "pgp_CITATION.cff",
+        "bytes": 1413,
+        "sha256": "6f9097f456951419b787439742b3425a727a42f9c2299fb410ed3c4bcff62431"
+      },
+      {
+        "source_path": "data/documents.csv",
+        "local_file": "pgp_documents.csv",
+        "bytes": 27244676,
+        "sha256": "ec0b6ba51ef8425f510198f8b6b9357be921b643c1c3b45326ea185f3ee24262"
+      },
+      {
+        "source_path": "data/fragments.csv",
+        "local_file": "pgp_fragments.csv",
+        "bytes": 10614828,
+        "sha256": "d0a7c2597eee54c69621bd001b33434d15bb51acc379ea1ea707c5b256ccd79f"
+      },
+      {
+        "source_path": "data/people.csv",
+        "local_file": "pgp_people.csv",
+        "bytes": 506710,
+        "sha256": "9c70fb3717c26e332c6d06ea8ee5a87514f2b451ea2cf8c5b3dc15f6be0279b1"
+      },
+      {
+        "source_path": "data/places.csv",
+        "local_file": "pgp_places.csv",
+        "bytes": 86631,
+        "sha256": "4c75bb1b2d1e67e4108567de3757269ba083ff0b9cb79feea654913ec200f991"
+      }
+    ]
+  },
+  "cbdb": {
+    "hf_repo": "https://huggingface.co/datasets/cbdb/cbdb-sqlite",
+    "hf_commit": "67b8a3d0ed50821b4ceda952bc99c1ecf466886b",
+    "gh_meta_repo": "https://github.com/cbdb-project/cbdb_sqlite",
+    "gh_meta_commit": "b3403de25514c6fc690cc5915aee765f4080c60a",
+    "release": "cbdb_20261128.sqlite3",
+    "license": "CBDB Data Licensing Terms (https://cbdb.hsites.harvard.edu/cbdb-data-licensing-terms)",
+    "credit": "Fairbank Center for Chinese Studies (Harvard University), Institute of History and Philology (Academia Sinica), and Center for Research on Ancient Chinese History (Peking University)",
+    "zip_file": "cbdb_20261128.zip",
+    "zip_bytes": 139912275,
+    "zip_sha256": "5ffe6b8e3ff12d56da0bd3ebb358d6d1a6745545aa6373b77b6abbb072b0aeae",
+    "sqlite_sha256_verified_against_upstream": "5bb5c1c78732f4f5ae59095949a2d244dc0bb87b80b092b8df5247cc5ca88216"
+  },
+  "seshat_1300_readonly": [
+    {
+      "path": "<excluded-local-archive>/seshat_equinox_on_github_june9_2022_equinox2020_canondat.csv.gz",
+      "bytes": 279494,
+      "sha256": "c1ee0eb748d6e3c5424e6c0fa825b60ce7aadac0cc7f62c6c012729c1b02b2eb"
+    },
+    {
+      "path": "<excluded-local-archive>/seshat_equinox_on_github_june9_2022_polities.csv.gz",
+      "bytes": 8953,
+      "sha256": "651f1c08cd42e1c45161f97f9b367bf04ef0c6a1151e0a9783b4c8114da6aa71"
+    },
+    {
+      "path": "<excluded-local-archive>/seshat_equinox_on_github_june9_2022_variables.csv.gz",
+      "bytes": 3097,
+      "sha256": "dfd07194ee3e57c0e54cdfc3dadb97f388522340950bcc1c84fcdfeee1999472"
+    }
+  ]
+}
