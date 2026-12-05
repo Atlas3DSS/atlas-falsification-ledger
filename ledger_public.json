@@ -1,0 +1,499 @@
+{
+  "schema_version": "atlas-public-falsification-ledger-v1",
+  "repository": "https://github.com/Atlas3DSS/atlas-falsification-ledger",
+  "related_releases": {
+    "huggingface_gguf": "https://huggingface.co/Atlas3D/Qwen4-35B-A3B-GGUF",
+    "atlas_ingine": "https://github.com/Atlas3DSS/atlas-ingine"
+  },
+  "certifies_zero_unknowns": false,
+  "non_certification_statement": "Absence of an alarm is never proof of completeness; negative results and quarantined runs are published alongside passes.",
+  "figures": [
+    {
+      "public_path": "figures/fig_hallucination_aa_omniscience.png",
+      "bytes": 387345,
+      "sha256": "15eba00325d1d3d45d33d5b8f2ffb413c48d8b98f666c9612c11778e4dd43d7c",
+      "byte_identical_to_audited_source": true
+    },
+    {
+      "public_path": "figures/fig_gpu_energy_joules_repro.png",
+      "bytes": 383360,
+      "sha256": "2ff9446f1003b3efcae3e61e454ab9985ca8fbbf2f205800d97b427759d80098",
+      "byte_identical_to_audited_source": true
+    },
+    {
+      "public_path": "figures/fig_cost_efficiency_atlas_stack.png",
+      "bytes": 498219,
+      "sha256": "9178d924d48cce490390eb989e4bc32a048a6b3f8f51f4cedbaf948036fec002",
+      "byte_identical_to_audited_source": true
+    }
+  ],
+  "in_flight_preregistrations": [
+    {
+      "study_id": "1272",
+      "title": "Mega-Scale Closed-Book Hallucination Elimination & Verified Ledger (SimpleQA N=4,000 + AA-Omniscience N=300 on Atlas-Q4_K_M & Atlas-IQ3_M)",
+      "hardware_scope": "RTX PRO 6000 Blackwell (sm_120), zero-INT2 consumer GGUFs",
+      "status": "IN-FLIGHT (SEALED BEFORE RESULTS)",
+      "original_sha256": "d3d2c13042289c2ac6d7de164af9f651f449e3a978074f08b74d2de266ca21a9",
+      "public_sha256": "b116ad747a0df99220e361763f5dce3d09e2f2ff061921b5a2da4c4639a6f44c",
+      "staged_file": "preregistrations/PRE_REGISTERED_1272_public.md"
+    },
+    {
+      "study_id": "1266",
+      "title": "Official SemiAnalysis AgentX + Full Information-Theoretic Hostile Falsification & Real-vs-Synthetic Gradient Hunt",
+      "hardware_scope": "Volta 32 GB (sm_70) + RTX PRO 6000 Blackwell + RTX 3090, official agentx-harness",
+      "status": "IN-FLIGHT (SEALED BEFORE RESULTS)",
+      "original_sha256": "4e281b9a84c8a0c35250b9306bed9c1abac31cce69b9c2dd44b4114f60edba86",
+      "public_sha256": "7bb623a673467ebb76d4ae9bd25134af0af5f24e696bc8917ac9f21f878b1722",
+      "staged_file": "preregistrations/PRE_REGISTERED_1266_public.md"
+    },
+    {
+      "study_id": "1273",
+      "title": "Giant Dense Non-Qwen Counterfactual (Mistral-Medium-3.5-128B Q4_K_L vs IQ3_M, AA-Omniscience + SimpleQA)",
+      "hardware_scope": "RTX PRO 6000 Blackwell (sm_120), 128B pure-dense non-Qwen counterfactual",
+      "status": "IN-FLIGHT (SEALED BEFORE RESULTS)",
+      "original_sha256": "64eb90bb609a82e6dba1ba78fcf695b56401ce0fa5e3ffa7333ee90c35abab61",
+      "public_sha256": "66cf369e79ecbc62c2fa1bc05037a6bdfdfaf4dd82e1785fe8ed1a51869630b2",
+      "staged_file": "preregistrations/PRE_REGISTERED_1273_public.md"
+    },
+    {
+      "study_id": "1271",
+      "title": "Formal Game-Theoretic Rollout & Adaptive Receipt Immune Containment (Lean 4.36.0)",
+      "hardware_scope": "Lean 4.36.0 standalone zero-Mathlib proof + exact Fraction sweeps",
+      "status": "IN-FLIGHT (SEALED BEFORE RESULTS)",
+      "original_sha256": "1b326cbd66c58d387c5bcbba84d732776e9c37a9fee8bc44ec759a7f998c4232",
+      "public_sha256": "1b0535c436952049f16562f1d6361435797eddd48f2f6cc4951d162af3e137d0",
+      "staged_file": "preregistrations/PRE_REGISTERED_1271_public.md"
+    },
+    {
+      "study_id": "1274",
+      "title": "External Adversarial Holdout: CAIS Humanity's Last Exam (HLE)",
+      "hardware_scope": "RTX PRO 6000 Blackwell, closed-labs adversarial falsification holdout",
+      "status": "IN-FLIGHT (SEALED BEFORE RESULTS)",
+      "original_sha256": "3d1157e03aabd40ee4b1a4791d2db289822c4fb591a0f5b25affd4515ec1f54f",
+      "public_sha256": "cd4faab81392e73069834b98afb349ebd8f884d38c97bf5161eabff56423a75d",
+      "staged_file": "preregistrations/PRE_REGISTERED_1274_public.md"
+    },
+    {
+      "study_id": "1275",
+      "title": "External Adversarial Holdout: Google FRAMES & LiveCodeBench",
+      "hardware_scope": "RTX PRO 6000 Blackwell, multi-hop retrieval & code falsification holdout",
+      "status": "PRE-REG DRAFTING (NOT YET SEALED)",
+      "original_sha256": null,
+      "public_sha256": null,
+      "staged_file": null
+    }
+  ],
+  "audited_studies": [
+    {
+      "study_id": "2643",
+      "title": "Closed-Book Optimal Hold & Verbal Self-Critique (Qwen4-35B-A3B-FP8, N=300 AA-Omniscience)",
+      "category": "Hallucination & Calibration",
+      "verdict": "MIXED (B1 UNIFORM PASSED; B4 SYCOPHANCY CONFIRMED; 3 METRICS DROPPED)",
+      "key_metrics": {
+        "n_eval": 300,
+        "b0_stock_halluc_pct": 98.47,
+        "b0_stock_net": -72.67,
+        "a1_prompted_halluc_pct": 46.01,
+        "a1_prompted_net": -34.33,
+        "b4_false_flip_pct": 87.5,
+        "b4_net": 0.0,
+        "b1_uniform_halluc_pct": 0.0,
+        "b1_uniform_net": 1.0,
+        "b1_answered": 3,
+        "b1_positive_splits": "20/20",
+        "b1_mean_split_net": 0.62
+      },
+      "caveats_and_falsifications": "Auditor-hardened exclusions: Bellman staging lift over uniform B1, Stage-2 router B2 AUROC, and mid_last_norm_ratio are dropped and not claimed. Closed-book B1 abstains heavily (3/300 answered); B4 verbal self-critique flips 87.5% of right answers.",
+      "source_provenance": [
+        {
+          "key": "optimal_hold_2643",
+          "artifact": "optimal_hold_2643_results.json",
+          "bytes": 109281,
+          "sha256": "8ba52b4fc27e2d0c59cd3e1f6c75976b9a23b23adac7838db47753b881051de6"
+        },
+        {
+          "key": "optimal_hold_audit_2643",
+          "artifact": "audit_evidence.json",
+          "bytes": 27762,
+          "sha256": "78babcdf6c2efccb592fbca6917b611b32b0f874512e13fbb0b56a37aeb17238"
+        }
+      ]
+    },
+    {
+      "study_id": "2642",
+      "title": "External Verified Ledger Lookup Arm (Qwen4-35B-A3B-FP8, Separate N=60 Tool Cohort)",
+      "category": "External Ground Truth",
+      "verdict": "PASSED (SEPARATE TOOL COHORT)",
+      "key_metrics": {
+        "stock_baseline_n": 300,
+        "stock_baseline_acc_pct": 13.33,
+        "stock_baseline_net": -71.0,
+        "vl_cohort_n": 60,
+        "vl_correct": 47,
+        "vl_wrong": 6,
+        "vl_acc_pct": 78.33,
+        "vl_net": 68.33,
+        "vl_empty_abstain": "60/60"
+      },
+      "caveats_and_falsifications": "External tool cohort (N=60) is strictly separated from N=300 closed-book scores and compared explicitly against the N=300 stock baseline.",
+      "source_provenance": [
+        {
+          "key": "omniscience_vl_2642",
+          "artifact": "aa_omniscience_stage2_2642_results.json",
+          "bytes": 51871,
+          "sha256": "5dbacfcd9d04d92bfc88be20c99ee54ddaf8ef5f152ce896f3b1e621daedcc5e"
+        }
+      ]
+    },
+    {
+      "study_id": "1238",
+      "title": "Online Bellman Early-Stop Live GPU Energy (RTX 4090, 19.8-36.3 Hz NVML, N=72 Held-Out)",
+      "category": "Hardware Energy Efficiency",
+      "verdict": "PASSED",
+      "key_metrics": {
+        "cold_idle_watts": 5.27,
+        "nvml_hz_range": "19.8-36.3",
+        "qwen35_4b_base_kj": 12.507,
+        "qwen35_4b_cb_kj": 7.743,
+        "qwen35_4b_cb_cut_pct": 38.1,
+        "qwen35_4b_vl_kj": 7.841,
+        "qwen35_4b_vl_cut_pct": 37.3,
+        "qwen35_4b_net_flip": "-14 -> +27",
+        "deephermes_8b_base_kj": 20.143,
+        "deephermes_8b_cb_kj": 11.844,
+        "deephermes_8b_cb_cut_pct": 41.2,
+        "deephermes_8b_vl_kj": 11.762,
+        "deephermes_8b_vl_cut_pct": 41.6,
+        "deephermes_8b_net_shift": "-22 -> -2",
+        "deephermes_8b_wrong_shift": "47 -> 34",
+        "lyra_326m_base_kj": 1.158,
+        "lyra_326m_vl_kj": 0.554,
+        "lyra_326m_vl_cut_pct": 52.2,
+        "lyra_326m_net_flip": "-40 -> +3"
+      },
+      "caveats_and_falsifications": "Measures total net cold-idle-subtracted GPU Joules via online early-stop (not batching or per-token scaling). DeepHermes-3-8B remains slightly net-negative (-2) even after 91% net-deficit reduction and 28% fewer wrong answers.",
+      "source_provenance": [
+        {
+          "key": "overbaking_1238",
+          "artifact": "results_overbaking_1238.json",
+          "bytes": 173492,
+          "sha256": "a21a7d3ed2da74c530b84b94177c433e43438cb378a6a3a0a41341a9edd81660"
+        }
+      ]
+    },
+    {
+      "study_id": "1242B",
+      "title": "Clean Matched-Prompt I/O Confidence, Orthogonal VOI & Context Pollution (Qwen3.5-4B & Qwen2.5-7B)",
+      "category": "Self-Critique & VOI",
+      "verdict": "3/4 FALSIFIED (H_IO1-H_IO3 FALSIFIED; H_IO4 MONOTONIC ONLY)",
+      "key_metrics": {
+        "qwen35_verdicts": {
+          "H_IO1": "FALSIFIED",
+          "H_IO2": "FALSIFIED",
+          "H_IO3": "FALSIFIED_OR_NULL",
+          "H_IO4": "SUPPORTED_MONOTONIC_ONLY"
+        },
+        "qwen25_verdicts": {
+          "H_IO1": "FALSIFIED",
+          "H_IO2": "FALSIFIED",
+          "H_IO3": "FALSIFIED_OR_NULL",
+          "H_IO4": "SUPPORTED_MONOTONIC_ONLY"
+        },
+        "qwen35_stacked_k4_false_flip_pct": 100.0,
+        "qwen35_mono_k4_false_flip_pct": 12.0,
+        "qwen25_stacked_k4_false_flip_pct": 75.0,
+        "qwen25_mono_k4_false_flip_pct": 3.6,
+        "qwen35_rho_shift": "0.426 -> 0.135",
+        "qwen25_rho_shift": "0.541 -> 0.117"
+      },
+      "caveats_and_falsifications": "H_IO1, H_IO2, and H_IO3 all failed to yield positive net VOI on both models. Under matched critique prompts (H_IO4), stacked in-context nagging flipped 100.0% (4B) and 75.0% (7B) of right answers with 0% rescue; only monotonic commit-or-keep prevented collapse.",
+      "source_provenance": [
+        {
+          "key": "voi_clean_1242b_q35",
+          "artifact": "results_qwen35_4b_1242b.json",
+          "bytes": 20284,
+          "sha256": "cb23222c6c32153a4b0dac4aa5cbfce1d98658dc8fd71ca52056e5f79af7c3b3"
+        },
+        {
+          "key": "voi_clean_1242b_q25",
+          "artifact": "results_qwen25_7b_1242b.json",
+          "bytes": 20403,
+          "sha256": "35dc9d38bde548e64d5457671567126d8c59f88dae1dbdc88606a15cdd79c561"
+        }
+      ]
+    },
+    {
+      "study_id": "1242",
+      "title": "Original I/O Confidence & Context Pollution Suite (SUPERSEDED BY 1242B)",
+      "category": "Quarantined / Retracted Run",
+      "verdict": "QUARANTINED (ARM-ASYMMETRY CONFOUND & DEGENERATE DECOYS)",
+      "key_metrics": {
+        "audit_status": "QUARANTINED_DO_NOT_CITE",
+        "superseded_by": "Study 1242B"
+      },
+      "caveats_and_falsifications": "Independent code audit discovered an arm-asymmetry confound in H_IO4 (Arm A injected rival-naming prompts; Arm B re-scored unprompted KV with Gumbel noise), mean-invariant Cut-4a decoys in H_IO3/H_IO4, forced-choice Gumbel rollout proxies, and static TW4 payloads. Quarantined and replaced by Study 1242B.",
+      "source_provenance": [
+        {
+          "key": "quarantine_audit_1242",
+          "artifact": "independent_audit_io_confidence_voi_1242.md",
+          "bytes": 12230,
+          "sha256": "17ce1866f5e13fd2c65a1a1f381665c4bcc3581d470821e802d45914cc98ecac"
+        }
+      ]
+    },
+    {
+      "study_id": "1248-1250",
+      "title": "Real Chemistry & Hostile Wet-Lab Unit Economics (5 Public Datasets, 10,107 Retained Rows)",
+      "category": "Wet-Lab Cost & OOD Falsification",
+      "verdict": "MIXED (STAGE-0 WINS 5/5 & S4 PASS; S1, S2, S5 & H_POLY3 FALSIFIED)",
+      "key_metrics": {
+        "retained_rows": 10107,
+        "freesolv_cut_pct": 64.8,
+        "esol_cut_pct": 56.7,
+        "radonpy_cut_pct": 47.7,
+        "tox21_cut_pct": 30.1,
+        "lipophilicity_cut_pct": 25.4,
+        "cheap_screen_cost_ceiling_pct": 12,
+        "stage3_unit_cost_usd": 50.0,
+        "verdicts_1248": {
+          "CUT4B_zero_data_mutation": "PASS",
+          "H_POLY1_orthogonal_beats_direct_and_correlated": "SUPPORTED",
+          "H_POLY2_interior_optimal_depth_and_1243_curve": "SUPPORTED",
+          "H_POLY3_bellman_adaptive_efficiency_vs_fixed_m_star": "FALSIFIED"
+        },
+        "verdicts_1250": {
+          "CUT4B_zero_data_mutation": "PASS",
+          "S1_leave_class_out_pi1070_ood": "FALSIFIED",
+          "S2_wetlab_5x_10x_scale_scaffold_ood": "FALSIFIED",
+          "S3_adversarial_breakeven_zone_mapped": "MAPPED",
+          "S4_wetlab_noise_20pct_survival": "SUPPORTED",
+          "S5_corrected_bellman_d2_vs_fixed_m_star": "FALSIFIED"
+        }
+      },
+      "caveats_and_falsifications": "S1 (leave-class-out OOD), S2 (5x-10x scaffold OOD), S5 (corrected Bellman vs fixed m*), and H_POLY3 were all FALSIFIED. Cheap Stage-0 filtering won 5/5 datasets vs direct lab screening, but paid multi-stage proofreading only breaks even when cumulative screening cost stays <= 12% of terminal cost.",
+      "source_provenance": [
+        {
+          "key": "radonpy_1248",
+          "artifact": "polymer_proofreading_1248_results.json",
+          "bytes": 48171,
+          "sha256": "c17977d50392c1e6947e278ab67c7de44c4e380f3a3cb84d163f2caf7bd4498e"
+        },
+        {
+          "key": "wetlab_1250",
+          "artifact": "hostile_unit_economics_1250_results.json",
+          "bytes": 107483,
+          "sha256": "14ed5aa574e6db0d4992e6e025d4029757efd304fb419040e77a8892e9e56f75"
+        }
+      ]
+    },
+    {
+      "study_id": "1249",
+      "title": "Double-Blind Cross-Substrate Signal Verification (CWRU Bearing, MIT-BIH ECG, LLM Room B)",
+      "category": "Cross-Substrate Falsification",
+      "verdict": "ALL 5/5 FALSIFIED",
+      "key_metrics": {
+        "verdicts": {
+          "CUT4B_llm_toggle_off_bit_exact": "PASS",
+          "CUT4B_zero_data_mutation": "PASS",
+          "G1_bearing_cwru_leave_load_out": "FALSIFIED",
+          "G2_ecg_mitdb_patient_disjoint": "FALSIFIED",
+          "G3_llm_room_b_orth_vs_corr": "FALSIFIED",
+          "G4_llm_subflip_early_warning_gap": "FALSIFIED",
+          "G5_cross_substrate_rank_and_lift": "FALSIFIED"
+        },
+        "bearing_combined_auroc": 1.0,
+        "bearing_lift": 0.0301,
+        "ecg_combined_auroc": 0.5467,
+        "ecg_lift": 0.0157,
+        "llm_combined_auroc": 0.4861,
+        "llm_lift": -0.0152
+      },
+      "caveats_and_falsifications": "All five cross-substrate hypothesis gates (G1-G5) failed pre-registered thresholds under leave-load-out, patient-disjoint, and blind Room-B splits (Cut-4b toggle-off and zero-mutation checks passed). Published as a full negative result.",
+      "source_provenance": [
+        {
+          "key": "cross_substrate_1249",
+          "artifact": "double_blind_cross_substrate_1249_results.json",
+          "bytes": 56234,
+          "sha256": "c077507d7fb5de7b6d451531be8e33d38925c13ae43646fcd4bf53a8cac36f3f"
+        }
+      ]
+    },
+    {
+      "study_id": "1254",
+      "title": "Natural Experiment: X Community Notes (250k Notes / 21.8M Ratings) & Wikipedia Governance",
+      "category": "Human Collective Verification",
+      "verdict": "MIXED (4 SUPPORTED; H1b, H2b & FIXED DUNBAR 150 FALSIFIED)",
+      "key_metrics": {
+        "core_notes": 250000,
+        "core_ratings": 21794205,
+        "raw_ratings_rows": 29053046,
+        "core_users": 336331,
+        "core_crh_rate_pct": 13.67,
+        "wiki_pre_revert_pct": 68.6,
+        "wiki_post_revert_pct": 22.8,
+        "verdicts": {
+          "H1a_mvd_maxvd_inverted_u": "SUPPORTED",
+          "H1b_neff_correlated_ceiling": "FALSIFIED",
+          "H2a_empirical_latency_tradeoff": "SUPPORTED",
+          "H2b_cut4a_sockpuppet_resistance": "FALSIFIED",
+          "H3a_protocol_shifted_group_scale": "SUPPORTED",
+          "H3b_within_article_protection_sieve": "SUPPORTED",
+          "fixed_dunbar_150": "FALSIFIED"
+        }
+      },
+      "caveats_and_falsifications": "H1b (correlated N_eff ceiling), H2b (Cut-4a sockpuppet resistance), and fixed Dunbar-150 group threshold were FALSIFIED by empirical data; inverted-U diversity corridor (H1a), latency tradeoff (H2a), protocol-shifted group scale (H3a), and article protection sieve (H3b) were supported.",
+      "source_provenance": [
+        {
+          "key": "natural_exp_1254",
+          "artifact": "natural_experiment_1254_results.json",
+          "bytes": 22888,
+          "sha256": "1031e95ed20b8b9e3e7ca34f77704b5515c554402708dad77f6d13bd93189b11"
+        }
+      ]
+    },
+    {
+      "study_id": "1243-1251-1270",
+      "title": "Zero-Axiom Lean 4.36.0 Formal Bounds (Kinetic Proofreading, Three-Zone & Falsie-Truthie Duality)",
+      "category": "Formal Verification (Lean 4.36.0)",
+      "verdict": "PASSED WITH CAVEATS (FORMAL BOUNDS ONLY; 1270 LEDGER REGEX CAVEAT)",
+      "key_metrics": {
+        "study_1243_universal_theorems": 32,
+        "study_1243_witnesses": 7,
+        "study_1243_exact_checks": 4380,
+        "study_1251_universal_theorems": 4,
+        "study_1251_witnesses": 1,
+        "study_1251_exact_checks": 18576,
+        "study_1270_primary_declarations": 5,
+        "study_1270_line_count": 205,
+        "study_1270_forbidden_hits": 0,
+        "study_1270_exact_checks": 12767,
+        "study_1270_ledger_total_rows": 187,
+        "study_1270_strict_status_failures": "31/187",
+        "study_1270_strict_regex_failures": "70/187",
+        "study_1270_broad_regex_hits": "139/187"
+      },
+      "caveats_and_falsifications": "Zero Mathlib, zero sorry/axiom/Classical.choice, independently replayed via leanchecker. Study 1270 H_FT4 audit caveat: broad keyword regex hit 139/187 due to negated passing strings ('0 blockers'); strict auditor-hardened failure rates are 31/187 (status column) and 70/187 (status + description).",
+      "source_provenance": [
+        {
+          "key": "lean4_1243",
+          "artifact": "kinetic_proofreading_two_pole_1243_results.json",
+          "bytes": 40058,
+          "sha256": "6633ea156d02518772c423921c7ec603d9dd7ff1363d49b4295cf52300b0e9fd"
+        },
+        {
+          "key": "lean4_1251",
+          "artifact": "human_ai_three_zone_1251_results.json",
+          "bytes": 83485,
+          "sha256": "d28651a3abd08d30418c7791318ad7b0aeb6d77b46a78093898acfb4fc5c74c7"
+        },
+        {
+          "key": "lean4_1270",
+          "artifact": "falsie_truthie_duality_1270_results.json",
+          "bytes": 11742,
+          "sha256": "1d3de8991366dff38dfa74082c6dd3135255eeb09b4b507d01db25211ac15064"
+        },
+        {
+          "key": "lean4_1270_audit",
+          "artifact": "independent_audit_lean4_1270.md",
+          "bytes": 6861,
+          "sha256": "278b7c5c9785bfc35584c0f9a13c927bf81b0871c455f0668ccf0051f6fb669a"
+        }
+      ]
+    },
+    {
+      "study_id": "1246",
+      "title": "Zero-INT2 Consumer Quantization (Atlas3D/Qwen4-35B-A3B-GGUF)",
+      "category": "Shipped Quantized Weights",
+      "verdict": "PASSED (PUBLISHED ON HUGGING FACE)",
+      "key_metrics": {
+        "hf_url": "https://huggingface.co/Atlas3D/Qwen4-35B-A3B-GGUF",
+        "hf_commit_sha": "364cefbcbcd936dd11e6f1edf82158ad7399d207",
+        "remote_file_count": 37,
+        "fp8_vram_gib": 55.18,
+        "q4_k_m_vram_gib": 22.64,
+        "iq3_m_12g_vram_gib": 9.61,
+        "q3_k_m_12g_vram_gib": 9.43,
+        "zero_int2_all": true
+      },
+      "caveats_and_falsifications": "Zero INT2 experts across all variants; 12 GB consumer fit uses split PLE plus CPU offload verified on Volta 32 GB and capped 24 GB GPUs.",
+      "source_provenance": [
+        {
+          "key": "hf_quants_1246",
+          "artifact": "verification_1246.json",
+          "bytes": 28541,
+          "sha256": "3b653d0cd87bbd7f6b4df600e762550b8986d0fd3bf590f83d219e2a2c559254"
+        },
+        {
+          "key": "hf_upload_1246",
+          "artifact": "hf_upload_receipt_1246.json",
+          "bytes": 2253,
+          "sha256": "a48b24b0b337f2ffc88bd71ff20e99047d79d26e4ab2c361d2ef70e105f91cd8"
+        },
+        {
+          "key": "omnitron_1208",
+          "artifact": "omnitron_stage2_1208_results.json",
+          "bytes": 146237,
+          "sha256": "b28fb9733b7f2c21386d8db97ebd2e7769a3d571393ccfc7c54785ed09383762"
+        }
+      ]
+    },
+    {
+      "study_id": "1247",
+      "title": "atlas-ingine Main Integration (PR 146)",
+      "category": "Shipped Engine Code",
+      "verdict": "PASSED WITH CAVEATS (0 CODE BLOCKERS)",
+      "key_metrics": {
+        "repository": "Atlas3DSS/atlas-ingine",
+        "pr_url": "https://github.com/Atlas3DSS/atlas-ingine/pull/146",
+        "head_commit": "45d9b570953193ac23ce7889776e76bfe9f2bb40",
+        "fresh_rebuild_steps": "298/298",
+        "touched_file_warnings": 0,
+        "live_ctests": "27/27 in 24.36s"
+      },
+      "caveats_and_falsifications": "Fresh 298/298 rebuild with 0 touched-file warnings and 27/27 live CTests; non-blocking documentation caveats resolved.",
+      "source_provenance": [
+        {
+          "key": "ingine_1247",
+          "artifact": "audit_receipts_1247.json",
+          "bytes": 4454,
+          "sha256": "bf32d237e28fd22ac3863058815f49a299f78fbdfb31b31970f107e8b931405f"
+        }
+      ]
+    },
+    {
+      "study_id": "1269",
+      "title": "Standalone 300-DPI Public Figures (Hallucination, Run Cost & Reproducible GPU Energy)",
+      "category": "Audited Public Figures",
+      "verdict": "PASSED (RE-VERIFIED PASS-2)",
+      "key_metrics": {
+        "n_figures": 3,
+        "strict_coverage_pct": 98.92,
+        "det_diff_pixels": {
+          "png1": 0,
+          "png2": 0,
+          "png3": 0
+        },
+        "mutated_changed_pixels": {
+          "png1": 126589,
+          "png2": 203916,
+          "png3": 85432
+        }
+      },
+      "caveats_and_falsifications": "All three figures are 100% dynamically rendered from audited JSONs with 0 text overlaps, 0 bar occlusions, 0 canvas clips, 0 metadata leaks, and byte-identical determinism.",
+      "source_provenance": [
+        {
+          "key": "clean_charts_1269_manifest",
+          "artifact": "manifest_1269.json",
+          "bytes": 5454,
+          "sha256": "a91f6f44650ea7a0dc7aea9d0fa1654b50e66a87f4ea841e5c05ecc8be6782a9"
+        },
+        {
+          "key": "clean_charts_1269_verify",
+          "artifact": "verification_summary_1269.json",
+          "bytes": 3777,
+          "sha256": "96c3ea0d9e564f6cca8f8f14d438ea8eb49d8639bfbb1095492e3c126fc5fa2e"
+        }
+      ]
+    }
+  ]
+}
