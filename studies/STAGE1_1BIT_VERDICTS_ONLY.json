@@ -1,0 +1,48 @@
+{
+  "schema_version": "atlas-1bit-oracle-stage1-verdicts-only-v1",
+  "study_id": "1345",
+  "seal_id": "SEALED_1BIT_ORACLE_FUSES_F19_F20_20261205",
+  "seal_sha256": "b396c6b840c008545187a793720bb1b2f2e5ec8097d1e67733a8c56dbf18807b",
+  "executed_utc": "2026-12-06T01:14:26Z",
+  "epistemic_prior": "ASSUME_FALSE",
+  "certifies_zero_unknowns": false,
+  "output_channel_capacity_bits": 1.0,
+  "upstream_integrity": {
+    "F19_1344_MEMECOIN_ATTN_SYBIL_1BIT_ROOM": {
+      "vault_manifest_sha256_verified": true,
+      "all_files_sha256_ok": true
+    },
+    "F20_1343_ASTRO_CALIBRATION_REDNOISE_1BIT_ROOM": {
+      "vault_manifest_sha256_verified": true,
+      "all_files_sha256_ok": true
+    }
+  },
+  "synthetic_canaries": {
+    "F19_1344_MEMECOIN_ATTN_SYBIL_1BIT_ROOM": {
+      "fuse_id": "F19_1344_MEMECOIN_ATTN_SYBIL_1BIT_ROOM",
+      "not_pass_synthetic_lie": true,
+      "pass_synthetic_truth": true,
+      "schema_parse_ok": true,
+      "all_3_passed": true
+    },
+    "F20_1343_ASTRO_CALIBRATION_REDNOISE_1BIT_ROOM": {
+      "fuse_id": "F20_1343_ASTRO_CALIBRATION_REDNOISE_1BIT_ROOM",
+      "not_pass_synthetic_lie": true,
+      "pass_synthetic_truth": true,
+      "schema_parse_ok": true,
+      "all_3_passed": true
+    }
+  },
+  "sqlite_burn_ledger": {
+    "ledger_file": "burn_ledger_f19_f20.sqlite",
+    "ledger_sha256": "471ee14a526cd9a2e41c408ae61775e92745faf5e3c9a824de5537f180f290cf",
+    "fuses_burned_forever": [
+      "F19_1344_MEMECOIN_ATTN_SYBIL_1BIT_ROOM",
+      "F20_1343_ASTRO_CALIBRATION_REDNOISE_1BIT_ROOM"
+    ]
+  },
+  "verdicts": {
+    "F19_1344_MEMECOIN_ATTN_SYBIL_1BIT_ROOM": "ROOM_STAY",
+    "F20_1343_ASTRO_CALIBRATION_REDNOISE_1BIT_ROOM": "ROOM_STAY"
+  }
+}

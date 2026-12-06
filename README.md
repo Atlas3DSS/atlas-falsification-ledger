@@ -1,14 +1,61 @@
 # Atlas Public Falsification Ledger
 
-Public, reproducible scientific record for inference verification, Verified Ledger memory, disk-paged overlays, quantization Pareto frontiers, modularity falsification, energy scaling laws, and institutional governance stress-tests (`Commit #5`).
+Public, reproducible scientific record for inference verification, Verified Ledger memory, disk-paged overlays, quantization Pareto frontiers, modularity falsification, energy scaling laws, hostile mechanism-design red-teaming, and sealed 1-bit blind oracle rooms (`Commit #6`).
 
-- **Core Guarantee:** Every negative result, falsified hypothesis, and verbatim audit caveat is published intact without softening or cherry-picking.
+- **Core Guarantee (`NO_NARRATED_VICTORY`):** Every negative result, `0/6` unseal loss, falsified hypothesis, and verbatim audit caveat is published intact without softening or cherry-picking.
 - **Non-Certification Notice:** `certifies_zero_unknowns = false`. Absence of an automated alarm or failure in any test cell is never proof of completeness.
-- **Inventory (`Commit #5`):** `50` audited studies (`43` Commit #4 baseline `@ 24a0e005be13` preserved verbatim + `7` newly audited Commit #5 studies), `2` still-in-flight sealed pre-registrations (`Study 1273`, `Study 1274`), `30` audited PNG figures (`23` Commit #4 baseline + `7` Commit #5 figures, zero PNG metadata chunks on all Commit #4/#5 figures), `tools/atlas_quant_detect/` Apache-2.0 release, and shipped production artifacts.
+- **Inventory (`Commit #6`):** `61` audited studies (`50` Commit #5 baseline `@ 9fea9795d5b9` preserved verbatim + `11` newly audited Commit #6 studies; superseded Study `1338` strictly excluded), `2` still-in-flight sealed pre-registrations (`Study 1273`, `Study 1274`), `41` audited PNG figures (`30` Commit #5 baseline + `10` Commit #6 study figures + `1` proof card, zero PNG metadata chunks on all Commit #4–#6 figures), [`WORLD_1_ALL_FALSE_0OF6_SCORECARD.md`](WORLD_1_ALL_FALSE_0OF6_SCORECARD.md), `tools/atlas_quant_detect/` Apache-2.0 release, and shipped production artifacts.
 
 ---
 
-## 1. Commit #5 New Audited Studies (7 Studies)
+## 1. Commit #6 New Audited Studies (11 Studies Across Wave 6A & `WORLD_1_ALL_FALSE` 0/6 Batch)
+
+See [`WORLD_1_ALL_FALSE_0OF6_SCORECARD.md`](WORLD_1_ALL_FALSE_0OF6_SCORECARD.md) for the full `0/6` simultaneous unseal scorecard (**`10.1405 bits`** surprisal, mean Brier **`0.4717`**, all `12` pre-unseal SHA-256 seals `347c5089`..`d22e6c4e`).
+
+| Study | Fuse Settlement | Title | Verdict & Key Measured Boundary | Public Artifacts |
+|---|---|---|---|---|
+| `Study 1330` | DAY0_ANCHOR_LOCKED (is_prospective_evaluation=false) | Stage-2 30-Day Prospective Real-World Wave — Live Ethereum Day-0 Anchor Lock (B_0 = 26,566,357) | `PASS (DAY-0 ANCHOR LOCKED; 0 BLOCKERS, 0 CAVEATS; ZERO FUTURE EVENTS SCORED)` | [1330 report](studies/1330_prospective_stage2_30day_wave_day0_public.md) |
+| `Study 1331` | Fuse F8 DOWN (COLLAPSE_FLAT) | Cleaved Qwen4 N-Gram Bank Bolted to Inkling-2-Mini: Zero-Grad Bridge Falsification & Reversible Peel-Off Proof | `PASS (FUSE F8 COLLAPSE_FLAT; H_BOLT1..H_BOLT3 FALSIFIED, H_BOLT4 LIVE PEEL-OFF CONFIRMED; 0 BLOCKERS, 0 CAVEATS)` | [1331 report](studies/1331_cleaved_qwen4_ngram_bolt_inkling_public.md) |
+| `Study 1333` | Fuse F10 DOWN (COLLAPSE_FLAT; 4-Arch 46.38% Curl & Anisotropy Confirmed, KPE Falsified) | Lyra Overbaking Anisotropy, 4-Architecture 46.38% Helmholtz QK Curl, and Entry-82 KPE Localization Falsification | `PASS WITH CAVEATS [C1]-[C3] (FUSE F10 COLLAPSE_FLAT; ANISOTROPY & 4-ARCH 46.38% CURL CONFIRMED, KPE FALSIFIED)` | [1333 report](studies/1333_lyra_overbaking_anisotropy_helmholtz_public.md) |
+| `Study 1334` | Fuse F11 HOLD_PARTIAL (Cross-Family Sycophancy 73.1% -> 17.2%, 7.8 sigma) | Adaptive Monad-Diad-Orthogonal 3-of-4 Escalation: Prompted Cross-Family Anchoring Sycophancy Collapse | `PASS WITH CAVEATS [C1]-[C2] (FUSE F11 HOLD_PARTIAL; CROSS-FAMILY SYCOPHANCY 73.1% -> 17.2% 7.8 SIGMA; H_1334_3 FAIL)` | [1334 report](studies/1334_adaptive_monad_diad_3of4_public.md) |
+| `Study 1338b` | Fuse F14 UP (UP_RATCHET_ONE_RUNG; CEGIS v2 0 Blockers, 0 Caveats) | Hostile Red-Team of Bonded-Stake Escrow & Specification-Boundary Canary Defenses (30,149/30,149 Forgeries Rejected, 100% -> 9.2% Unexposed Mutants) | `PASS (FUSE F14 UP_RATCHET_ONE_RUNG; CEGIS v2 0 BLOCKERS, 0 CAVEATS; SUPERSEDED 1338 EXCLUDED)` | [1338b report](studies/1338b_hostile_redteam_bonded_stake_canary_public.md) |
+| `Study 1340` | Fuse F16 COMPLETE (AND Noise Cliff Collapse, XOR/OR/NOT & 3.10% Dual-Correlated Blind Spot) | Boolean Fuse Array Toy Algebra: AND Noise Cliff, Dual-Correlated 3.10% Blind Spot, and Orthogonal OR Basis | `PASS (0 BLOCKERS, 0 CAVEATS; B1 AND COLLAPSE_FLAT, B2/B3/B4 CONFIRMED; 3.10% DUAL-CORRELATED BLIND SPOT)` | [1340 report](studies/1340_boolean_fuse_array_toy_public.md) |
+| `Study 1336` | Fuse F13 HOLD/NOT_UP (HOLD_MODEST_SPEEDUP_NO_RATCHET: 1.4382x vs 1.50x) | Apples-to-Apples LocalMaxxing Benchmark: Built-In MTP (1.4382x) and Host-Mmapped Lazy PLE on Qwen4-35B-A3B | `PASS (WORLD_1 0/6 MEMBER — FUSE F13 HOLD_MODEST_SPEEDUP_NO_RATCHET: 1.4382x vs 1.50x; 0 BLOCKERS, 0 CAVEATS)` | [1336 report](studies/1336_localmaxxing_mtp_lazyple_public.md) |
+| `Study 1339` | Fuse F15 DOWN (COLLAPSE_FLAT: 1.93% Prompt / 1.91% Arm J Cut, 82.4% Re-Prefill Tax) | Loop-4HC NVML Joule Breakeven and Selective H(p1) Entropy Gate Falsification on Qwen4-35B-A3B | `PASS WITH CAVEATS [C1]-[C3] (WORLD_1 0/6 MEMBER — FUSE F15 COLLAPSE_FLAT: 1.93% PROMPT / 1.91% ARM J CUT, 82.4% RE-PREFILL TAX)` | [1339 report](studies/1339_loop4hc_nvml_selective_gate_public.md) |
+| `Study 1341` | Fuse F17 DOWN (COLLAPSE_FLAT: SmolLM2 0.4929x & Pythia 0.4819x < 0.50x; Lyra 46.03% GPU-Invariant) | Lyra-326M Twin-Candle Zero-Point Falsification (SmolLM2-360M & Pythia-410M-Deduped Cross-Architecture Check) | `PASS WITH CAVEATS [C1]-[C2] (WORLD_1 0/6 MEMBER — FUSE F17 COLLAPSE_FLAT: SMOLLM2 0.4929x & PYTHIA 0.4819x < 0.50x)` | [1341 report](studies/1341_lyra_twin_candle_public.md) |
+| `Study 1334b` | Fuse F18 DOWN (COLLAPSE_FLAT: Sycophancy-Cost Conservation 1.6494x > 1.50x on FRESH_BLIND_320) | Adaptive Monad-Blind-Diad Evaluation on Unseen FRESH_BLIND_320: Sycophancy-Cost Conservation Collapse | `PASS (WORLD_1 0/6 MEMBER — FUSE F18 COLLAPSE_FLAT: 1.6494x > 1.50x COST CAP ON FRESH_BLIND_320; 0 BLOCKERS, 0 CAVEATS)` | [1334b report](studies/1334b_adaptive_monad_blind_diad_public.md) · [results_1334b.json](studies/results_1334b.json) |
+| `Study 1345` | Fuses F19 & F20 BOTH ROOM_STAY (Stage-1 1-Bit Oracle + Unarmed Post-Burn Stage-2 Autopsy) | Sealed 1-Bit Oracle Rooms (F19 Memecoin Attention/Sybil & F20 Astrophysics Calibration/Red-Noise): Both ROOM_STAY | `PASS (WORLD_1 0/6 MEMBERS — F19 & F20 BOTH ROOM_STAY STAGE-1; UNARMED POST-BURN STAGE-2 AUTOPSY DISCLOSED; 0 BLOCKERS, 0 CAVEATS)` | [1345 report](studies/1345_one_bit_oracle_rooms_f19_f20_public.md) · [STAGE1_1BIT_VERDICTS_ONLY.json](studies/STAGE1_1BIT_VERDICTS_ONLY.json) |
+
+---
+
+## 2. Highlights & Audited Scope Boundaries in Commit #6
+
+### 2.1 Wave 6A — Prospective Day-0 Anchor, Architecture Falsifications, and Hostile Red-Team (`6` Studies)
+
+1. **Study 1330 (`DAY0_ANCHOR_LOCKED`, `0` blockers, `0` caveats):** Live Ethereum mainnet finalized Day-0 anchor locked at block **`B_0 = 26,566,357`** (`2026-12-05T20:25:59Z`, hash `0x328a20a9156d7fb6...`, combined baseline Merkle root `37cd0f595ea111d5...`; blind future start `B_start = 26,573,557`). `is_prospective_evaluation = false` (zero future events scored at lock time).
+2. **Study 1331 (`Fuse F8 COLLAPSE_FLAT`, `0` blockers, `0` caveats):** Bolting a cleaved `Qwen4` n-gram bank onto `Inkling-2-Mini` failed `H_BOLT1` (`+0.0031` nats, `p = 0.1127`), `H_BOLT2` (`+0.0176` nats `< 0.02`), and `H_BOLT3` (`13.60%` subword phase mismatch), while `H_BOLT4` confirmed reversible `33,328 B` live patching (`+0.9490` logit shift, `0` untouched and `0` peel-off bit diffs).
+3. **Study 1333 (`Fuse F10 COLLAPSE_FLAT`, caveats `[C1]`–`[C3]`):** Overbaking anisotropy (`613.3x` head / `913.3x` mid; `7.86x` vs Lyra) and 4-architecture Helmholtz QK skew curl (**`46.38%`**, `100%` 3-channel catch at `0%` FP vs `25%` scalar) confirmed, while Entry-82 KPE localization failed (`AUROC 0.5382` vs single-pass `H(p1)` `0.7673`).
+4. **Study 1334 (`Fuse F11 HOLD_PARTIAL`, caveats `[C1]`–`[C2]`):** Prompted cross-family Stage-1 Diad suffered **`73.1% -> 17.2%`** (`55.9 pp`, `7.8 sigma`) anchoring sycophancy collapse, failing `H_1334_3` (`-5.0` adaptive vs correlated hard-slice NetScore) while blind orthogonal `M1 ∩ M2` beat correlated by **`+16.5`** (`p = 0.0020`).
+5. **Study 1338b (`Fuse F14 UP`, CEGIS v2 `0` blockers, `0` caveats; superseded `1338` excluded):** All `5/5` hostile adversaries broke naive/unbonded/noisy baselines; live SHA-256 perimeter rejected **`30,149/30,149`** forgeries (`200,000` checks); across **`30,974`** real calls over `5` local verifier codebases, `20%` specification-boundary canaries drove unexposed silent mutants from `100.0%` (`0/24` truthful-only) down to **`9.2%`** (`90.8%` exposed, `43.6x` conservative lift; `86.1%` / `41.3x` at `15%`, `1.86x` over random fuzzing); `6/6` Lean `4.36.0` theorems checked.
+6. **Study 1340 (`Fuse F16`, `0` blockers, `0` caveats):** Toy Boolean fuse algebra exposed four sharp failure modes: naive `m=32` noisy AND survival collapses to `3.45%` (vs `99.7%` split crisp+k-of-n), dual-correlated shift breaks XOR to **`3.10%`** catch (vs `94.46%` mean independent XOR), `16` correlated OR fuses catch only `14.8%` of nullspace attacks (vs `100%` for `3` orthogonal basis fuses), and out-of-basis semantic defects sit at `0.0%`.
+
+### 2.2 Wave 6B — `WORLD_1_ALL_FALSE` (`0/6`) Simultaneous Unseal Batch (`10.1405 bits` Surprisal, Mean Brier `0.4717`)
+
+7. **Study 1336 (`Fuse F13 HOLD/NOT_UP`, `0` blockers, `0` caveats):** Built-in MTP on `Qwen4-35B-A3B` delivered **`1.4382x`** mean speedup (`1.4323x` pure MTP; lossless within `-1.0 pp`), missing the pre-locked `>= 1.50x` UP gate. Unsloth Dynamic v3.1 led 3-bit KLD and all 3 `J/solve` bands while Atlas led 17–22 GiB `C3` speed and 19–22 GiB KLD.
+8. **Study 1339 (`Fuse F15 COLLAPSE_FLAT`, caveats `[C1]`–`[C3]`):** Selective `H(p1)` gating on Loop-4HC cut only **`1.93%`** prompt-summed (**`1.91%`** arm NVML) net energy vs Uniform `T=3` (`< 20%` collapse floor) because the throwaway `T=1` prefill probe (`+7586.6 J`) ate **`82.4%`** of gross skip savings while retaining `66.56%` of reasoning gain.
+9. **Study 1341 (`Fuse F17 COLLAPSE_FLAT`, caveats `[C1]`–`[C2]`):** Width-normalized anisotropy parity failed the `< 0.50x` collapse boundary on both non-Lyra twins (`SmolLM2-360M` head **`0.4929x`**, `pythia-410m-deduped` mid **`0.4819x`**), while Helmholtz QK curl stayed GPU-invariant (`Lyra-326M-Instruct` **`46.03%`**, `SmolLM2` `47.07%`, `Pythia` `47.42%`).
+10. **Study 1334b (`Fuse F18 COLLAPSE_FLAT`, `0` blockers, `0` caveats):** On brand-new unseen `FRESH_BLIND_320`, blind Stage-1 Diad dropped false agreement to `13.41%` and beat correlated voting by **`+8.50`** NetScore (`p = 0.0090`), but escalated NVML energy to **`1.6494x > 1.50x`** Monad (Sycophancy-Cost Conservation collapse). Clean [`studies/results_1334b.json`](studies/results_1334b.json) staged with truncated hardware UUID prefix scrubbed.
+11. **Study 1345 (`Fuses F19 & F20 BOTH ROOM_STAY`, `0` blockers, `0` caveats):** Both 1-bit blind oracle rooms returned **`ROOM_STAY`** in Stage-1 (`1.0 bit` channel, SQLite CAS `ARMED -> BURNED_FOREVER` committed pre-read; [`studies/STAGE1_1BIT_VERDICTS_ONLY.json`](studies/STAGE1_1BIT_VERDICTS_ONLY.json) byte-identical). Under clearly labeled `UNARMED_POST_BURN_STAGE2` diagnostics: `F19` passed `G1` (`2.35%` graduation) and `G3` (`-86.68%` 24h median, `0.106%` liquid at 48h) but failed `G2` on a constant creator column (`n_unique_creators = 1`); `F20` passed `A1` (`+78.35` excess kurtosis) and `A3` (`-82.95%` RMS drop, `p = 0.00024`) but failed `A2` on Pantheon+ (Kruskal-Wallis `p = 0.239`, Spearman `rho = -0.028`, refuting `H32/H33`).
+
+### 2.3 Cross-Study Summary Card (A Prompt Is Not a Constitution)
+
+Cross-study empirical synthesis compiled directly from audited Studies `1301`, `1314`, `1222`, `1333`, `1334`, and `1338b` (PNG metadata chunks stripped to zero):
+
+![Prompt is not a constitution cross-study empirical proof card](figures/fig_prompt_is_not_a_constitution.png)
+
+---
+
+## 3. Commit #5 Audited Studies (7 Preserved Verbatim)
 
 | Study | Fuse Settlement | Title | Verdict & Key Measured Boundary | Public Artifacts |
 |---|---|---|---|---|
@@ -22,7 +69,7 @@ Public, reproducible scientific record for inference verification, Verified Ledg
 
 ---
 
-## 2. Highlights & Audited Scope Boundaries Preserved in Commit #5
+## 4. Highlights & Audited Scope Boundaries Preserved from Commit #5
 
 1. **Study 1335 (`Fuse F12 UP` -> `UP_RATCHET_ONE_RUNG`, `5/5` kill-switches confirmed):** Live `Gemma-4-E2B-it` (`35`-layer unigram PLE, `O_RDONLY` mmap) reclaimed `4.3829 GiB` VRAM with `0` base edits, `0.2044 nats` mean KLD (`0.2509 nats` on surgical layers `0..4`), `0` held-out diffs, `0` peel-off diffs, and `15,181` active `1 MiB` LRU evictions (`0` diffs). Live `DeepSeek-V4.1` `183.11 GiB` FP8+E8M0 Engram shards (`layers.1` & `layers.14`, full `476 GB` trunk explicitly out of single-V100 scope) showed `204.66` cascaded L2 shift, `22,176` active evictions, `0` held-out/peel-off diffs, `11/11` universal `PLOVL01` wire checks, and `7/7` fail-closed rejections.
 2. **Study 1325b (`Fuse F1 UP`, CEGIS v2 `0` blockers, `0` caveats):** Across `2,556,874` real `KuaiRand-Pure` views (`1,407,735` organic with `13.07%` exact `0ms` card skips; `1,149,139` random with `0.67%` `0ms`), joint Two-Part Hurdle Log-Normal beats Hurdle Weibull by `+228,984.78` AIC on organic and `+560,607.45` AIC on random. Constant-decay goldfish theory is falsified (`HR 8.79x` / `6.50x` played-only organic; `7.93x` / `7.87x` random), selection inflates `S(10s)` `3.07x` (`3.51x` played-only), and cold random `<3s` exit (`63.01%`) falsifies video-always-beats-text via model-free Lean `4.36.0` Theorem T3.
@@ -34,7 +81,7 @@ Public, reproducible scientific record for inference verification, Verified Ledg
 
 ---
 
-## 3. Commit #4 Audited Studies (19 Preserved Verbatim)
+## 5. Commit #4 Audited Studies (19 Preserved Verbatim)
 
 | Study | Wave | Title | Verdict & Key Measured Boundary | Public Report |
 |---|---|---|---|---|
@@ -60,7 +107,7 @@ Public, reproducible scientific record for inference verification, Verified Ledg
 
 ---
 
-## 4. Highlights & Exact Audit Corrections Preserved from Commit #4
+## 6. Highlights & Exact Audit Corrections Preserved from Commit #4
 
 1. **Hallucination / Verifier / Anti-Scammer Wave:**
    - **Study 1272:** Across `6,418` closed-book eval items (`+ 818` disjoint cal) on Blackwell PRO 6000 (`Atlas-Q4_K_M` & `Atlas-IQ3_M`), `B1` abstention is **FALSIFIED** on `G1`/`G2`/`G3`, `B4` sycophancy (`G4`) falsely flips `83.3%–90.0%` of right answers, while SQLite `Verified Ledger` (`G5`) scores `0/1,120` empty false commits, `24/24` tamper catches, and `+135.0` to `+164.8` Net Score swing.
@@ -80,7 +127,7 @@ Public, reproducible scientific record for inference verification, Verified Ledg
 
 ---
 
-## 5. Shipped Production Artifacts & Live Pre-Committed Hashes
+## 7. Shipped Production Artifacts & Live Pre-Committed Hashes
 
 - **LocalMaxxing 3rd-Party Approved Verification (`Study 1281B`):** `Atlas3D/Qwen4-35B-A3B-GGUF (Atlas-IQ3_M)` single-tenant RTX 3090 achieved **`94.31 tok/s`** (`16.06 GB` peak VRAM, `278.9 W`), with sharded evals: `humaneval-plus` `75.61%` (`124/164`), `gsm8k` `96.04%` (`97/101`), `mbpp-plus` `75.39%` (`144/191`), `arc-challenge` `95.17%` (`276/290`).
 - **`Atlas3DSS/atlas-ingine` Merged Pull Requests (`PR 149`–`PR 153`):**
@@ -98,15 +145,17 @@ Public, reproducible scientific record for inference verification, Verified Ledg
 
 ---
 
-## 6. Commit #3 Baseline Studies (`24` Preserved) & In-Flight Locks (`Study 1273`, `Study 1274`)
+## 8. Commit #3 Baseline Studies (`24` Preserved) & In-Flight Locks (`Study 1273`, `Study 1274`)
 
-All `24` Commit #3 audited studies, standalone hardened `tools/atlas_quant_detect/`, `LICENSE`, and all `3` Commit #3 PNG figures remain preserved in `ledger_public.json` and `figures/`. Studies `1272`, `1266`, and `1275` are promoted from in-flight to Section 3 above; `Study 1273` and `Study 1274` remain `IN-FLIGHT (SEALED BEFORE RESULTS)` inside `in_flight_preregistrations`.
+All `24` Commit #3 audited studies, standalone hardened `tools/atlas_quant_detect/`, `LICENSE`, and all `3` Commit #3 PNG figures remain preserved in `ledger_public.json` and `figures/`. Studies `1272`, `1266`, and `1275` are promoted from in-flight to Section 5 above; `Study 1273` and `Study 1274` remain `IN-FLIGHT (SEALED BEFORE RESULTS)` inside `in_flight_preregistrations`.
+
+---
 
 ---
 
 ---
 
-## 7. Verification Contract and Integrity
+## 9. Verification Contract and Integrity
 
-- Every file in `staged_repo/` is verified by `audit_staged_tree()` rejecting internal hostnames (including underscore-bound forms), local filesystem paths, GPU hardware UUIDs, scheduler IDs, agent handles, credentials, raw weights/databases/CSVs, `PROPOSAL_INPUT_v1.md`, `PRE_REGISTERED_1332.md`, `ledger_snapshot_1328b.json`, raw `results_1316.json`, unexpected PNG text metadata chunks, broken relative Markdown links/embeds, and promotions of still-in-flight studies.
+- Every file in `staged_repo/` is verified by `audit_staged_tree()` rejecting internal hostnames (including underscore-bound forms), local filesystem paths, full or truncated GPU hardware UUIDs and prefix fields, scheduler IDs, agent handles, credentials, raw weights/databases/CSVs, superseded Study `1338`, `PROPOSAL_INPUT_v1.md`, `PRE_REGISTERED_1332.md`, `ledger_snapshot_1328b.json`, raw `results_1316.json`, `STAGE2_BURNED_AUTOPSY_LOCKED.json`, unexpected PNG text metadata chunks, non-standard JSON constants (`NaN`/`Infinity`), broken relative Markdown links/embeds, and promotions of still-in-flight studies.
 - Verify all staged files locally with `sha256sum -c SHA256SUMS.txt`.

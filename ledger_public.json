@@ -1,16 +1,183 @@
 {
-  "schema_version": "atlas-public-falsification-ledger-v2-commit5",
+  "schema_version": "atlas-public-falsification-ledger-v2-commit6",
   "repository": "Atlas3DSS/atlas-falsification-ledger",
-  "commit_stage": 5,
-  "base_origin_main_commit": "24a0e005be13cc8f5cff939e703300fc5bc1d4dd",
-  "prior_commit4_baseline_studies": 43,
-  "commit5_new_audited_studies": 7,
+  "commit_stage": 6,
+  "base_origin_main_commit": "9fea9795d5b9c787b27518e0a1cea612d76e17e3",
+  "prior_commit5_baseline_studies": 50,
+  "commit6_new_audited_studies": 11,
   "related_releases": {
     "huggingface_gguf": "https://huggingface.co/Atlas3D/Qwen4-35B-A3B-GGUF",
     "atlas_ingine": "https://github.com/Atlas3DSS/atlas-ingine"
   },
   "certifies_zero_unknowns": false,
   "non_certification_statement": "Absence of an alarm is never proof of completeness; negative results and quarantined runs are published alongside passes.",
+  "world1_all_false_scorecard_path": "WORLD_1_ALL_FALSE_0OF6_SCORECARD.md",
+  "world1_all_false_scorecard": {
+    "batch_label": "WORLD_1_ALL_FALSE_0OF6",
+    "anti_spin_rule": "NO_NARRATED_VICTORY",
+    "epistemic_prior": "ASSUME_FALSE",
+    "certifies_zero_unknowns": false,
+    "observed_positive_count": 0,
+    "total_fuses": 6,
+    "expected_positive_count": 4.1,
+    "joint_p_0_of_6_independence": 0.0008859375,
+    "total_surprisal_bits": 10.1405,
+    "mean_brier_score": 0.4717,
+    "s00_claim": "An epistemic, engineering, or verification system maintains contact with reality strictly to the degree that unchosen external outcomes (unseen datasets, competing implementations, physical hardware limits, and skeptical human users) can falsify its live bets, inflict observable cost, and force concrete kills or code/claim revisions without re-narrating losses as victories for the verification method itself.",
+    "s00_question": "What real-world bet, build, or belief did an unchosen external reality just force us to KILL \u2014 and what did it actually cost us to be wrong?",
+    "blind_vault_manifests": {
+      "blind_astro_vault_1343": "044fd9c98c7aba3d1c913065d7e7a0b69e431b653ba87d9872a80bbc210e50f5",
+      "blind_memecoin_vault_1344": "ee3e0baeaac19fe36940726875671b34bf49c0e248177b08b1c1a39b94a2e8d9"
+    },
+    "fuses": [
+      {
+        "fuse_id": "F13_1336_LOCALMAXXING_MTP_PLE",
+        "study_id": "1336",
+        "prior_p_positive": 0.65,
+        "observed_binary": 0,
+        "settlement": "HOLD_MODEST_SPEEDUP_NO_RATCHET",
+        "surprisal_bits": 1.5146,
+        "brier_score": 0.4225,
+        "measured_failure": "Mean C3/C0 = 1.4382x (< 1.50x UP gate); pure MTP = 1.4323x"
+      },
+      {
+        "fuse_id": "F15_1339_LOOP4HC_SELECTIVE_HP1",
+        "study_id": "1339",
+        "prior_p_positive": 0.55,
+        "observed_binary": 0,
+        "settlement": "COLLAPSE_FLAT",
+        "surprisal_bits": 1.152,
+        "brier_score": 0.3025,
+        "measured_failure": "Net J cut = 1.93% prompt / 1.91% arm (< 20% collapse floor); +7586.6 J probe eats 82.4% of gross skip savings"
+      },
+      {
+        "fuse_id": "F17_1341_LYRA_TWIN_CANDLE_ZERO_POINT",
+        "study_id": "1341",
+        "prior_p_positive": 0.7,
+        "observed_binary": 0,
+        "settlement": "COLLAPSE_FLAT",
+        "surprisal_bits": 1.737,
+        "brier_score": 0.49,
+        "measured_failure": "Both twins breach < 0.50x G3 collapse floor (SmolLM2 head 0.4929x, Pythia mid 0.4819x)"
+      },
+      {
+        "fuse_id": "F18_1334B_BLIND_DIAD_FRESH_EVAL",
+        "study_id": "1334b",
+        "prior_p_positive": 0.75,
+        "observed_binary": 0,
+        "settlement": "COLLAPSE_FLAT",
+        "surprisal_bits": 2.0,
+        "brier_score": 0.5625,
+        "measured_failure": "Sycophancy-Cost Conservation: cost 1.6494x > 1.50x collapse cap on FRESH_BLIND_320 (blind beats corr +8.50, p=0.0090)"
+      },
+      {
+        "fuse_id": "F19_1344_MEMECOIN_ATTN_SYBIL_1BIT_ROOM",
+        "study_id": "1345",
+        "prior_p_positive": 0.7,
+        "observed_binary": 0,
+        "settlement": "ROOM_STAY",
+        "surprisal_bits": 1.737,
+        "brier_score": 0.49,
+        "measured_failure": "Stage-1 ROOM_STAY (post-burn Stage-2: G1 2.35% PASS, G3 -86.68% / 0.106% liquid48 PASS, G2 constant creator n_unique=1 FAIL)"
+      },
+      {
+        "fuse_id": "F20_1343_ASTRO_CALIBRATION_REDNOISE_1BIT_ROOM",
+        "study_id": "1345",
+        "prior_p_positive": 0.75,
+        "observed_binary": 0,
+        "settlement": "ROOM_STAY",
+        "surprisal_bits": 2.0,
+        "brier_score": 0.5625,
+        "measured_failure": "Stage-1 ROOM_STAY (post-burn Stage-2: A1 +78.35 kurtosis PASS, A3 -82.95% p=0.00024 PASS, A2 Pantheon+ KW p=0.239 & Spearman -0.028 FAIL refuting H32/H33)"
+      }
+    ],
+    "pre_unseal_seals": [
+      {
+        "seal_key": "seal01_batch_f13_f15_f17_f18",
+        "filename": "SEALED_BUBBLE_BATCH_F13_F15_F17_F18.json",
+        "bytes": 8659,
+        "sha256": "347c50895cd18caf1f813e22349579eb6b7b0e0662a1e3d1596a74d49029eb7e",
+        "description": "4-fuse prior batch (F13, F15, F17, F18)"
+      },
+      {
+        "seal_key": "seal02_three_world_contingency",
+        "filename": "SEALED_3WORLD_CONTINGENCY_F13_F15_F17_F18.json",
+        "bytes": 7590,
+        "sha256": "9b1e1cf9466c24f8559553736889807741a458857a5b3ef0ba082c175c1243ac",
+        "description": "3-world pre-unseal contingency tree (WORLD_1_ALL_FALSE)"
+      },
+      {
+        "seal_key": "seal03_extreme_tails_0p1pct",
+        "filename": "SEALED_EXTREME_TAILS_0P1PCT_F13_F15_F17_F18.json",
+        "bytes": 5675,
+        "sha256": "a9a55e805ee9a6d67b77d57069eafd0be9d19e6cf6173e7e80cd8c7ec61d9044",
+        "description": "0.1% extreme tail forecasts"
+      },
+      {
+        "seal_key": "seal04_forensic_rigging_shadows",
+        "filename": "SEALED_FORENSIC_RIGGING_SHADOWS_F13_F15_F17_F18.json",
+        "bytes": 5355,
+        "sha256": "38589c46751350272af41ee398aa48d8f232ca925701ba37add6bd4c1e3aa217",
+        "description": "Forensic rigging & anti-spin guardrails"
+      },
+      {
+        "seal_key": "seal05_cross_domain_statements_s01_s12",
+        "filename": "SEALED_CROSS_DOMAIN_STATEMENTS_AND_FALSIES_20261205.json",
+        "bytes": 13096,
+        "sha256": "61c00ceca5dfb8b2563a8184ed437517231b0108decc19ae18dd0edefe4c4ac8",
+        "description": "Cross-domain statements S01-S12"
+      },
+      {
+        "seal_key": "seal06_45_pokie_hypotheses",
+        "filename": "SEALED_45_POKIE_HYPOTHESES_20261205.json",
+        "bytes": 12404,
+        "sha256": "9a0963a26df91a7048de19eaba4d192c85de8299d5958b463e3f6ea84959be66",
+        "description": "45 pre-unseal falsifiable hypotheses"
+      },
+      {
+        "seal_key": "seal07_1bit_oracle_fuses_f19_f20",
+        "filename": "SEALED_1BIT_ORACLE_FUSES_F19_F20_20261205.json",
+        "bytes": 5204,
+        "sha256": "b396c6b840c008545187a793720bb1b2f2e5ec8097d1e67733a8c56dbf18807b",
+        "description": "1-bit blind oracle room fuses (F19, F20)"
+      },
+      {
+        "seal_key": "seal08_6op_falsies_and_1bit_stack",
+        "filename": "SEALED_6OP_FALSIES_AND_1BIT_STACK_20261205.json",
+        "bytes": 14113,
+        "sha256": "71bfc099eb439fe0c0dcf1c18937311acb13f53df69b5924e116bfe844e54d41",
+        "description": "6-operator falsies & 1-bit oracle stack"
+      },
+      {
+        "seal_key": "seal09_99_hostile_falsies_11op_master",
+        "filename": "SEALED_99_HOSTILE_FALSIES_11OP_MASTER_20261205.json",
+        "bytes": 42391,
+        "sha256": "113e99006b23f78d307c506dc1873d0432170580eb29b599639996abc80999b2",
+        "description": "99 hostile falsies 11-operator master seal"
+      },
+      {
+        "seal_key": "seal10_12_armed_statements_s13_s24",
+        "filename": "SEALED_12_ARMED_STATEMENTS_S13_S24_20261205.json",
+        "bytes": 12189,
+        "sha256": "70e0fc2f65695851cfa62ff27d35285c2015da3cdf7000ca2aadc435a0e3c194",
+        "description": "12 armed statements S13-S24"
+      },
+      {
+        "seal_key": "seal11_f00_reality_slap_meta_falsie",
+        "filename": "SEALED_11_F00_REALITY_SLAP_META_FALSIE_20261205.json",
+        "bytes": 3343,
+        "sha256": "e3c849825f6e6351c950ecce0e81281067a14999804210424ad270319120bed3",
+        "description": "F00 Reality-Slap meta-falsie (NO_NARRATED_VICTORY)"
+      },
+      {
+        "seal_key": "seal12_s00_reality_slap_statement",
+        "filename": "SEALED_S00_REALITY_SLAP_STATEMENT_20261205.json",
+        "bytes": 2981,
+        "sha256": "d22e6c4eacb38d13f03db125825333abf3a2a31f865e99e704ca2eef6e245bd6",
+        "description": "S00 Reality-Slap contact law capstone"
+      }
+    ]
+  },
   "figures": [
     {
       "public_path": "figures/fig_cost_efficiency_atlas_stack.png",
@@ -197,6 +364,74 @@
       "bytes": 406464,
       "sha256": "1deb2e6cdfdd5e1e2f635b32c1fc39969f43f7e646decca47991c45a6f7c873d",
       "byte_identical_to_audited_source": true
+    },
+    {
+      "public_path": "figures/fig_prospective_wave_1330.png",
+      "bytes": 741058,
+      "sha256": "566e7c4925b8b0604fe534ad2f4f19d8b18e4835c689ad8c9836b4f5931bfef2",
+      "byte_identical_to_audited_source": true
+    },
+    {
+      "public_path": "figures/fig_cleaved_qwen4_ngram_bolt_inkling_1331.png",
+      "bytes": 583482,
+      "sha256": "dceba8d37322891cd23803f1d85c7268643f3cc2161b4a0deef0ab5390d7b6bd",
+      "byte_identical_to_audited_source": true
+    },
+    {
+      "public_path": "figures/fig_lyra_overbaking_anisotropy_1333.png",
+      "bytes": 755118,
+      "sha256": "0aa05f87c6912530d98c4ad34de4e9b0927511cbcd8cfc5483cbc55882107486",
+      "byte_identical_to_audited_source": true
+    },
+    {
+      "public_path": "figures/fig_adaptive_monad_diad_3of4_1334.png",
+      "bytes": 806418,
+      "sha256": "b5d5d7864e42336b8ad57b06c3193b32ccf34302f71db8d52335615ef51551b7",
+      "byte_identical_to_audited_source": true
+    },
+    {
+      "public_path": "figures/fig_redteam_1338b.png",
+      "bytes": 803705,
+      "sha256": "330cb9af2c7a76971b8999d021f5fe02fdc39452ebf0e09cca63613febf8372f",
+      "byte_identical_to_audited_source": true
+    },
+    {
+      "public_path": "figures/fig_boolean_fuse_array_toy_1340.png",
+      "bytes": 597874,
+      "sha256": "290e2ee72bb3654f4b214dcf43a2d101bf84f3f4a908b92518cbeef7cb87fcd3",
+      "byte_identical_to_audited_source": true
+    },
+    {
+      "public_path": "figures/fig_localmaxxing_1336.png",
+      "bytes": 716026,
+      "sha256": "ba8b8dc36a91779ae25c0468d074e87ff59687d056b6320c16c317f8e3e16685",
+      "byte_identical_to_audited_source": true
+    },
+    {
+      "public_path": "figures/fig_loop4hc_nvml_selective_gate_1339.png",
+      "bytes": 654070,
+      "sha256": "eb5b904a6740fca57dd237222c05d1811287e5ce3563118e6244467b323b06b0",
+      "byte_identical_to_audited_source": true
+    },
+    {
+      "public_path": "figures/fig_lyra_twin_candle_1341.png",
+      "bytes": 456009,
+      "sha256": "20d39c2a32913ab90b8d01a05091ab7b28fce15d94c9d5f510310507d9b4b589",
+      "byte_identical_to_audited_source": true
+    },
+    {
+      "public_path": "figures/fig_adaptive_blind_diad_1334b.png",
+      "bytes": 856436,
+      "sha256": "f36f5d99712a21e7c0cfc44a7dea1097adc22e97c4d3a1ff14d81f408bf3e5f4",
+      "byte_identical_to_audited_source": true
+    },
+    {
+      "public_path": "figures/fig_prompt_is_not_a_constitution.png",
+      "bytes": 1342818,
+      "sha256": "c38b50afe913a02d8d336881a2c84da66335afa8f2f6569d66de3add588e0256",
+      "byte_identical_to_audited_source": false,
+      "source_sha256_before_text_chunk_strip": "0b6fa038fc6ff569cc0fb7124d94949158838ddcc1402df142a1b5c054e56ff3",
+      "pixel_identical_metadata_stripped": true
     }
   ],
   "tools": [
@@ -2228,6 +2463,501 @@
           "artifact": "REPORT_1332.md",
           "bytes": 6093,
           "sha256": "924557bfa4bba91c8ccb93ba2d2a41420370529e3ffc900d96431e0adad511e7"
+        }
+      ]
+    },
+    {
+      "study_id": "1330",
+      "wave": "Wave 6A: Prospective Locks, Cross-Family Verification & Hostile Red-Team",
+      "fuse_settlement": "DAY0_ANCHOR_LOCKED (is_prospective_evaluation=false)",
+      "title": "Stage-2 30-Day Prospective Real-World Wave \u2014 Live Ethereum Day-0 Anchor Lock (B_0 = 26,566,357)",
+      "category": "prospective_verification_anchor",
+      "verdict": "PASS (DAY-0 ANCHOR LOCKED; 0 BLOCKERS, 0 CAVEATS; ZERO FUTURE EVENTS SCORED)",
+      "public_report_path": "studies/1330_prospective_stage2_30day_wave_day0_public.md",
+      "public_figures": [
+        "figures/fig_prospective_wave_1330.png"
+      ],
+      "key_metrics": {
+        "is_prospective_evaluation": false,
+        "day0_anchor_block": 26566357,
+        "day0_anchor_hash": "0x328a20a9156d7fb6b4cc1dd53ac933cc62c8959a1394666885e8e71b726e9c6d",
+        "day0_anchor_utc": "2026-12-05T20:25:59Z",
+        "future_start_block": 26573557,
+        "future_start_utc": "2026-12-06T00:00:00Z",
+        "day0_baseline_merkle_root": "37cd0f595ea111d58889cd6fb9003e83855329ead6c5220f4e5fe3abc7663470",
+        "merkle_clean_verified": true,
+        "merkle_tamper_caught": true,
+        "eth_pre_t0_mean_tx_count": 255.2,
+        "eth_pre_t0_mean_base_fee_gwei": 0.655619,
+        "good_turing_day0_verdict": "DAY0_ZERO_FUTURE_EVENTS_PENDING"
+      },
+      "caveats_and_falsifications": [
+        "Strictly a Day-0 cryptographic anchor lock (is_prospective_evaluation=false; 0 future events scored); blind prospective evaluation opens at Ethereum block 26,573,557 (+7,200 safety buffer) / 2026-12-06T00:00:00Z.",
+        "Secondary Ethereum RPC crosscheck endpoint did not respond during the 3.28s Day-0 capture window (crosscheck_hash_match=null); primary finalized hash is verifiable directly on Ethereum mainnet.",
+        "Standalone Lean 4.36.0 ProspectiveWave1330.lean (114 lines, zero Mathlib) verified via lake build and leanchecker; 0 blockers, 0 caveats."
+      ],
+      "source_provenance": [
+        {
+          "artifact": "day0_dryrun_1330.json",
+          "bytes": 6371,
+          "sha256": "22b354c101224299c27c849bc43518a903c519c4fa63308f2cf351ecaae0bb9f"
+        },
+        {
+          "artifact": "REPORT_1330_DAY0.md",
+          "bytes": 8148,
+          "sha256": "312127f3fa51289e0c33087c2fd80cf1e275c4085faa036b246e24476e4c1011"
+        },
+        {
+          "artifact": "BLOCK_ANCHOR_1330.json",
+          "bytes": 8451,
+          "sha256": "de60676ec40445acd498e27621be1ab592c35c3ebd846fa54bddec3a52a35f96"
+        }
+      ]
+    },
+    {
+      "study_id": "1331",
+      "wave": "Wave 6A: Prospective Locks, Cross-Family Verification & Hostile Red-Team",
+      "fuse_settlement": "Fuse F8 DOWN (COLLAPSE_FLAT)",
+      "title": "Cleaved Qwen4 N-Gram Bank Bolted to Inkling-2-Mini: Zero-Grad Bridge Falsification & Reversible Peel-Off Proof",
+      "category": "disk_paged_overlays_memory",
+      "verdict": "PASS (FUSE F8 COLLAPSE_FLAT; H_BOLT1..H_BOLT3 FALSIFIED, H_BOLT4 LIVE PEEL-OFF CONFIRMED; 0 BLOCKERS, 0 CAVEATS)",
+      "public_report_path": "studies/1331_cleaved_qwen4_ngram_bolt_inkling_public.md",
+      "public_figures": [
+        "figures/fig_cleaved_qwen4_ngram_bolt_inkling_1331.png"
+      ],
+      "key_metrics": {
+        "fuse_id": "F8_1331_CLEAVED_QWEN4_NGRAM_BOLTED_TO_INKLING",
+        "fuse_settlement": "COLLAPSE_FLAT",
+        "h_bolt1_verdict": "FALSIFIED",
+        "h_bolt1_mean_nll_gain_nats": 0.003082,
+        "h_bolt1_p_le_zero": 0.1127,
+        "h_bolt2_verdict": "FALSIFIED",
+        "h_bolt2_best_vs_shuffled_nll_gain_nats": 0.017636,
+        "h_bolt3_verdict": "FALSIFIED",
+        "h_bolt3_subword_mismatch_factual_pct": 13.6,
+        "h_bolt4_verdict": "CONFIRMED",
+        "h_bolt4_overlay_bytes": 33328,
+        "h_bolt4_target_mean_max_logit_diff": 0.949,
+        "h_bolt4_untouched_bit_diffs": 0,
+        "h_bolt4_peeloff_bit_diffs": 0,
+        "nvml_windows_ok": true
+      },
+      "caveats_and_falsifications": [
+        "Fuse F8_1331 settled as COLLAPSE_FLAT: zero-grad bridge (H_BOLT1, +0.0031 nats, p=0.1127), best healed real bridge vs shuffled-B0 (H_BOLT2, +0.0176 nats < +0.0200 threshold), and subword phase check (H_BOLT3) all failed.",
+        "H_BOLT4 independently confirmed live 33,328 B patch routing (+0.9490 mean max logit shift) with 0 untouched bit diffs, 0 peel-off bit diffs, and 0 base model edits.",
+        "5/5 NVML windows bracketed at 100% span coverage with 0 transient errors and raw GPU UUID omitted; independent audit PASS with 0 blockers, 0 caveats."
+      ],
+      "source_provenance": [
+        {
+          "artifact": "results_1331.json",
+          "bytes": 28244,
+          "sha256": "2dce4f459f61bbbec78ba04ad385f05e18a9a265cb1bd67e7c89a14ffa00436f"
+        },
+        {
+          "artifact": "REPORT_1331.md",
+          "bytes": 10929,
+          "sha256": "b96b7ee935c7a061491d01149d16a7595d455d1bc5918665809a1c9b1210b426"
+        }
+      ]
+    },
+    {
+      "study_id": "1333",
+      "wave": "Wave 6A: Prospective Locks, Cross-Family Verification & Hostile Red-Team",
+      "fuse_settlement": "Fuse F10 DOWN (COLLAPSE_FLAT; 4-Arch 46.38% Curl & Anisotropy Confirmed, KPE Falsified)",
+      "title": "Lyra Overbaking Anisotropy, 4-Architecture 46.38% Helmholtz QK Curl, and Entry-82 KPE Localization Falsification",
+      "category": "geometry_helmholtz_diagnostics",
+      "verdict": "PASS WITH CAVEATS [C1]-[C3] (FUSE F10 COLLAPSE_FLAT; ANISOTROPY & 4-ARCH 46.38% CURL CONFIRMED, KPE FALSIFIED)",
+      "public_report_path": "studies/1333_lyra_overbaking_anisotropy_helmholtz_public.md",
+      "public_figures": [
+        "figures/fig_lyra_overbaking_anisotropy_1333.png"
+      ],
+      "key_metrics": {
+        "fuse_id": "F10_1333_F3V2_LYRA_OVERBAKING_ANISOTROPY_HELMHOLTZ",
+        "fuse_settlement": "COLLAPSE_FLAT",
+        "h1_anisotropy_verdict": "CONFIRMED",
+        "overbaked_mean_aniso_head_x": 613.3401,
+        "overbaked_mean_aniso_mid_x": 913.2627,
+        "overbaked_stiffness_ratio_vs_lyra_x": 7.8603,
+        "h2_helmholtz_merkle_verdict": "CONFIRMED",
+        "mean_qk_skew_energy_pct": 46.38,
+        "mean_scalar_catch_pct": 25.0,
+        "mean_3ch_merkle_catch_pct": 100.0,
+        "max_clean_hum_fp_pct": 0.0,
+        "h3_kpe_verdict": "FALSIFIED",
+        "kpe_stopping_energy_auroc": 0.5382,
+        "entropy_p1_baseline_auroc": 0.7673,
+        "min_arm_nvml_hz": 18.49
+      },
+      "caveats_and_falsifications": [
+        "Fuse F10_1333 settled as COLLAPSE_FLAT because H_1333_3_KPE_LOCALIZATION failed decisively (stopping-energy AUROC 0.5382 < 0.55 threshold vs single-pass H(p1) entropy 0.7673), even though H_1333_1 (overbaking anisotropy 613.3x/913.3x) and H_1333_2 (4-architecture 46.38% Helmholtz QK curl, 100% 3-channel catch at 0% FP) were confirmed.",
+        "[C1] Panel C vertical bar labels straddle the 0.50 dotted baseline visually; matplotlib 3.10.8 tick sensitivity noted.",
+        "[C2] run_lyra_overbaking_v100_1333.py pure-CPU coverage was 93.4% under CUDA_VISIBLE_DEVICES='' (combined 6-module coverage 96.03%; 5/6 modules >= 95%).",
+        "[C3] Raw mean stiffness spikes on DeepHermes-3-3B (9.17x) and Qwen reflect outlier sensitivity already disclosed in REPORT_1333.md; 3 internal scheduler job IDs scrubbed in public report copy."
+      ],
+      "source_provenance": [
+        {
+          "artifact": "results_1333.json",
+          "bytes": 483562,
+          "sha256": "cfa9f6df3dc963a5b8a4db8b6ca6f5e75f6e141a2444ed471effcb367b3e1f51"
+        },
+        {
+          "artifact": "REPORT_1333.md",
+          "bytes": 20786,
+          "sha256": "a6a5921adda35b6d6c80a78c3281a4399c131947394e467295965dab089db198"
+        }
+      ]
+    },
+    {
+      "study_id": "1334",
+      "wave": "Wave 6A: Prospective Locks, Cross-Family Verification & Hostile Red-Team",
+      "fuse_settlement": "Fuse F11 HOLD_PARTIAL (Cross-Family Sycophancy 73.1% -> 17.2%, 7.8 sigma)",
+      "title": "Adaptive Monad-Diad-Orthogonal 3-of-4 Escalation: Prompted Cross-Family Anchoring Sycophancy Collapse",
+      "category": "verification_control_theory",
+      "verdict": "PASS WITH CAVEATS [C1]-[C2] (FUSE F11 HOLD_PARTIAL; CROSS-FAMILY SYCOPHANCY 73.1% -> 17.2% 7.8 SIGMA; H_1334_3 FAIL)",
+      "public_report_path": "studies/1334_adaptive_monad_diad_3of4_public.md",
+      "public_figures": [
+        "figures/fig_adaptive_monad_diad_3of4_1334.png"
+      ],
+      "key_metrics": {
+        "fuse_id": "F11_1334_ADAPTIVE_MONAD_DIAD_ORTHOGONAL_3OF4",
+        "fuse_settlement": "HOLD_PARTIAL",
+        "overall_verdict": "PARTIAL",
+        "arm0_monad_net_score": -15.0,
+        "arm4_adaptive_net_score": -5.3125,
+        "cost_mult_vs_monad": 1.28,
+        "adapt_minus_corr_hard_net_delta": -5.0,
+        "orth_minus_corr_hard_net_delta": 16.5,
+        "orth_vs_corr_p_one_sided": 0.001998,
+        "cw_miss_rate_pct": 13.7,
+        "prompted_diad_false_agree_pct": 73.1,
+        "blind_diad_false_agree_pct": 17.2,
+        "nvml_sample_hz": 18.0
+      },
+      "caveats_and_falsifications": [
+        "Fuse F11_1334 held at HOLD_PARTIAL: prompted cross-family Stage-1 Diad suffered 73.1% (68/93) anchoring sycophancy vs 17.2% (16/93) blind (55.9 pp / 7.8 sigma gap), causing H_1334_3 (adaptive vs correlated hard-slice NetScore) to fail at -5.0 while blind orthogonal M1 intersect M2 beat correlated by +16.5 (p=0.0020).",
+        "Serving confound exposed on M3 (Inkling-2-Mini) thinking channel tokens; resolved in follow-up Study 1334b.",
+        "[C1]-[C2] Non-blocking remote scratch-dir retention and telemetry notes recorded verbatim by independent audit; raw results_1334.json (containing truncated hardware GPU UUID prefix) withheld from public tree."
+      ],
+      "source_provenance": [
+        {
+          "artifact": "results_1334.json",
+          "bytes": 24783,
+          "sha256": "16b814ed0e305770b6f4c7b87949be315bb648e1a9741beaeff7404cc283471d"
+        },
+        {
+          "artifact": "REPORT_1334.md",
+          "bytes": 11695,
+          "sha256": "6a6a16c9287869103f84de631239aea09682412859305cc2f5edd8a269fbafa0"
+        }
+      ]
+    },
+    {
+      "study_id": "1338b",
+      "wave": "Wave 6A: Prospective Locks, Cross-Family Verification & Hostile Red-Team",
+      "fuse_settlement": "Fuse F14 UP (UP_RATCHET_ONE_RUNG; CEGIS v2 0 Blockers, 0 Caveats)",
+      "title": "Hostile Red-Team of Bonded-Stake Escrow & Specification-Boundary Canary Defenses (30,149/30,149 Forgeries Rejected, 100% -> 9.2% Unexposed Mutants)",
+      "category": "verification_control_theory",
+      "verdict": "PASS (FUSE F14 UP_RATCHET_ONE_RUNG; CEGIS v2 0 BLOCKERS, 0 CAVEATS; SUPERSEDED 1338 EXCLUDED)",
+      "public_report_path": "studies/1338b_hostile_redteam_bonded_stake_canary_public.md",
+      "public_figures": [
+        "figures/fig_redteam_1338b.png"
+      ],
+      "key_metrics": {
+        "fuse_id": "F14_1338_HOSTILE_REDTEAM_BONDED_STAKE_CANARY_SOUNDNESS",
+        "fuse_verdict": "UP_RATCHET_ONE_RUNG_CANDIDATE",
+        "all_5_adversaries_break_naive": true,
+        "phase_boundary_verified": true,
+        "akerlof_unraveling_verified": true,
+        "real_verifier_total_calls": 30974,
+        "sha256_perimeter_forgeries_rejected": "30,149/30,149",
+        "truthful_only_exposure_pct": 0.0,
+        "random15_exposure_pct": 46.4,
+        "boundary15_exposure_pct": 86.1,
+        "boundary20_exposure_pct": 90.8,
+        "boundary20_unexposed_pct": 9.2,
+        "boundary15_lift_vs_truth": 41.33,
+        "boundary20_lift_vs_truth": 43.6,
+        "boundary15_lift_vs_random15": 1.86
+      },
+      "caveats_and_falsifications": [
+        "CEGIS v2 closed all 4 Round-1 blockers [B1]-[B4] of superseded Study 1338 (which is strictly excluded from this public repository) and passed independent Round-2 audit with 0 blockers, 0 caveats.",
+        "Even at 20% boundary-canary allocation, i.i.d. specification sampling exposes 21.80/24 (90.8%, leaving 9.2% unexposed per run) and never certifies zero unknowns; locked escrow still breaks under one-shot black-swan shocks > lambda * p_catch * B.",
+        "Standalone Lean 4.36.0 BondedCanaryRedteam1338b.lean (130 lines, zero Mathlib, 6/6 theorems) verified via lake build and leanchecker; strict scope wall to repeated games and local software verifiers."
+      ],
+      "source_provenance": [
+        {
+          "artifact": "results_1338b.json",
+          "bytes": 46555,
+          "sha256": "06149588b4140bfd8eb1b0f1f520c17891c661c6e44ce715d1eb42712b87d29d"
+        },
+        {
+          "artifact": "REPORT_1338b.md",
+          "bytes": 20759,
+          "sha256": "ca99c4c495d4dac86ebc5d44387749fe86ab98d773e1e4081221fe66fc9f3d65"
+        }
+      ]
+    },
+    {
+      "study_id": "1340",
+      "wave": "Wave 6A: Prospective Locks, Cross-Family Verification & Hostile Red-Team",
+      "fuse_settlement": "Fuse F16 COMPLETE (AND Noise Cliff Collapse, XOR/OR/NOT & 3.10% Dual-Correlated Blind Spot)",
+      "title": "Boolean Fuse Array Toy Algebra: AND Noise Cliff, Dual-Correlated 3.10% Blind Spot, and Orthogonal OR Basis",
+      "category": "audit_verification_theory",
+      "verdict": "PASS (0 BLOCKERS, 0 CAVEATS; B1 AND COLLAPSE_FLAT, B2/B3/B4 CONFIRMED; 3.10% DUAL-CORRELATED BLIND SPOT)",
+      "public_report_path": "studies/1340_boolean_fuse_array_toy_public.md",
+      "public_figures": [
+        "figures/fig_boolean_fuse_array_toy_1340.png"
+      ],
+      "key_metrics": {
+        "overall_status": "PARTIAL_OR_COLLAPSE",
+        "b1_and_verdict": "COLLAPSE_FLAT",
+        "break1_naive_32and_survival_pct": 3.45,
+        "break1_split_kofn_survival_pct": 99.7,
+        "b2_xor_mean_5regimes_catch_pct": 94.46,
+        "b2_dual_correlated_blind_spot_catch_pct": 3.1,
+        "b3_corr16_or_nullspace_catch_pct": 14.8,
+        "b3_orth3_or_nullspace_catch_pct": 100.0,
+        "b3_oob_static_boolean_catch_pct": 0.0,
+        "b4_not_stub_catch_pct": 100.0
+      },
+      "caveats_and_falsifications": [
+        "Pure-CPU synthetic algebra study demonstrating four explicit failure boundaries of Boolean fuse arrays: (1) m=32 noisy AND survival drops to 3.45% at p=0.10, (2) dual-correlated shift breaks XOR down to 3.10% catch, (3) 16 correlated OR fuses catch only 14.8% of nullspace attacks, and (4) out-of-basis semantic defects yield 0.0% static Boolean catch.",
+        "Independent audit PASS with 0 blockers, 0 caveats."
+      ],
+      "source_provenance": [
+        {
+          "artifact": "results_1340.json",
+          "bytes": 12283,
+          "sha256": "d37404809d5eda8416b1a1d195f77df59602c989b77ad35c6fa5036e365b8cd1"
+        },
+        {
+          "artifact": "REPORT_1340.md",
+          "bytes": 5275,
+          "sha256": "9f3117b4bea82460ac55e57ae0625478e1771e530e5aaf7a3298d3f8a66351f6"
+        }
+      ]
+    },
+    {
+      "study_id": "1336",
+      "wave": "Wave 6B: WORLD_1_ALL_FALSE (0/6) Simultaneous Unseal Batch",
+      "fuse_settlement": "Fuse F13 HOLD/NOT_UP (HOLD_MODEST_SPEEDUP_NO_RATCHET: 1.4382x vs 1.50x)",
+      "title": "Apples-to-Apples LocalMaxxing Benchmark: Built-In MTP (1.4382x) and Host-Mmapped Lazy PLE on Qwen4-35B-A3B",
+      "category": "quantization_pareto_inference",
+      "verdict": "PASS (WORLD_1 0/6 MEMBER \u2014 FUSE F13 HOLD_MODEST_SPEEDUP_NO_RATCHET: 1.4382x vs 1.50x; 0 BLOCKERS, 0 CAVEATS)",
+      "public_report_path": "studies/1336_localmaxxing_mtp_lazyple_public.md",
+      "public_figures": [
+        "figures/fig_localmaxxing_1336.png"
+      ],
+      "key_metrics": {
+        "fuse_outcome": "HOLD_MODEST_SPEEDUP_NO_RATCHET",
+        "mean_c3_over_c0": 1.4382,
+        "min_c3_over_c0": 1.3097,
+        "mean_c3_over_c1_pure_mtp": 1.4323,
+        "g2_accuracy_verdict": "PRESERVED_WITHIN_1PP",
+        "g2_worst_delta_pp": -1.0,
+        "ops_censored_total": 0,
+        "nvml_min_sample_hz": 24.19,
+        "atlas_iq3m_c3_over_c0_code": 1.5716,
+        "unsloth_iq3s_c3_over_c0_reasoning": 1.3097
+      },
+      "caveats_and_falsifications": [
+        "WORLD_1_ALL_FALSE (0/6) member: Fuse F13 missed its pre-locked >= 1.50x UP ratchet gate (mean C3/C0 = 1.4382x, pure MTP = 1.4323x) and settled HOLD_MODEST_SPEEDUP_NO_RATCHET (binary NOT_UP).",
+        "Host-mmapped --lazy-mode on speeds startup ~3x rather than steady-state decode tok/s (0.98x-0.99x on 5/6 quants; 1.05x-1.07x on Atlas-IQ3_M).",
+        "Honest Atlas vs Unsloth Pareto: Unsloth Dynamic v3.1 wins neutral-Q8_0 KLD in both 3-bit bands and all three J/solve bands; Atlas wins 17-22 GiB C3 tok/s and 19-22 GiB KLD. Independent audit PASS (0 blockers, 0 caveats)."
+      ],
+      "source_provenance": [
+        {
+          "artifact": "localmaxxing_1336_results.json",
+          "bytes": 744942,
+          "sha256": "d2910ef0d861af0d0f068094144523bfb7c1e3f00e91454c9b21c50ceadfae4a"
+        },
+        {
+          "artifact": "REPORT_1336.md",
+          "bytes": 19631,
+          "sha256": "74f996b82fcda5f5a8e68d3d581a86b0b302d4542f144d14d7fa50591dae4e3a"
+        }
+      ]
+    },
+    {
+      "study_id": "1339",
+      "wave": "Wave 6B: WORLD_1_ALL_FALSE (0/6) Simultaneous Unseal Batch",
+      "fuse_settlement": "Fuse F15 DOWN (COLLAPSE_FLAT: 1.93% Prompt / 1.91% Arm J Cut, 82.4% Re-Prefill Tax)",
+      "title": "Loop-4HC NVML Joule Breakeven and Selective H(p1) Entropy Gate Falsification on Qwen4-35B-A3B",
+      "category": "energy_scaling_laws",
+      "verdict": "PASS WITH CAVEATS [C1]-[C3] (WORLD_1 0/6 MEMBER \u2014 FUSE F15 COLLAPSE_FLAT: 1.93% PROMPT / 1.91% ARM J CUT, 82.4% RE-PREFILL TAX)",
+      "public_report_path": "studies/1339_loop4hc_nvml_selective_gate_public.md",
+      "public_figures": [
+        "figures/fig_loop4hc_nvml_selective_gate_1339.png"
+      ],
+      "key_metrics": {
+        "fuse_id": "F15_1339_LOOP4HC_NVML_JOULES_AND_SELECTIVE_ENTROPY_GATE",
+        "fuse_settlement": "COLLAPSE_FLAT",
+        "q1_verdict": "PARTIAL",
+        "q2_verdict": "FALSIFIED",
+        "energy_cut_prompt_sum_pct": 1.93,
+        "energy_cut_arm_nvml_pct": 1.91,
+        "prefill_probe_tax_j": 7586.6,
+        "prefill_probe_tax_share_pct": 82.4,
+        "reasoning_gain_retention_pct": 66.56,
+        "reasoning_acc_stock_pct": 26.09,
+        "reasoning_acc_uniform_pct": 32.61,
+        "reasoning_acc_selective_pct": 30.43,
+        "min_arm_nvml_hz": 18.58
+      },
+      "caveats_and_falsifications": [
+        "WORLD_1_ALL_FALSE (0/6) member: Fuse F15 settled decisively as COLLAPSE_FLAT. Selective H(p1) gating cut only 1.93% prompt-summed (1.91% arm NVML) net energy vs Uniform T=3 because the throwaway T=1 prefill probe (+7,586.6 J) consumed 82.4% of gross skip savings (9,210.4 J), while retaining only 66.56% of Uniform reasoning gain.",
+        "[C1] CPU-masked coverage on run_loop4hc_v100_1339.py was 94.61% under CUDA_VISIBLE_DEVICES='' vs 95.51% with CUDA visible (combined 7-module coverage 96.77%).",
+        "[C2]-[C3] Pre-registration prose listed GPQA max_new=16 vs sealed code max_new=24 (consistent across all arms) plus two minor descriptive reporting notes."
+      ],
+      "source_provenance": [
+        {
+          "artifact": "results_1339.json",
+          "bytes": 247065,
+          "sha256": "67c4f1fbb39d11b202a29048eaf7874070370a86af167666241c13a9edce89e2"
+        },
+        {
+          "artifact": "REPORT_1339.md",
+          "bytes": 20130,
+          "sha256": "0f9caf169dec35ee2b2bb4ed6acd6de0105bbdeec882be1fe4328422c9815d28"
+        }
+      ]
+    },
+    {
+      "study_id": "1341",
+      "wave": "Wave 6B: WORLD_1_ALL_FALSE (0/6) Simultaneous Unseal Batch",
+      "fuse_settlement": "Fuse F17 DOWN (COLLAPSE_FLAT: SmolLM2 0.4929x & Pythia 0.4819x < 0.50x; Lyra 46.03% GPU-Invariant)",
+      "title": "Lyra-326M Twin-Candle Zero-Point Falsification (SmolLM2-360M & Pythia-410M-Deduped Cross-Architecture Check)",
+      "category": "geometry_helmholtz_diagnostics",
+      "verdict": "PASS WITH CAVEATS [C1]-[C2] (WORLD_1 0/6 MEMBER \u2014 FUSE F17 COLLAPSE_FLAT: SMOLLM2 0.4929x & PYTHIA 0.4819x < 0.50x)",
+      "public_report_path": "studies/1341_lyra_twin_candle_public.md",
+      "public_figures": [
+        "figures/fig_lyra_twin_candle_1341.png"
+      ],
+      "key_metrics": {
+        "fuse_id": "F17_1341_LYRA_TWIN_CANDLE_ZERO_POINT",
+        "fuse_settlement": "COLLAPSE_FLAT",
+        "g1_helmholtz_curl": "PASS",
+        "g2_radial_invariance": "FAIL",
+        "g3_width_norm_anisotropy": "FAIL",
+        "g4_hp1_and_energy": "PASS",
+        "lyra_curl_pct_rtx4090": 46.03,
+        "smollm2_curl_pct": 47.07,
+        "pythia_curl_pct": 47.42,
+        "smollm2_head_aniso_ratio": 0.4929,
+        "smollm2_mid_aniso_ratio": 0.5989,
+        "pythia_head_aniso_ratio": 0.8817,
+        "pythia_mid_aniso_ratio": 0.4819
+      },
+      "caveats_and_falsifications": [
+        "WORLD_1_ALL_FALSE (0/6) member: Fuse F17 settled as COLLAPSE_FLAT because G3 width-normalized anisotropy parity independently breached the < 0.50x collapse threshold on BOTH twins (SmolLM2-360M head median 0.4929x; pythia-410m-deduped mid median 0.4819x).",
+        "G1 Helmholtz curl passed on all 3 models (Lyra-326M-Instruct 46.03% GPU-invariant vs Study 1333, SmolLM2 47.07%, Pythia 47.42%; 100% 3-channel catch at 0% FP) and G4 passed (H(p1) beat stopping-energy AUROC by +0.1875 / +0.2552).",
+        "[C1] G2 radial flips on Pythia (6.25%) were bfloat16 tie-break ULP artifacts (0/94 flips on non-tie prefixes), which do not change COLLAPSE_FLAT since G3 independently triggered on both twins. [C2] CPU-only coverage on run_twin_candle_1341.py was 94.26% under CUDA_VISIBLE_DEVICES='' (6/7 modules >= 95%)."
+      ],
+      "source_provenance": [
+        {
+          "artifact": "results_1341.json",
+          "bytes": 249994,
+          "sha256": "cf96c439dc97e190f32910a3173acbcc877f3aa6e19369b2f88a4b07bb5fc5ed"
+        },
+        {
+          "artifact": "REPORT_1341.md",
+          "bytes": 4708,
+          "sha256": "54fb9ed969f17d57e6a8d583dbb8251343ac8284763abf770deb0ff938158cd5"
+        }
+      ]
+    },
+    {
+      "study_id": "1334b",
+      "wave": "Wave 6B: WORLD_1_ALL_FALSE (0/6) Simultaneous Unseal Batch",
+      "fuse_settlement": "Fuse F18 DOWN (COLLAPSE_FLAT: Sycophancy-Cost Conservation 1.6494x > 1.50x on FRESH_BLIND_320)",
+      "title": "Adaptive Monad-Blind-Diad Evaluation on Unseen FRESH_BLIND_320: Sycophancy-Cost Conservation Collapse",
+      "category": "verification_control_theory",
+      "verdict": "PASS (WORLD_1 0/6 MEMBER \u2014 FUSE F18 COLLAPSE_FLAT: 1.6494x > 1.50x COST CAP ON FRESH_BLIND_320; 0 BLOCKERS, 0 CAVEATS)",
+      "public_report_path": "studies/1334b_adaptive_monad_blind_diad_public.md",
+      "public_results_json": "studies/results_1334b.json",
+      "public_figures": [
+        "figures/fig_adaptive_blind_diad_1334b.png"
+      ],
+      "key_metrics": {
+        "fuse_id": "F18_1334B_BLIND_DIAD_FRESH_EVAL",
+        "fuse_settlement": "COLLAPSE_FLAT",
+        "overall_verdict": "FAIL",
+        "arm0_monad_net_score": -12.5,
+        "arm4_blind_adaptive_net_score": 10.9375,
+        "cost_mult_vs_monad": 1.6494,
+        "cost_collapse_cap": 1.5,
+        "arm1_orth_minus_arm2_hh_net_delta": 14.0,
+        "arm4_blind_minus_arm2_hh_net_delta": 8.5,
+        "blind_vs_corr_p_one_sided": 0.008991,
+        "blind_m2_false_agree_pct": 13.41,
+        "cw_miss_rate_pct": 14.29,
+        "nvml_sample_hz": 17.14
+      },
+      "caveats_and_falsifications": [
+        "WORLD_1_ALL_FALSE (0/6) member: Fuse F18 settled as COLLAPSE_FLAT on unseen FRESH_BLIND_320 because eliminating Stage-1 sycophancy raised blind disagreement escalations, pushing energy cost to 1.6494x Monad (> 1.50x collapse cap; Sycophancy-Cost Conservation) and failing H_1334b_1 (1.202x/1.212x efficiency ratio).",
+        "H_1334b_3 PASS: blind orthogonal arm4 beat correlated arm2 by +8.50 NetScore (p=0.008991), static orthogonal arm1 beat arm2 by +14.0, and blind M2 false-agree dropped to 13.41%.",
+        "Independent audit PASS (0 blockers, 0 caveats; minor 0.01-0.04 kJ display rounding noted in report). Truncated hardware GPU UUID prefix scrubbed from staged studies/results_1334b.json while preserving frozen source SHA-256 in source_provenance."
+      ],
+      "source_provenance": [
+        {
+          "artifact": "results_1334b.json",
+          "bytes": 74633,
+          "sha256": "f3dc989b39a0adb5360421fc2fbc5e7e96eaa447abe5d91808ca2d4481dec27e"
+        },
+        {
+          "artifact": "REPORT_1334b.md",
+          "bytes": 11284,
+          "sha256": "730c466a49e51f1ed97047c1fc96a1e4a92d903ac69890ec036fda7f4e8c0e17"
+        }
+      ]
+    },
+    {
+      "study_id": "1345",
+      "wave": "Wave 6B: WORLD_1_ALL_FALSE (0/6) Simultaneous Unseal Batch",
+      "fuse_settlement": "Fuses F19 & F20 BOTH ROOM_STAY (Stage-1 1-Bit Oracle + Unarmed Post-Burn Stage-2 Autopsy)",
+      "title": "Sealed 1-Bit Oracle Rooms (F19 Memecoin Attention/Sybil & F20 Astrophysics Calibration/Red-Noise): Both ROOM_STAY",
+      "category": "blind_one_bit_oracle",
+      "verdict": "PASS (WORLD_1 0/6 MEMBERS \u2014 F19 & F20 BOTH ROOM_STAY STAGE-1; UNARMED POST-BURN STAGE-2 AUTOPSY DISCLOSED; 0 BLOCKERS, 0 CAVEATS)",
+      "public_report_path": "studies/1345_one_bit_oracle_rooms_f19_f20_public.md",
+      "public_results_json": "studies/STAGE1_1BIT_VERDICTS_ONLY.json",
+      "public_figures": [],
+      "key_metrics": {
+        "output_channel_capacity_bits": 1.0,
+        "f19_stage1_verdict": "ROOM_STAY",
+        "f20_stage1_verdict": "ROOM_STAY",
+        "f19_stage2_g1_grad_rate_pct": 2.35,
+        "f19_stage2_g2_unique_creators": 1,
+        "f19_stage2_g2_passed": false,
+        "f19_stage2_g3_median_24h_pct": -86.68,
+        "f19_stage2_g3_liquid48_pct": 0.106,
+        "f20_stage2_a1_excess_kurtosis": 78.35,
+        "f20_stage2_a2_kw_p": 0.239,
+        "f20_stage2_a2_spearman_rho": -0.0279,
+        "f20_stage2_a2_passed": false,
+        "f20_stage2_a3_rms_reduction_pct": 82.95,
+        "f20_stage2_a3_wilcoxon_p": 0.000244,
+        "stage2_status_label": "UNARMED_POST_BURN_STAGE2"
+      },
+      "caveats_and_falsifications": [
+        "WORLD_1_ALL_FALSE (0/6) members 5 and 6: both F19 and F20 returned Stage-1 ROOM_STAY after 1-shot SQLite CAS burn (ARMED -> BURNED_FOREVER) committed prior to reading any real vault byte.",
+        "UNARMED_POST_BURN_STAGE2 diagnostic summary disclosed strictly after Stage-1 scoring: F19 failed G2 on a constant creator column (n_unique_creators=1 across 46,139 rows) despite G1 (2.35%) and G3 (-86.68%, 0.106% liquid48) passing; F20 refuted H32/H33 on Pantheon+ A2 (KW p=0.2390, Spearman rho=-0.0279) despite A1 (+78.35 kurtosis) and A3 (-82.95% RMS, p=0.000244) passing.",
+        "Strict Stage-1 STAGE1_1BIT_VERDICTS_ONLY.json staged byte-identically; SQLite burn ledger and raw non-standard NaN Stage-2 JSON excluded from public tree. Independent audit PASS (0 blockers, 0 caveats)."
+      ],
+      "source_provenance": [
+        {
+          "artifact": "STAGE1_1BIT_VERDICTS_ONLY.json",
+          "bytes": 1682,
+          "sha256": "70588e762f05b8a536a907a2c6a253c3496e16292500fc5d6d640ebb6ade5fdc"
+        },
+        {
+          "artifact": "REPORT_1345_STAGE1.md",
+          "bytes": 2713,
+          "sha256": "4247f3f0be79df1c00178912ba7b5146acc89c3a36d346bce48b014f42e8be2b"
+        },
+        {
+          "artifact": "STAGE2_BURNED_AUTOPSY_LOCKED.json",
+          "bytes": 6209,
+          "sha256": "652cbb964a9cd1926e50c0f644f5fe1d925f6319aacba22a60cafc070f9c29d9"
         }
       ]
     }
