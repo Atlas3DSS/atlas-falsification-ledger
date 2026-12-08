@@ -159,3 +159,7 @@ All `24` Commit #3 audited studies, standalone hardened `tools/atlas_quant_detec
 
 - Every file in `staged_repo/` is verified by `audit_staged_tree()` rejecting internal hostnames (including underscore-bound forms), local filesystem paths, full or truncated GPU hardware UUIDs and prefix fields, scheduler IDs, agent handles, credentials, raw weights/databases/CSVs, superseded Study `1338`, `PROPOSAL_INPUT_v1.md`, `PRE_REGISTERED_1332.md`, `ledger_snapshot_1328b.json`, raw `results_1316.json`, `STAGE2_BURNED_AUTOPSY_LOCKED.json`, unexpected PNG text metadata chunks, non-standard JSON constants (`NaN`/`Infinity`), broken relative Markdown links/embeds, and promotions of still-in-flight studies.
 - Verify all staged files locally with `sha256sum -c SHA256SUMS.txt`.
+
+---
+
+*Open frontier questions & prior-art calls: [nulspec.com/questions](https://nulspec.com/questions/) · Minimal Viable Corpus v1.1 (`btih:6bb952396faccd6d30d9b3e5b76d51b30582cc0b`) — pointers to earlier work or concrete counterexamples are welcome.*
