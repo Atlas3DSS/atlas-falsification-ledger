@@ -1,0 +1,108 @@
+{
+  "certifies_zero_unknowns": false,
+  "credits": {
+    "primary_spark": "Vivien Cheng (Stanford Hazy Research) — public X/Twitter post introducing Plato's Key (Cheng, Liu, Yau, & Re, 2026)",
+    "speech_neuron_catalog": "areu01or00/qwen-tts-neuron-mapping (417 Qwen3-TTS 0.6B speech neurons)"
+  },
+  "entries": [
+    {
+      "id": "PRIOR_P01",
+      "kind": "prior_art_anchor",
+      "live_urls": [
+        "https://github.com/Atlas3DSS/platos-key-swiglu-pullback",
+        "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+        "https://github.com/areu01or00/qwen-tts-neuron-mapping"
+      ],
+      "status": "PRIOR_ART_ANCHOR",
+      "summary": "Foundational attribution to Vivien Cheng, Jerry Liu, Morris Yau, & Chris Re (Stanford Hazy Research, Plato's Key), areu01or00/qwen-tts-neuron-mapping, and model-stitching / gated-MLP prior art."
+    },
+    {
+      "id": "FM-01",
+      "kind": "falsified_and_partial_survival",
+      "live_urls": [
+        "https://github.com/Atlas3DSS/platos-key-swiglu-pullback",
+        "https://atlas3dss.github.io/platos-key-swiglu-pullback/"
+      ],
+      "metrics": {
+        "arm_c_61kb_overall_wer": 0.0091,
+        "arm_c_61kb_payload_bytes": 61448,
+        "arm_c_native_agreement": "4/5",
+        "arm_c_prereg_direction": "3/5",
+        "dense_l27_margin": 0.0087,
+        "dense_text_margin": 0.022,
+        "gemma4_l24_strict_nonlatin_auroc": 0.6386,
+        "gemma4_l28_exploratory_auroc": 0.7839,
+        "reverse_tok12hz_lpc_voicing": 0.0,
+        "sparse_17_switches_direct_ridge_r": 0.6007,
+        "sparse_17_switches_dualweight_r": 0.9159,
+        "sparse_17_switches_holm_p": 4.58e-05
+      },
+      "status": "PARTIAL_SURVIVAL_AND_FALSIFICATIONS",
+      "summary": "Dense L27 speech and dense text collapse to linear ridge; Gemma-4 L24 strict Latin-free recovery falsifies (L28 exploratory); text write fails 15/15 cells; 17/17 sparse speech switches survive at 12.5 Hz (8.2 KB/neuron, donor evicted)."
+    },
+    {
+      "id": "FM-02",
+      "kind": "falsified_with_near_miss",
+      "live_urls": [
+        "https://github.com/Atlas3DSS/platos-key-swiglu-pullback/tree/main/experiments/06_global_text_manifold_dual_h3_part1",
+        "https://huggingface.co/Atlas3D/platos-flashlight-speech-stage0-keys"
+      ],
+      "metrics": {
+        "geospatial_n_languages": 26796,
+        "m3_panphon_prosody_4d_best_holm_p": 0.0519,
+        "m3_panphon_prosody_4d_n_ood_families": 12,
+        "m3_panphon_prosody_4d_rigid_range": [
+          0.5983,
+          0.807
+        ],
+        "m5_m6_dual_h3_verdict": "BOTH_H3_NULL"
+      },
+      "status": "FALSIFIED_WITH_NEAR_MISS",
+      "summary": "Global text phylogeny (M1), WALS prosody typology (M4), and Dual-H3 (M5/M6) all falsify (BOTH_H3_NULL); M3_PANPHON_PROSODY_4D beats skewed Ridge on 6/6 banks (+0.60..+0.81) but misses Holm alpha=0.05 (p=0.0519 on n=12)."
+    },
+    {
+      "id": "FM-03",
+      "kind": "falsified_1hop_survived_anchor",
+      "live_urls": [
+        "https://github.com/Atlas3DSS/platos-key-swiglu-pullback/tree/main/experiments/05_speech_talker_vs_text_tts_part2",
+        "https://huggingface.co/Atlas3D/platos-flashlight-speech-stage0-keys"
+      ],
+      "metrics": {
+        "speech_anchor_06b_17b_rsa": 0.9748,
+        "speech_anchor_06b_17b_skew_tax": 0.0009,
+        "speech_anchor_06b_17b_stiefel_r": 0.8884,
+        "speech_anchor_17b_06b_stiefel_r": 0.9238,
+        "text_4b_to_06b_stiefel_r": 0.1225,
+        "text_4b_to_17b_stiefel_r": 0.1407
+      },
+      "status": "FALSIFIED_1HOP_SURVIVED_ANCHOR",
+      "summary": "Direct 1-hop Text->TTS falsifies (BOTH_NULL, +0.1225/+0.1407) with isolated single-switch hints (L26#281 +0.4612, L21#1474 +0.4866), while Speech-to-Speech Talker Anchor (0.6B <-> 1.7B) survives rigidly."
+    },
+    {
+      "id": "FM-04",
+      "kind": "survived_with_physics_seam",
+      "live_urls": [
+        "https://github.com/Atlas3DSS/platos-key-swiglu-pullback/tree/main/experiments/04_speech_prosody_mosaic_stage0",
+        "https://huggingface.co/Atlas3D/platos-flashlight-speech-stage0-keys"
+      ],
+      "metrics": {
+        "contour_loo_acc": 1.0,
+        "double_held_out_ambient_r": 0.3392,
+        "simultaneous_gpa_3family_r": 0.7248,
+        "simultaneous_gpa_expanded_r": 0.6423,
+        "text_null_variance": 0.0,
+        "unseen_carrier_ambient_r": 0.3312,
+        "unseen_carrier_holm_p": 0.0042,
+        "unseen_seed_ambient_r": 0.8431,
+        "voiceless_wavlm_qwen_tok_holm_p": 0.1722,
+        "voiceless_wavlm_qwen_tok_r": 0.2105
+      },
+      "status": "SURVIVED_WITH_PHYSICS_SEAM",
+      "summary": "Stage 0 v4 constant-carrier ambient rigid O(d) speech prosody mosaic survives across Whisper, WavLM, and Qwen3-TTS-Tokenizer-12Hz (0.0 text null, 100% contour LOO), with voiceless F0=0 physics seam pinned."
+    }
+  ],
+  "license": "Apache-2.0",
+  "repository": "frm-falsified-maybes",
+  "schema": "frm_falsified_maybes.registry/v1",
+  "thin_links_only": true
+}

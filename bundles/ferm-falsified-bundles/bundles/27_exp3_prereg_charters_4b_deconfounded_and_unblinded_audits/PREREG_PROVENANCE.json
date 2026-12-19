@@ -1,0 +1,147 @@
+{
+  "schema": "bundle27_prereg_provenance/v1",
+  "created_utc": "2026-12-13T19:08:00Z",
+  "certifies_zero_unknowns": false,
+  "purpose": "Cryptographically anchor timestamped pre-registered Experiment 3 charters (3.A-3.D, synced with rule_0_recursive_blind_hostile_lit_review two-sided Monkey Bound limiter and 3.C/3.D proper-scoring calibration traps) and Fold 1/2 4B de-confounded replot artifacts by recording exact pre-scrub local SHA-256 digests alongside public scrubbed SHA-256 digests.",
+  "scrub_policy": {
+    "local_absolute_paths": "Replaced local filesystem prefixes with neutral <local-results>/, <local-corpus>/, or repo-relative prereg_charters/ paths.",
+    "local_mount_paths": "Replaced local storage mount prefixes with neutral <local-models>/ placeholders.",
+    "internal_scheduler_token": "Replaced internal scheduler wrapper token with neutral LOCAL_SCHEDULER identifier.",
+    "local_host_identifiers": "Replaced local host aliases and prefixes with neutral architecture identifiers (local_sm70_32gb_gpu, local_sm120a_rtx_pro_6000_blackwell_96gb, sm_70).",
+    "internal_ops_metadata_and_vault_names": "Replaced internal operational log/agent/vault filenames and colloquial nicknames with descriptive public placeholders (<gate0-*>, <target-vault-*>, baseline_comparator_policy, EXPERIMENT_2_AUDIT_CLOSEOUT, unmoored_orthogonal_seam_probes).",
+    "re_rendered_public_layout_and_title_polish": "Re-rendered the public Fold 1/2 4B PNG from the exact same immutable Fold 1/2 inputs to eliminate label/whisker overlaps and colloquial title wording while leaving the original archived local PNG untouched.",
+    "hypotheses_or_gates_modified": false
+  },
+  "charters": [
+    {
+      "experiment_designation": "EXPERIMENT_3A",
+      "id": "EXPERIMENT_3A_BLIND_OMNI_EXP1_AUDIT",
+      "status": "PRE_REGISTERED_CONDITIONAL_ON_EXPERIMENT_2_CLOSEOUT",
+      "created_utc": "2026-12-13T17:47:57.153305+00:00",
+      "public_relpath": "prereg_charters/POST_EXP2_BLIND_OMNI_EXP1_AUDIT_CHARTER.json",
+      "original_prescrub_sha256": "6bf07e4570044086477419c14c75aa9843d92525aab6d78f35d66a3e27c150e8",
+      "original_prescrub_bytes": 7637,
+      "public_scrubbed_sha256": "3007aed2033e3283e0dd666e11b6f89590da7d5a3c5d8517c4e5e91baff02b74",
+      "public_scrubbed_bytes": 7369,
+      "semantic_content_altered": false,
+      "scrub_categories_applied": [
+        "local_absolute_paths",
+        "local_mount_paths",
+        "internal_ops_metadata_and_vault_names"
+      ],
+      "updated_utc": "2026-12-13T17:54:02.156898+00:00"
+    },
+    {
+      "experiment_designation": "EXPERIMENT_3B",
+      "id": "EXPERIMENT_3B_2X2_DYAD_TILE",
+      "status": "PRE_REGISTERED_CONDITIONAL_ON_EXPERIMENT_3A_COMPLETION_ONLY",
+      "created_utc": "2026-12-13T17:51:15.109947+00:00",
+      "public_relpath": "prereg_charters/EXPERIMENT_3B_2X2_DYAD_TILE_CHARTER.json",
+      "original_prescrub_sha256": "014f3594850820145501be2632d6ced910a69ea8f9cc4cf31ec4439aeedce018",
+      "original_prescrub_bytes": 5292,
+      "public_scrubbed_sha256": "c71d13b9e4748e44f78dcc11302a89d7188bf1b6b7daed28b54baa27c0a060ca",
+      "public_scrubbed_bytes": 5236,
+      "semantic_content_altered": false,
+      "scrub_categories_applied": [
+        "local_absolute_paths",
+        "internal_scheduler_token",
+        "internal_ops_metadata_and_vault_names"
+      ],
+      "updated_utc": "2026-12-13T17:54:02.156898+00:00"
+    },
+    {
+      "experiment_designation": "EXPERIMENT_3C",
+      "id": "EXPERIMENT_3C_EMBARRASS_VIA_FLEX",
+      "status": "PRE_REGISTERED_CONDITIONAL_ON_EXPERIMENT_2_CLOSEOUT",
+      "created_utc": "2026-12-13T18:16:00+00:00",
+      "public_relpath": "prereg_charters/EXPERIMENT_3C_EMBARRASS_VIA_FLEX_CHARTER.json",
+      "original_prescrub_sha256": "e498c53f5acc8205d574ce5a1b1e8a81d65442ec5bed5caf2069077d362734f0",
+      "original_prescrub_bytes": 11741,
+      "public_scrubbed_sha256": "b4e107fec38d9fc5a9b8afc603a53e4d571ca25b606a82e23f0f650f0fbb5836",
+      "public_scrubbed_bytes": 11014,
+      "semantic_content_altered": false,
+      "scrub_categories_applied": [
+        "local_absolute_paths",
+        "internal_scheduler_token",
+        "local_host_identifiers",
+        "internal_ops_metadata_and_vault_names"
+      ]
+    },
+    {
+      "experiment_designation": "EXPERIMENT_3D",
+      "id": "EXPERIMENT_3D_UNMOORED_ORTHOGONAL_SEAM_PROBES",
+      "status": "PRE_REGISTERED_LAST_AND_DETERMINISTIC_NO_OWNER_UNLESS_FUSE_POPS",
+      "created_utc": "2026-12-13T18:17:30+00:00",
+      "public_relpath": "prereg_charters/EXPERIMENT_3D_UNMOORED_ORTHOGONAL_PROBES_CHARTER.json",
+      "original_prescrub_sha256": "afb5cdbb0453c2c2a5d5463c3dcf36e3b7caadfb7526677b36ddee3fcbda72ca",
+      "original_prescrub_bytes": 5190,
+      "public_scrubbed_sha256": "41dad959430d0602b427fbd8732969f9e05c20b808877d06e5205adafebb5afb",
+      "public_scrubbed_bytes": 5006,
+      "semantic_content_altered": false,
+      "scrub_categories_applied": [
+        "local_absolute_paths",
+        "internal_scheduler_token",
+        "local_host_identifiers",
+        "internal_ops_metadata_and_vault_names"
+      ]
+    }
+  ],
+  "replot_artifacts": [
+    {
+      "public_relpath": "4b_deconfounded_replot/LANDING_VS_LINE_4B_DECONFOUNDED.png",
+      "original_prescrub_sha256": "29f05ca7e1ff469a8bbe8d3e53ba65ab0350745209c90deccfa0a8f38359b93d",
+      "original_prescrub_bytes": 889635,
+      "public_scrubbed_sha256": "a622ad0aad0b4efaef769681e279479d6e7ce33ae70e4c39ea6dc2f65e27abb9",
+      "public_scrubbed_bytes": 894276,
+      "byte_identical": false,
+      "scrub_categories_applied": [
+        "re_rendered_public_layout_and_title_polish"
+      ],
+      "provenance_note": "Re-rendered from the exact same immutable Fold 1/2 4B and E2-T6 stock JSON inputs using the public scrubbed script to remove colloquial title wording and resolve label/whisker overlaps; all plotted values, Wilson CIs, and Fisher p-values are mathematically identical."
+    },
+    {
+      "public_relpath": "4b_deconfounded_replot/LANDING_VS_LINE_4B_DECONFOUNDED_AUDIT.json",
+      "original_prescrub_sha256": "497656ca9a23ec16dca2ad2bb6ef47f5dfa11e61a99df7a3b100a33e8db080ce",
+      "original_prescrub_bytes": 1425,
+      "public_scrubbed_sha256": "26ce87b9b958e7a9c994ece035b02a5c43cef05fc4a6fdabc85c1a95feaa8f82",
+      "public_scrubbed_bytes": 1339,
+      "byte_identical": false,
+      "scrub_categories_applied": [
+        "local_absolute_paths",
+        "sealed_holdout_key_neutralized",
+        "updated_public_png_sha256"
+      ],
+      "provenance_note": "Generated directly by the public scrubbed replot script with identical statistical outputs and public PNG SHA-256."
+    },
+    {
+      "public_relpath": "4b_deconfounded_replot/render_landing_vs_line_4b_deconfounded.py",
+      "original_prescrub_sha256": "63e170da97229d4d4bfce2a2719495e36457e1beb0eb54230c4cf78f528b2e96",
+      "original_prescrub_bytes": 31547,
+      "public_scrubbed_sha256": "7a89cb08cdd9e2fa3642e4bc9662860a01c077ce26064c52441f9da842bfd2e5",
+      "public_scrubbed_bytes": 33192,
+      "byte_identical": false,
+      "scrub_categories_applied": [
+        "local_absolute_paths",
+        "hardcoded_venv_removed",
+        "sealed_guard_names_parameterized",
+        "cli_args_added",
+        "label_layout_and_title_polish"
+      ],
+      "provenance_note": "PII-scrubbed, CLI-parameterized public version of the replot renderer with resolved label/whisker placements and date-stamped title."
+    }
+  ],
+  "toplevel_falsifiable_claim": {
+    "id": "EXPERIMENT_3_TOPLEVEL_FALSIFIABLE_CLAIM",
+    "status": "PRE_REGISTERED_BEFORE_EXP2_CLOSEOUT_AND_BEFORE_EXP3_EXECUTION",
+    "created_utc": "2026-12-13T19:07:30+00:00",
+    "public_relpath": "prereg_charters/EXPERIMENT_3_TOPLEVEL_FALSIFIABLE_CLAIM.json",
+    "original_prescrub_sha256": "5eafdd2123b78948ec765211aec52c9ffd0390bb590b5122bb654c2f177c5f83",
+    "original_prescrub_bytes": 2980,
+    "public_scrubbed_sha256": "5eafdd2123b78948ec765211aec52c9ffd0390bb590b5122bb654c2f177c5f83",
+    "public_scrubbed_bytes": 2980,
+    "byte_identical": true,
+    "semantic_content_altered": false,
+    "scrub_categories_applied": [],
+    "linked_charters_match_prescrub_sha256": true
+  }
+}

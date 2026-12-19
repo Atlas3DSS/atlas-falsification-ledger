@@ -1,0 +1,63 @@
+{
+  "bucket": "context_failed_1x",
+  "bundle_id": "10_chain_cf05",
+  "certifies_zero_unknowns": false,
+  "claim_id": "cf05_two_band_wasteheat_identifiability_and_beam_ppv",
+  "counterfactual_pairs_tested": 1,
+  "metrics": {
+    "arm3_natural_beta0_pass_rate": 0.4567,
+    "arm3_natural_beta1_pass_rate": 0.2833,
+    "arm3_parallax_lt_0p2mas_frac": 0.5925,
+    "arm3_zero_discretion_verdict": "PASS_SCREEN_CONFOUNDED_NATURAL_FPR",
+    "cand_f_wright2010_consistent_beta_solutions": [
+      {
+        "beta": 0,
+        "gamma_bol_pct": 4.48,
+        "l_ir_lstar_pct": 4.69,
+        "t_ex_k": 111.3
+      },
+      {
+        "beta": 1,
+        "gamma_bol_pct": 3.53,
+        "l_ir_lstar_pct": 3.66,
+        "t_ex_k": 96.7
+      },
+      {
+        "beta": 2,
+        "gamma_bol_pct": 2.89,
+        "l_ir_lstar_pct": 2.97,
+        "t_ex_k": 87.5
+      }
+    ],
+    "hotdog_r1": {
+      "after_spec_filter": 1.41,
+      "ppv": 0.4143,
+      "radius_arcsec": 1.0,
+      "raw_alignments": 141.37
+    },
+    "hotdog_r2": {
+      "after_spec_filter": 5.65,
+      "ppv": 0.1503,
+      "radius_arcsec": 2.0,
+      "raw_alignments": 565.49
+    },
+    "hotdog_r3": {
+      "after_spec_filter": 12.72,
+      "ppv": 0.0729,
+      "radius_arcsec": 3.0,
+      "raw_alignments": 1272.35
+    },
+    "hotdog_r6": {
+      "after_spec_filter": 50.89,
+      "ppv": 0.0193,
+      "radius_arcsec": 6.0,
+      "raw_alignments": 5089.38
+    },
+    "two_band_dof": 0,
+    "w4_to_optical_psf_area_ratio": 100.0
+  },
+  "schema": "ferm_counterfactual_record/v1",
+  "scope_limit": "Context-failed 1x in this tested context (broadband WISE W3/W4 2-point excess fits, 12\" W4 PSF beam confusion, and n = 300 southern AllWISE natural excess interlopers); note Post 1's own closing caveat ('probably just dust and background galaxies'). Multi-band mid-IR spectroscopy (e.g. JWST/MIRI LRS/MRS) breaks the 0-dof degeneracy; maybe in that spectroscopic context identification works \u2014 we cannot know from broadband WISE photometry alone.",
+  "stamp": "[x] 1x",
+  "verdict": "FALSIFIED"
+}

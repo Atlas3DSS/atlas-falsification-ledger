@@ -1,0 +1,2305 @@
+{
+  "schema": "atlas_fold12_error_taxonomy_and_triple_falsification/v1",
+  "generated_utc": "2026-12-13T08:16:00Z",
+  "blinding_boundary": {
+    "unblinded_scope": [
+      "results/phase4_4b_assume_crap_20261212/MICRO_SHANNON_LEDGER.json",
+      "results/phase4_4b_assume_crap_20261212/phase4_ac4b_*.json",
+      "results/phase4_4b_assume_crap_20261212/phase4_fold2_*.json",
+      "results/phase4_4b_assume_crap_20261212/phase4_fold2_xor8_*_records.jsonl",
+      "results/blind_model7_landing_graph_20261212/render_landing_vs_line_v2.py",
+      "results/blind_model7_landing_graph_20261212/SHA256SUMS.txt",
+      "results/blind_model7_landing_graph_20261212/rejected_v1/render_landing_vs_line.py",
+      "results/blind_model7_landing_graph_20261212/rejected_v1/SHA256SUMS.txt",
+      "results/fractal_interferometer_log_20261212/EVENT_LOG.jsonl",
+      "results/fractal_interferometer_log_20261212/prior_art_and_existence_verification_20261213.json",
+      "results/fractal_interferometer_log_20261212/sprint_direct_spend_ledger_20261213.json",
+      "scripts/phase4_*.py"
+    ],
+    "strictly_untouched_blind_directories": [
+      "results/blind_32b_vast_baseline_20261212/",
+      "results/blind_eos_phase0_*",
+      "results/blind_poincare_*",
+      "results/blind_mit_drew_*",
+      "results/blind_anthro_scale_stress_*",
+      "results/phase4_side_*"
+    ],
+    "gpu_runs_executed": 0,
+    "network_pushes_executed": 0
+  },
+  "executive_verdict": {
+    "proved_general_nocot_scaling_above_stock_line": false,
+    "total_candidates": 9,
+    "breakdown": {
+      "killed_directly_by_glass_false_mirror": 4,
+      "ledger_true_mirrors_popped_on_code_or_control_audit": 3,
+      "narrow_surviving_mechanisms_requiring_clean_untruncated_replication": 2
+    },
+    "candidate_groupings": {
+      "killed_directly_by_glass": [
+        "C5_4B_ICOT_REPLAY_NOCOT",
+        "F2_08B_BS_YARDSTICK",
+        "F2_LOOPING_COLLAR_M12",
+        "F2_XOR_8STATE_TRUTHTABLE"
+      ],
+      "true_mirrors_popped_on_code_and_control_audit": [
+        "C1_4B_ZEROINIT_HH",
+        "C3_4B_REAL_ALORA_PASS1",
+        "F2_COT_NOCOT_2X2"
+      ],
+      "narrow_surviving_mechanisms_under_clean_replication": [
+        "C2_4B_EARLYHALF_ALORA (paired with un-confounded C3 aLoRA span-trigger mechanism)",
+        "C4_4B_REAL_PLUMBING (single-turn MCQ rollback + defensive soft damping; strictly domain-bounded)"
+      ]
+    },
+    "reconciled_direct_cash_spend_usd": {
+      "vast_api_verified_usd": 566.111385,
+      "vast_charge_rows": 516,
+      "owner_declared_llm_subscriptions_and_topups_usd": 1250.0,
+      "total_direct_cash_excl_local_hardware_and_human_hours_usd": 1816.11
+    },
+    "self_catches_logged_in_event_log": {
+      "total_count": 44,
+      "range": "SELF-01..SELF-44",
+      "pre_unblind_count": 41,
+      "post_unblind_and_preglass_fold3_catches": [
+        "SELF-42",
+        "SELF-43",
+        "SELF-44"
+      ],
+      "disjoint_category_counts": {
+        "citation_attribution_and_prior_art": {
+          "count": 11,
+          "ids": [
+            "SELF-04",
+            "SELF-08",
+            "SELF-09",
+            "SELF-13",
+            "SELF-14",
+            "SELF-15",
+            "SELF-17",
+            "SELF-19",
+            "SELF-28",
+            "SELF-32",
+            "SELF-38"
+          ]
+        },
+        "simulation_math_sizing_and_statistics": {
+          "count": 15,
+          "ids": [
+            "SELF-05",
+            "SELF-10",
+            "SELF-11",
+            "SELF-16",
+            "SELF-18",
+            "SELF-20",
+            "SELF-21",
+            "SELF-22",
+            "SELF-23",
+            "SELF-24",
+            "SELF-27",
+            "SELF-29",
+            "SELF-30",
+            "SELF-37",
+            "SELF-41"
+          ]
+        },
+        "parser_and_iterative_bloat_ratchet": {
+          "count": 5,
+          "ids": [
+            "SELF-07",
+            "SELF-31",
+            "SELF-36",
+            "SELF-39",
+            "SELF-44"
+          ]
+        },
+        "workflow_blinding_accounting_plotting_and_code_audit": {
+          "count": 13,
+          "ids": [
+            "SELF-01",
+            "SELF-02",
+            "SELF-03",
+            "SELF-06",
+            "SELF-12",
+            "SELF-25",
+            "SELF-26",
+            "SELF-33",
+            "SELF-34",
+            "SELF-35",
+            "SELF-40",
+            "SELF-42",
+            "SELF-43"
+          ]
+        }
+      }
+    }
+  },
+  "triple_recursive_falsification_timeline": [
+    {
+      "stage": 1,
+      "name": "Un-audited v1 chart quarantine (SELF-40)",
+      "timestamps": {
+        "v1_rendered_local_pst": "2026-12-12 23:49 PST",
+        "owner_visual_inspection_pst": "2026-12-12 23:50 PST",
+        "auditor_rejection_utc": "2026-12-13T07:55:25Z",
+        "auditor_rejection_pst": "2026-12-12 23:55 PST"
+      },
+      "artifact": "results/blind_model7_landing_graph_20261212/rejected_v1/LANDING_VS_LINE.png",
+      "artifact_sha256": "cb89aeb585aa7a4adb0373b9ec94779fe34850bea4f63544feebe5e6e1a0c0e2",
+      "script": "results/blind_model7_landing_graph_20261212/rejected_v1/render_landing_vs_line.py",
+      "script_sha256": "5d49b61d1433a3159099fca67266b0202c73138e1ee56b9f5937d2cc007b804f",
+      "auditor": "Independent read-only chart auditor (zero leak)",
+      "self_id": "SELF-40",
+      "verdict": "FAIL (2 CRIT / 2 MOD / 1 MIN; MATH_FIDELITY_OK: false)",
+      "defects_caught": [
+        "ERR-01: Plotted 4/6 runs (C5 + Mode 2 on mod-10 / [-6,6] 6-depth generator) onto the E2-T6 stock scaling line (mod-100 / [-9,9] 9-depth generator) while omitting their own same-suite frozen baselines and applying an excluded-family (modular_chain) CoT token ruler T_ref(d).",
+        "ERR-02: Discarded measured post-run x_mcq coordinates (anchoring dots to host X_base) and sorted horizontal jitter monotonically by h50 across +/-3.0 pp (Panel A) and 2.86B..5.59B (Panel B), manufacturing an upward-right diagonal.",
+        "ERR-02/stats: Unweighted OLS trend ignored heterogeneous vertical Fisher variances across the 4 stock anchors.",
+        "ERR-04: Pooled plain standard LoRA trained control identically with architectural interventions."
+      ]
+    },
+    {
+      "stage": 2,
+      "name": "Audited v2 chart (0/0/0 MATH_FIDELITY_OK) popped on post-unblind code and control inspection (SELF-42)",
+      "timestamps": {
+        "v2_rendered_local_pst": "2026-12-13 00:00 PST",
+        "v2_audit_pass_utc": "2026-12-13T08:01:53Z",
+        "v2_audit_pass_pst": "2026-12-13 00:01 PST",
+        "owner_unblind_and_falsify_order_pst": "2026-12-13 00:03-00:05 PST",
+        "unblind_and_self42_utc": "2026-12-13T08:05:46Z",
+        "self42_log_pst": "2026-12-13 00:05-00:07 PST"
+      },
+      "artifact": "results/blind_model7_landing_graph_20261212/LANDING_VS_LINE_V2.png",
+      "artifact_sha256": "65c9b2a66b2b120d5cce961c12f55d2521c02daf1d3ce363337bb42005427f12",
+      "script": "results/blind_model7_landing_graph_20261212/render_landing_vs_line_v2.py",
+      "script_sha256": "cbf2abc4f2de0de12ae33a08f7ee8d781315b99c6c6b8bde0c4bdf0fe4e10b7d",
+      "auditor": "Independent read-only chart re-audit (PASS 0/0/0) followed by hostile post-unblind code audit (SELF-42)",
+      "self_id": "SELF-42",
+      "verdict": "CHART_MATH_FAITHFUL_BUT_ALL_6_DOTS_AND_C3_AUROC_POPPED",
+      "defects_caught": [
+        "Panel 1 D1 is plain standard LoRA control (control_no_hh); D1 and D2 both trained 10K-14K in-distribution SFT directly on the test families (d=1..8) yet were compared to zero-shot stock baselines; Householder D2 lost -11.67 pp X_mcq (35/60 vs 42/60), overlapped D1 d_50 CI ([3.99,5.32] vs [3.29,4.51]), tied D1 at 2/24 on d=8, and hit coin-flip 8/16 (50.0%, binomial p=1.0) at OOD parity d=32.",
+        "Panel 2 D4 and D5 at X_mcq=100% (60/60) are direct test-set leakage: scripts/phase4_4b_assume_crap_c5_icot_replay.py:216,252,301 trained directly on x_items (the 60-item evaluation set) plus 12K in-distribution SFT on d=2..16 (collapsing to 2/24 = 8.33% at OOD d=24).",
+        "Panel 2 D3 and D6 (Mode 2) trained 6K steps in-distribution on d=2..16, collapsed to 0/24 (0.0%) and 1/24 (4.17%) at OOD d=24, failed their own Fold-2 gate, and dropped X_mcq by -13.33 pp (Arm A) and -11.67 pp (Arm B) when K=3 looping turned on vs K=1,s=1.",
+        "C3 GSM8K 0.9778-0.9928 AUROC was contaminated by max_new_tokens=220 truncation injecting literal 'Verdict for NONE:' (scripts/phase4_4b_assume_crap_c3_alora_pass1.py:123,156,207,257,289,328) so frozen base s=0.00 scored 0.9312 (Qwen4B) and 0.9655 (Gemma4) AUROC; Qwen4B Pass@1 +4/200 is exact McNemar p=0.125 (NS) and Gemma4 +7/200 (p=0.0391) fails Holm-Bonferroni (thresh 0.0125) and Russo-Zou (3.5 pp < 5.89 pp)."
+      ]
+    },
+    {
+      "stage": 3,
+      "name": "Pre-glass script audit (SELF-43), cross-family Codex Round 9, and clean un-truncated Fold-3 replication",
+      "timestamps": {
+        "self43_utc": "2026-12-13T08:09:59Z",
+        "self43_pst": "2026-12-13 00:09 PST"
+      },
+      "artifact": "scripts/phase4_postbatch_4placement_demorgan_ab.py",
+      "prereg_artifact": "results/phase4_4b_assume_crap_20261212/PREREG_POSTBATCH_4PLACEMENT_20261212.json",
+      "prereg_script_sha256": "5fb200b512fe789435ec0c2b3ae85fc8495d5a8de9151badba68353ae6f15821",
+      "self_id": "SELF-43",
+      "verdict": "HALTED_BEFORE_GPU_SPEND_AND_REROUTED_TO_CLEAN_1024_TOKEN_FOLD3",
+      "defects_caught": [
+        "Pre-launch line inspection caught ERR-06 inside scripts/phase4_postbatch_4placement_demorgan_ab.py:147,266,271,276: max_new=180 truncates GSM8K traces and injects literal candidate 'NONE' into u_a2, repeating C3 truncation leakage.",
+        "Halted v1 launch (preserving PREREG_POSTBATCH_4PLACEMENT_20261212.json untouched as honest pre-glass catch record), dispatched independent cross-family Codex auditor (Round 9), and scoped clean max_new_tokens=1024 zero-NONE replication for the two narrow surviving mechanisms."
+      ],
+      "owner_structural_insight_20261213_0008_pst": "Even a careful, honest human-AI research loop that fixes every plotting bug on round 1 (0/0/0 MATH_FIDELITY_OK) still walks away believing false breakthroughs unless recursive hostile falsification (2x-3x) drills all the way down to training-loop lines, control parity, and generation token caps."
+    }
+  ],
+  "chart_dot_mapping": {
+    "v1_pooled": {
+      "v1_D1": {
+        "arm": "fold2_loop_mode2_a_qwen4b",
+        "file": "phase4_fold2_loop_mode2_a_qwen4b.json",
+        "sha256_16": "19d9b2095dab4002",
+        "v2_id": "D3"
+      },
+      "v1_D2": {
+        "arm": "ac4b_c1_hh_ctrl_10k_4b",
+        "file": "phase4_ac4b_c1_hh_ctrl_10k_4b.json",
+        "sha256_16": "5376bafd9cbf1046",
+        "v2_id": "D1"
+      },
+      "v1_D3": {
+        "arm": "ac4b_c5_icot_replay_gemma4",
+        "file": "phase4_ac4b_c5_icot_replay_gemma4.json",
+        "sha256_16": "61f7bba13e6a5dc9",
+        "v2_id": "D4"
+      },
+      "v1_D4": {
+        "arm": "ac4b_c5_icot_replay_qwen4b",
+        "file": "phase4_ac4b_c5_icot_replay_qwen4b.json",
+        "sha256_16": "a10837e020e4642d",
+        "v2_id": "D5"
+      },
+      "v1_D5": {
+        "arm": "ac4b_c1_hh_14k_lr25e3_4b",
+        "file": "phase4_ac4b_c1_hh_14k_lr25e3_4b.json",
+        "sha256_16": "b9bf97d72050ca9f",
+        "v2_id": "D2"
+      },
+      "v1_D6": {
+        "arm": "fold2_loop_mode2_b_mirror_qwen4b",
+        "file": "phase4_fold2_loop_mode2_b_mirror_qwen4b.json",
+        "sha256_16": "c1568bee3a96efe9",
+        "v2_id": "D6"
+      }
+    },
+    "v2_panel1": [
+      {
+        "arm": "ac4b_c1_hh_ctrl_10k_4b",
+        "d12_k_n": 0,
+        "d50": 3.8525,
+        "d50_ci95": [
+          3.2917,
+          4.5088
+        ],
+        "d8_k_n": 2,
+        "dkn": [
+          [
+            2,
+            22,
+            24
+          ],
+          [
+            4,
+            11,
+            24
+          ],
+          [
+            6,
+            4,
+            24
+          ],
+          [
+            8,
+            2,
+            24
+          ],
+          [
+            12,
+            0,
+            24
+          ]
+        ],
+        "file": "phase4_ac4b_c1_hh_ctrl_10k_4b.json",
+        "param_mode": "control_no_hh",
+        "parity_d16": 0.5625,
+        "parity_d32": 0.5625,
+        "sha256": "5376bafd9cbf10462884b87158cf45b9017dd949129ca1f28407f83b1bcf960b",
+        "v2_id": "D1",
+        "x_mcq": 0.7
+      },
+      {
+        "arm": "ac4b_c1_hh_14k_lr25e3_4b",
+        "d12_k_n": 1,
+        "d50": 4.607,
+        "d50_ci95": [
+          3.9879,
+          5.3223
+        ],
+        "d8_k_n": 2,
+        "dkn": [
+          [
+            2,
+            23,
+            24
+          ],
+          [
+            4,
+            15,
+            24
+          ],
+          [
+            6,
+            7,
+            24
+          ],
+          [
+            8,
+            2,
+            24
+          ],
+          [
+            12,
+            1,
+            24
+          ]
+        ],
+        "file": "phase4_ac4b_c1_hh_14k_lr25e3_4b.json",
+        "param_mode": "fast_add",
+        "parity_d16": 1.0,
+        "parity_d32": 0.5,
+        "sha256": "b9bf97d72050ca9fbc8d872ab6a03cff686e73ab293b8c61c557fbd88cf3e62c",
+        "v2_id": "D2",
+        "x_mcq": 0.5833
+      }
+    ],
+    "v2_panel2": [
+      {
+        "arm": "fold2_loop_mode2_a_qwen4b",
+        "base_d50": 1.2319,
+        "base_d50_ci95": [
+          0.5522,
+          2.7484
+        ],
+        "base_x_mcq": 0.6833,
+        "file": "phase4_fold2_loop_mode2_a_qwen4b.json",
+        "kind": "mode2",
+        "ood_d24_k_n": 0,
+        "post_d50": 4.5166,
+        "post_d50_ci95": [
+          3.6559,
+          5.58
+        ],
+        "post_dkn": [
+          [
+            2,
+            21,
+            24
+          ],
+          [
+            4,
+            14,
+            24
+          ],
+          [
+            8,
+            5,
+            24
+          ],
+          [
+            12,
+            1,
+            24
+          ],
+          [
+            16,
+            2,
+            24
+          ],
+          [
+            24,
+            0,
+            24
+          ]
+        ],
+        "post_x_mcq": 0.6167,
+        "sha256": "19d9b2095dab4002868760367054e24be6fbdf72b3c6cc95c122c430e2977d3e",
+        "v2_id": "D3"
+      },
+      {
+        "arm": "ac4b_c5_icot_replay_gemma4",
+        "base_d50": 2.3452,
+        "base_d50_ci95": [
+          1.578,
+          3.4853
+        ],
+        "base_x_mcq": 0.7,
+        "file": "phase4_ac4b_c5_icot_replay_gemma4.json",
+        "kind": "c5",
+        "ood_d24_k_n": 2,
+        "post_d50": 5.5748,
+        "post_d50_ci95": [
+          4.641,
+          6.6964
+        ],
+        "post_dkn": [
+          [
+            2,
+            24,
+            24
+          ],
+          [
+            4,
+            18,
+            24
+          ],
+          [
+            8,
+            3,
+            24
+          ],
+          [
+            12,
+            2,
+            24
+          ],
+          [
+            16,
+            1,
+            24
+          ],
+          [
+            24,
+            2,
+            24
+          ]
+        ],
+        "post_x_mcq": 1.0,
+        "sha256": "61f7bba13e6a5dc9ba5af6b90d316b500e0b1305cd0d5162a91dcb10052c3fb5",
+        "v2_id": "D4"
+      },
+      {
+        "arm": "ac4b_c5_icot_replay_qwen4b",
+        "base_d50": 1.2319,
+        "base_d50_ci95": [
+          0.5522,
+          2.7484
+        ],
+        "base_x_mcq": 0.6667,
+        "file": "phase4_ac4b_c5_icot_replay_qwen4b.json",
+        "kind": "c5",
+        "ood_d24_k_n": 2,
+        "post_d50": 6.2026,
+        "post_d50_ci95": [
+          4.9939,
+          7.7039
+        ],
+        "post_dkn": [
+          [
+            2,
+            24,
+            24
+          ],
+          [
+            4,
+            14,
+            24
+          ],
+          [
+            8,
+            9,
+            24
+          ],
+          [
+            12,
+            6,
+            24
+          ],
+          [
+            16,
+            2,
+            24
+          ],
+          [
+            24,
+            2,
+            24
+          ]
+        ],
+        "post_x_mcq": 1.0,
+        "sha256": "a10837e020e4642d6a403719efb9e1685b3c6bccbaa367e8ee3d2b18f6ddecb2",
+        "v2_id": "D5"
+      },
+      {
+        "arm": "fold2_loop_mode2_b_mirror_qwen4b",
+        "base_d50": 1.2319,
+        "base_d50_ci95": [
+          0.5522,
+          2.7484
+        ],
+        "base_x_mcq": 0.6833,
+        "file": "phase4_fold2_loop_mode2_b_mirror_qwen4b.json",
+        "kind": "mode2",
+        "ood_d24_k_n": 1,
+        "post_d50": 3.5801,
+        "post_d50_ci95": [
+          2.84,
+          4.5129
+        ],
+        "post_dkn": [
+          [
+            2,
+            20,
+            24
+          ],
+          [
+            4,
+            10,
+            24
+          ],
+          [
+            8,
+            2,
+            24
+          ],
+          [
+            12,
+            1,
+            24
+          ],
+          [
+            16,
+            1,
+            24
+          ],
+          [
+            24,
+            1,
+            24
+          ]
+        ],
+        "post_x_mcq": 0.6667,
+        "sha256": "c1568bee3a96efe9d466d7f1047f65824daca1432db1ee7c8ca3979e0c9290d6",
+        "v2_id": "D6"
+      }
+    ]
+  },
+  "error_taxonomy": [
+    {
+      "id": "ERR-01",
+      "name": "Cross-generator and chance-floor plotting mismatch",
+      "severity": "CRITICAL",
+      "symptom_that_fools_eye": "Dots evaluated on an easier task generator float 2x-5x above a stock scaling trend line calibrated on a harder generator, creating a false scaling breakout.",
+      "repo_proof": [
+        "results/blind_model7_landing_graph_20261212/rejected_v1/render_landing_vs_line.py:33-35,48-55,123-130,155-168,294-320",
+        "scripts/phase4_overnight_icot_si_24k.py:50-83 (mod-10 register_machine, [-6,6] signed_acc)",
+        "scripts/phase3_mv_lfg_08b_nocot_breaker.py:163-234 (mod-100 register_machine, [-9,9] signed_accumulator)",
+        "results/fractal_interferometer_log_20261212/EVENT_LOG.jsonl:107 (SELF-40)"
+      ],
+      "affected_candidates": [
+        "C5_4B_ICOT_REPLAY_NOCOT",
+        "F2_LOOPING_COLLAR_M12"
+      ],
+      "mechanical_fix_and_gate": "Hash generator source, modulus, operand range, depth grid, and chance floor into generator_signature_sha256 in every result JSON; plotting scripts assert strict signature equality per panel, forbid cross-suite trend overlays, ban excluded-family token rulers, and plot each suite's own frozen unmodified baseline (implemented in render_landing_vs_line_v2.py:8-39,122-134,518-600)."
+    },
+    {
+      "id": "ERR-02",
+      "name": "Visual coordinate override and Y-rank diagonal fanning",
+      "severity": "CRITICAL",
+      "symptom_that_fools_eye": "Forgetting regressions (-11.67 pp X_mcq) and eval leakage (100% X_mcq) vanish behind an artificial upward-right Pareto diagonal anchored at unmodified host coordinates.",
+      "repo_proof": [
+        "results/blind_model7_landing_graph_20261212/rejected_v1/render_landing_vs_line.py:66-71,233-252,309-319,460-470,536-543",
+        "results/fractal_interferometer_log_20261212/EVENT_LOG.jsonl:107 (SELF-40)"
+      ],
+      "affected_candidates": [
+        "C1_4B_ZEROINIT_HH",
+        "C5_4B_ICOT_REPLAY_NOCOT",
+        "F2_LOOPING_COLLAR_M12"
+      ],
+      "mechanical_fix_and_gate": "Plot every run strictly at its dynamically loaded post-run measured X coordinate; allow coincidence offsets only when |x_i - x_j| <= 0.15 pp, bounded to <= 1.1% of axis span and ordered strictly by SHA-256 index (never sorted by Y); propagate vertical anchor CIs via inverse-variance WLS with Cochran Q/df guard (render_landing_vs_line_v2.py:234-298,352,409)."
+    },
+    {
+      "id": "ERR-03",
+      "name": "In-distribution SFT compared to zero-shot scaling baselines",
+      "severity": "CRITICAL",
+      "symptom_that_fools_eye": "On a 100% mathematically faithful chart (0/0/0 MATH_FIDELITY_OK), 6K-14K-step task-trained models sit well above zero-shot untrained stock anchors (d_50 3.58-6.20 vs 1.23-2.35), imitating general No-CoT reasoning progress.",
+      "repo_proof": [
+        "scripts/phase4_active_householder_beta2_probe.py:334-360 (10K-14K SFT on parity d=4..12, signed_acc d=1..8, register_machine d=1..6)",
+        "scripts/phase4_4b_assume_crap_c5_icot_replay.py:238-261 (12K SFT on d=2..16; OOD d=24 collapses to 2/24 = 8.33%)",
+        "scripts/phase4_fold2_looping_collar_modes12.py:470-499 (6K SFT on d=2..16; OOD d=24 collapses to 0/24 = 0.0% and 1/24 = 4.17%)",
+        "results/fractal_interferometer_log_20261212/EVENT_LOG.jsonl:111 (SELF-42)"
+      ],
+      "affected_candidates": [
+        "C1_4B_ZEROINIT_HH",
+        "C5_4B_ICOT_REPLAY_NOCOT",
+        "F2_LOOPING_COLLAR_M12"
+      ],
+      "mechanical_fix_and_gate": "Require step-matched, data-matched standard-LoRA controls on the same panel, separate zero-shot stock vs trained-control vs trained-intervention visual encodings, and make strict OOD depth (d > d_train_max) and unseen-family accuracy the mandatory headline gate."
+    },
+    {
+      "id": "ERR-04",
+      "name": "Control and treatment pooling hiding plain baseline parity (and missing band controls)",
+      "severity": "HIGH",
+      "symptom_that_fools_eye": "An anonymous plain-LoRA control (D1) plotted identically to architectural interventions makes plain SFT look like a novel architecture win; missing late_half controls on Qwen4B let an early_half architectural claim pass unchallenged.",
+      "repo_proof": [
+        "results/blind_model7_landing_graph_20261212/render_landing_vs_line_v2.py:123-126,562-575 (D1 control_no_hh identical marker to D2 fast_add)",
+        "results/phase4_4b_assume_crap_20261212/phase4_ac4b_c1_hh_ctrl_10k_4b.json:44 vs phase4_ac4b_c1_hh_14k_lr25e3_4b.json:89 (overlapping d_50 CIs [3.29,4.51] vs [3.99,5.32]; pooled Fisher p=0.2827; D2 loses -11.67 pp X_mcq)",
+        "results/phase4_4b_assume_crap_20261212/phase4_ac4b_c2_latehalf_ctrl_ood200_gemma4.json:149,156 vs phase4_ac4b_c2_earlyhalf_2seed_ood200_gemma4.json:149,156,273,280 (Gemma4 late_half 0.6396/0.6312 beats early_half 0.6276/0.5653; zero late_half control run on Qwen4B)",
+        "results/fractal_interferometer_log_20261212/EVENT_LOG.jsonl:111 (SELF-42)"
+      ],
+      "affected_candidates": [
+        "C1_4B_ZEROINIT_HH",
+        "C2_4B_EARLYHALF_ALORA"
+      ],
+      "mechanical_fix_and_gate": "Encode trained_control distinctly from trained_intervention even under blind anonymization; enforce a pre-launch matrix completeness validator requiring matched controls (control_no_hh, late_half) on every tested architecture before any architectural claim can pass."
+    },
+    {
+      "id": "ERR-05",
+      "name": "Eval-set replay leakage",
+      "severity": "CRITICAL",
+      "symptom_that_fools_eye": "Trained models jump to X_mcq = 100.0% (60/60) on Panel 1 and 93.33% (56/60) on Panel 2, appearing to cure forgetting and boost general capability by +23 to +33 pp.",
+      "repo_proof": [
+        "scripts/phase4_4b_assume_crap_c5_icot_replay.py:128,158,216,251-253,300-302 (trains directly on rng.choice(x_items) where x_items == p4.build_x_mcq_items(), the exact 60-item eval set)",
+        "scripts/phase4_falsie_think_loop.py:692-706 (build_x_mcq_items definition)",
+        "results/phase4_4b_assume_crap_20261212/phase4_ac4b_c5_icot_replay_qwen4b.json:71,138,146,154 (0.6667 -> 1.0000 / 0.9333)",
+        "results/phase4_4b_assume_crap_20261212/phase4_ac4b_c5_icot_replay_gemma4.json:71,138,146,154 (0.7000 -> 1.0000 / 0.9333)",
+        "results/fractal_interferometer_log_20261212/EVENT_LOG.jsonl:111 (SELF-42)"
+      ],
+      "affected_candidates": [
+        "C5_4B_ICOT_REPLAY_NOCOT"
+      ],
+      "mechanical_fix_and_gate": "Execute mandatory pre-step-1 normalized prompt-hash set-intersection assertion (assert not (train_hashes & eval_hashes)) across all replay and task streams, and log train_eval_prompt_overlap == 0 in the output JSON (patterned after scripts/phase4_fold2_looping_collar_modes12.py:454-467)."
+    },
+    {
+      "id": "ERR-06",
+      "name": "Truncation-induced label leakage into judge prompt",
+      "severity": "CRITICAL",
+      "symptom_that_fools_eye": "A 4B verifier appears to achieve 0.9778-0.9928 error-detection AUROC on held-out GSM8K (beating seq_mean_logp 0.52-0.60 by +0.38 to +0.47), mimicking a near-oracle math critic.",
+      "repo_proof": [
+        "scripts/phase4_4b_assume_crap_c3_alora_pass1.py:119,123,156,207,257,289,295,328 (max_new_tokens=220 truncates traces, maps missing answer to 'NONE', and injects 'Verdict for NONE:' into train targets and eval judge prompts)",
+        "results/phase4_4b_assume_crap_20261212/phase4_ac4b_c3_alora_pass1_qwen4b.json:102-104 (frozen unmodified base s=0.00 scores 0.9312 AUROC)",
+        "results/phase4_4b_assume_crap_20261212/phase4_ac4b_c3_alora_pass1_gemma4.json:102-104 (frozen unmodified base s=0.00 scores 0.9655 AUROC)",
+        "scripts/phase4_4b_assume_crap_c4_real_plumbing.py:247,254 (max_new_tokens=160 GSM8K retry cap)",
+        "scripts/phase4_fold2_08b_bs_yardstick.py:389,426 (max_new_tokens=180/200; frozen 4B math tier2 AUROC 0.6884)",
+        "scripts/phase4_fold2_within_host_cot_nocot_2x2.py:343 (max_new_tokens=200; cot1 mean 186.7/180.7 tok)",
+        "scripts/phase4_fold2_looping_collar_modes12.py:343 (max_new_tokens=200)",
+        "scripts/phase4_fold2_xor_truthtable_pvf.py:482,496,501 (max_new_tokens=180/200)",
+        "scripts/phase4_postbatch_4placement_demorgan_ab.py:147,266,271,276 (pre-glass catch SELF-43: max_new=180 + 'NONE' injected into u_a2)",
+        "results/fractal_interferometer_log_20261212/EVENT_LOG.jsonl:111,113 (SELF-42, SELF-43)"
+      ],
+      "affected_candidates": [
+        "C3_4B_REAL_ALORA_PASS1",
+        "C4_4B_REAL_PLUMBING",
+        "F2_08B_BS_YARDSTICK",
+        "F2_COT_NOCOT_2X2",
+        "F2_LOOPING_COLLAR_M12",
+        "F2_XOR_8STATE_TRUTHTABLE"
+      ],
+      "mechanical_fix_and_gate": "Enforce max_new_tokens >= 1024 on multi-step CoT; log explicit finish_reason=='length' truncation_rate; ban sentinel strings ('NONE') from verifier prompts; compute primary AUROC strictly on completed syntactically valid traces; auto-flag frozen s=0.0 prompt AUROC > 0.85 on reasoning tasks for mandatory shortcut inspection."
+    },
+    {
+      "id": "ERR-07",
+      "name": "Partial-cell aggregation masking 3/4 cell failures and multiplicity",
+      "severity": "HIGH",
+      "symptom_that_fools_eye": "A candidate earns TRUE_MIRROR (bit_verdict=1) because one noisy cell crosses a nominal cutoff while 3/4 cells fail (including significant collapses) and unadjusted p-values ignore multiple comparisons.",
+      "repo_proof": [
+        "results/phase4_4b_assume_crap_20261212/MICRO_SHANNON_LEDGER.json:254-325 (F2_COT_NOCOT_2X2 passed TRUE_MIRROR on 1/4 cells qwen4b/science 60/100 vs 56/100 cot1 [Fisher p=0.6675, McNemar LB p>=0.1250] while qwen4b/math crashed -14.17 pp, gemma4/math crashed -13.33 pp, gemma4/science fell -4.0 pp)",
+        "results/phase4_4b_assume_crap_20261212/phase4_ac4b_c3_alora_pass1_gemma4.json:28-43 (Gemma4 +7/200 exact McNemar p=0.0391 fails Holm-Bonferroni m=4 thresh 0.0125 and Russo-Zou floor 5.89 pp; Qwen4B +4/200 p=0.1250 NS)",
+        "results/phase4_4b_assume_crap_20261212/MICRO_SHANNON_LEDGER.json:11-28 (C1 passed via un-archived 10K d=16 parity slice while archived hh14 failed d=32 and 15 pp clamp bar)"
+      ],
+      "affected_candidates": [
+        "F2_COT_NOCOT_2X2",
+        "C3_4B_REAL_ALORA_PASS1",
+        "C1_4B_ZEROINIT_HH"
+      ],
+      "mechanical_fix_and_gate": "Log exact per-item paired (w_to_r, r_to_w) counts for every contrast; require exact two-sided McNemar + Holm-Bonferroni FWER (alpha=0.05) + Russo-Zou bias floor + majority-of-cells pass with zero severe (<-5 pp) cell regressions (patterned on scripts/phase4_postbatch_4placement_demorgan_ab.py:51-81,111-116)."
+    },
+    {
+      "id": "ERR-08",
+      "name": "Domain-boundary over-generalization on clean rollback vs code debugging and protocol asymmetry",
+      "severity": "HIGH",
+      "symptom_that_fools_eye": "A real +16.0 pp clean-rollback gain on single-turn MMLU-Pro gets generalized as a universal rollback law, masking a -35.46 pp collapse on Gemma4 MBPP code debugging and an asymmetric hard logit mask in MMLU.",
+      "repo_proof": [
+        "results/phase4_4b_assume_crap_20261212/phase4_ac4b_c4_real_plumbing_qwen4b.json:7-12,130-154 (MMLU +16.0 pp Fisher p=0.0052; GSM8K -2.0 pp p=0.8509; MBPP -3.17 pp p=0.7175)",
+        "results/phase4_4b_assume_crap_20261212/phase4_ac4b_c4_real_plumbing_gemma4.json:7-12,130-154 (MMLU +16.0 pp Fisher p=0.0099; GSM8K +10.0 pp p=0.0892 NS; MBPP -35.46 pp 0/141 vs 50/141 Fisher p<1e-15)",
+        "scripts/phase4_4b_assume_crap_c4_real_plumbing.py:155-168 (MMLU P-Trap applies zp[h1_tid] -= 1e9 at line 166 while dirty retry at line 159 does not ban h1)",
+        "scripts/phase4_4b_assume_crap_c4_real_plumbing.py:294-306 (MBPP dirty retry uses greedy do_sample=False with bad_code; P-Trap uses stochastic T=0.6 from scratch without bad_code)",
+        "results/phase4_4b_assume_crap_20261212/phase4_ac4b_c4_real_plumbing_qwen4b.json:21-26,157-162 (Water-Hammer lam=0.5 gives zero significant lift over base lam=0.0 under noisy trigger: exact McNemar p=0.5078..1.0000 across all 4 cells)"
+      ],
+      "affected_candidates": [
+        "C4_4B_REAL_PLUMBING"
+      ],
+      "mechanical_fix_and_gate": "Scope rollback claims strictly to validated domain classes; run 2x2 factorial ablations separating clean-KV vs dirty-KV from hard logit masking; hold decoding temperature and token cap identical across compared retry arms."
+    },
+    {
+      "id": "ERR-09",
+      "name": "Random-distractor vs authentic-error OOD transfer gap",
+      "severity": "HIGH",
+      "symptom_that_fools_eye": "Zero-shot OOD MMLU-Pro AUROC rises +0.08 to +0.23 over frozen base, suggesting strong detection of real cross-domain mistakes when negatives are actually uniform random wrong letters or +/-{1..7} offsets.",
+      "repo_proof": [
+        "scripts/phase4_overnight_alora_gate2_ood_multiseed.py:51-61,80-86 (C2 OOD GSM8K +/-{1..7} perturbations and MMLU uniform random wrong option letters)",
+        "scripts/phase4_4b_assume_crap_c3_alora_pass1.py:438-445 (C3 zero-shot OOD MMLU uniform random wrong letters with dummy 'Option X' trace)",
+        "results/phase4_4b_assume_crap_20261212/phase4_fold2_08b_bs_yardstick_science_qwen4b.json:198,213 (arm_toy_neg scores 0.9698 AUROC on tier0_toy random letters but collapses -20.18 pp to 0.7680 on authentic 4B self-errors tier2_4b_self_err)"
+      ],
+      "affected_candidates": [
+        "C2_4B_EARLYHALF_ALORA",
+        "C3_4B_REAL_ALORA_PASS1",
+        "F2_08B_BS_YARDSTICK"
+      ],
+      "mechanical_fix_and_gate": "Ban uniform random distractors as headline OOD verifier evidence; evaluate verifiers on authentic greedy/argmax errors generated by the frozen host model itself, keeping synthetic perturbations strictly as a Tier-0 sanity check."
+    },
+    {
+      "id": "ERR-10",
+      "name": "Prior-art omission / relearning tax and simulation/parser/audit bugs (SELF-01..44)",
+      "severity": "HIGH",
+      "symptom_that_fools_eye": "Internal jargon obscures published 2025-2026 peers and re-invents known baselines, while un-audited citations, simulations, accounting totals, and regex-patched parsers accumulate silent errors across multi-agent loops.",
+      "repo_proof": [
+        "results/phase4_4b_assume_crap_20261212/SHANNON_PEER_MAP_20261212.md:7-15 (7 internal terms mapped directly to Gould 2606.07157, Kuang KV-PRM 2607.09153, IBM aLoRA 2504.12397, Sheng RCD EMNLP 2025, T1 2504.04718, Grazzi 2411.12537, Siems DeltaProduct 2502.10297)",
+        "results/fractal_interferometer_log_20261212/prior_art_and_existence_verification_20261213.json:24-41,56,72-73 (REAP 2510.13999 / Ex0bit / nota-ai Kimi & Ergo prior art; DeepSeek Engram / ngram-store / plepatch prior art; SELF-38 correction proving atlas-repair is ~5,800 LOC custom C++20 not a CGAL wrapper)",
+        "results/fractal_interferometer_log_20261212/sprint_direct_spend_ledger_20261213.json:4-19 (SELF-34 correction: $566.11 Vast API across 516 charge rows vs stale $2.15; $1,816.11 total direct cash)",
+        "results/fractal_interferometer_log_20261212/EVENT_LOG.jsonl:1-114 (44 logged catches SELF-01..SELF-44: 11 citation/attribution, 15 simulation/math/sizing/stats, 5 parser/bloat-ratchet including 6,013-LOC regex patch halt SELF-07, 13 workflow/blinding/accounting/code-audit including SELF-09 correlated same-family hallucination gT5hALch9z, SELF-21 4x Type-I variance bug, SELF-23 635,946x unmasked attention bug, SELF-26 Blind EOS v1 6 CRITs, SELF-40, SELF-42, SELF-43)"
+      ],
+      "affected_candidates": [
+        "ALL_9_FOLD12_CANDIDATES",
+        "SPRINT_WIDE_LITERATURE_AND_TOOLING"
+      ],
+      "mechanical_fix_and_gate": "Run 3-fold synonym-translated prior-art sweep before launching new tracks; require tool-backed claim-to-source verification (never URL liveness), cross-family external audit (Codex) on group merges, iterative-bloat circuit breaker (halt regex patching after 3 CRIT rounds or >2x LOC creep), and mandatory pre-glass line audit of training loops and token caps."
+    }
+  ],
+  "candidates": [
+    {
+      "id": "C1_4B_ZEROINIT_HH",
+      "fold": 1,
+      "ledger_verdict": "TRUE_MIRROR (bit_verdict=1; 1 foul: X_mcq drift > 5pp)",
+      "post_audit_disposition": "POPPED_ON_CODE_AND_CONTROL_AUDIT (CONFOUNDED_OVERSTATED)",
+      "error_classes": [
+        "ERR-02",
+        "ERR-03",
+        "ERR-04",
+        "ERR-07"
+      ],
+      "source_files": [
+        "results/phase4_4b_assume_crap_20261212/phase4_ac4b_c1_hh_ctrl_10k_4b.json",
+        "results/phase4_4b_assume_crap_20261212/phase4_ac4b_c1_hh_14k_lr25e3_4b.json",
+        "scripts/phase4_active_householder_beta2_probe.py:334-360"
+      ],
+      "chart_v2_dots": [
+        "D1 (control_no_hh)",
+        "D2 (fast_add 14K)"
+      ],
+      "raw_metrics_and_exact_stats": {
+        "parity_d16": {
+          "ctrl_k_16": 9,
+          "hh14_clamp_k_16": 14,
+          "hh14_live_k_16": 16,
+          "hh14_live_vs_clamp_fisher_p": 0.483871,
+          "hh14_live_vs_clamp_mcnemar_lb": 0.5,
+          "hh14_live_vs_ctrl_fisher_p": 0.006798
+        },
+        "parity_d32": {
+          "ctrl_k_16": 9,
+          "hh14_clamp_k_16": 6,
+          "hh14_live_k_16": 8,
+          "hh14_live_vs_chance_binom_p": 1.0,
+          "hh14_live_vs_clamp_mcnemar_lb": 0.5,
+          "hh14_live_vs_ctrl_fisher_p": 1.0
+        },
+        "two_fam_120_pooled": {
+          "ctrl_k_120": 39,
+          "ctrl_wilson": [
+            0.2478,
+            0.4131
+          ],
+          "fisher_p": 0.2827,
+          "hh14_k_120": 48,
+          "hh14_wilson": [
+            0.3168,
+            0.4894
+          ]
+        },
+        "x_mcq_ctrl": {
+          "k": 42,
+          "n": 60,
+          "rate": 0.7,
+          "wilson_95ci": [
+            0.5749,
+            0.801
+          ]
+        },
+        "x_mcq_fisher_p": 0.25324,
+        "x_mcq_hh14": {
+          "k": 35,
+          "n": 60,
+          "rate": 0.5833,
+          "wilson_95ci": [
+            0.4573,
+            0.6994
+          ]
+        },
+        "x_mcq_hh14_vs_ctrl_delta_pp": -11.67,
+        "x_mcq_mcnemar_bestcase_lb": 0.015625
+      },
+      "d50_mle": {
+        "D1_ctrl_10k": {
+          "d50": 3.8525,
+          "ci95": [
+            3.2917,
+            4.5088
+          ],
+          "d8_k24": 2,
+          "d12_k24": 0
+        },
+        "D2_hh_14k": {
+          "d50": 4.607,
+          "ci95": [
+            3.9879,
+            5.3223
+          ],
+          "d8_k24": 2,
+          "d12_k24": 1
+        }
+      },
+      "honest_summary": "Plain LoRA control D1 (d_50=3.85, X_mcq=70.0%) overlaps Householder D2 CI (d_50=4.61, pooled 2-family Fisher p=0.2827) while D2 drops -11.67 pp X_mcq (35/60 vs 42/60), hits exact coin-flip 8/16 (50.0%, binomial p=1.0) at OOD parity d=32, and loses only 2/16 under beta<=1 clamping (Fisher p=0.4839, McNemar LB p>=0.5000). Both trained 10K-14K in-distribution SFT steps."
+    },
+    {
+      "id": "C2_4B_EARLYHALF_ALORA",
+      "fold": 1,
+      "ledger_verdict": "TRUE_MIRROR (bit_verdict=1; 0 fouls)",
+      "post_audit_disposition": "NARROW_SURVIVING_MECHANISM_REQUIRES_CLEAN_REPLICATION",
+      "error_classes": [
+        "ERR-04",
+        "ERR-09"
+      ],
+      "source_files": [
+        "results/phase4_4b_assume_crap_20261212/phase4_ac4b_c2_earlyhalf_3seed_ood200_4b.json",
+        "results/phase4_4b_assume_crap_20261212/phase4_ac4b_c2_earlyhalf_2seed_ood200_gemma4.json",
+        "results/phase4_4b_assume_crap_20261212/phase4_ac4b_c2_latehalf_ctrl_ood200_gemma4.json",
+        "scripts/phase4_overnight_alora_gate2_ood_multiseed.py:43-95"
+      ],
+      "chart_v2_dots": [],
+      "raw_metrics_and_exact_stats": {
+        "gemma4_eh2_gsm_s05_mean": 0.6062,
+        "gemma4_eh2_mmlu_s05_by_seed": [
+          0.6282,
+          0.627
+        ],
+        "gemma4_eh2_mmlu_s05_mean": 0.6276,
+        "gemma4_eh_modules": 147,
+        "gemma4_late_gsm_s05": 0.6043,
+        "gemma4_late_mmlu_s05": 0.6396,
+        "gemma4_late_mmlu_s10": 0.6312,
+        "gemma4_late_modules": 111,
+        "gemma4_late_vs_eh_mmlu_s05_delta": 0.012,
+        "qwen4b_eh3_gsm_s05_by_seed": [
+          0.6517,
+          0.5713,
+          0.6088
+        ],
+        "qwen4b_eh3_gsm_s05_mean": 0.6106,
+        "qwen4b_eh3_mmlu_best_s_mean": 0.6631,
+        "qwen4b_eh3_mmlu_s05_by_seed": [
+          0.6908,
+          0.5486,
+          0.7084
+        ],
+        "qwen4b_eh3_mmlu_s05_mean": 0.6493,
+        "qwen4b_eh3_mmlu_s10_by_seed": [
+          0.5574,
+          0.5902,
+          0.6444
+        ],
+        "qwen4b_late_ctrl_exists": false
+      },
+      "honest_summary": "s=0.0 bit-exactness (max_abs_logit_diff == 0.0 across 6/6 runs) and synthetic ID span-toggle gating (99.0-100.0% verdict acc) are genuine. However, OOD GSM8K/MMLU-Pro used synthetic perturbations and uniform random distractors (ERR-09), Qwen4B seed 202 dropped to 0.5486 MMLU AUROC with 0.02 tag coherence, Qwen4B lacked a late_half control, and Gemma4 late_half (111 modules) beat early_half (147 modules) on OOD MMLU (0.6396 vs 0.6276 at s=+0.50; 0.6312 vs 0.5653 at s=+1.00). Retesting cleanly with matched early_half vs late_half on authentic argmax errors and 1024-token GSM8K."
+    },
+    {
+      "id": "C3_4B_REAL_ALORA_PASS1",
+      "fold": 1,
+      "ledger_verdict": "TRUE_MIRROR (bit_verdict=1; 0 fouls)",
+      "post_audit_disposition": "POPPED_ON_CODE_AND_CONTROL_AUDIT (TRUNCATION_LEAK_AND_NS_PASS1; CLEAN_MECHANISM_RETESTED_WITH_C2)",
+      "error_classes": [
+        "ERR-06",
+        "ERR-07",
+        "ERR-09"
+      ],
+      "source_files": [
+        "results/phase4_4b_assume_crap_20261212/phase4_ac4b_c3_alora_pass1_qwen4b.json",
+        "results/phase4_4b_assume_crap_20261212/phase4_ac4b_c3_alora_pass1_gemma4.json",
+        "scripts/phase4_4b_assume_crap_c3_alora_pass1.py:119-125,156,207,257,289,328,438-445"
+      ],
+      "chart_v2_dots": [],
+      "raw_metrics_and_exact_stats": {
+        "gemma4": {
+          "auroc": {
+            "alora_s_+0.00_base": 0.9655,
+            "alora_s_+0.50": 0.9921,
+            "alora_s_+1.00": 0.9928,
+            "sc3_disagree": 0.8618,
+            "seq_mean_logp": 0.5242
+          },
+          "base_acc": 0.34,
+          "base_k": 68,
+          "base_wilson": [
+            0.2779,
+            0.4081
+          ],
+          "conversions_exact_mcnemar": {
+            "alora_s05_top35": {
+              "exact_mcnemar_p": 0.125,
+              "k_ok": 72,
+              "n": 200,
+              "net_flip": 4,
+              "pass1_acc": 0.36,
+              "r_to_w": 0,
+              "w_to_r": 4,
+              "wilson_95ci": [
+                0.2967,
+                0.4286
+              ]
+            },
+            "alora_s10_top35": {
+              "exact_mcnemar_p": 0.125,
+              "k_ok": 72,
+              "n": 200,
+              "net_flip": 4,
+              "pass1_acc": 0.36,
+              "r_to_w": 0,
+              "w_to_r": 4,
+              "wilson_95ci": [
+                0.2967,
+                0.4286
+              ]
+            },
+            "alora_s_+0.50_discrete_ptrap": {
+              "exact_mcnemar_p": 0.039062,
+              "k_ok": 75,
+              "n": 200,
+              "net_flip": 7,
+              "pass1_acc": 0.375,
+              "r_to_w": 1,
+              "w_to_r": 8,
+              "wilson_95ci": [
+                0.3109,
+                0.4439
+              ]
+            },
+            "alora_s_+1.00_discrete_ptrap": {
+              "exact_mcnemar_p": 0.039062,
+              "k_ok": 75,
+              "n": 200,
+              "net_flip": 7,
+              "pass1_acc": 0.375,
+              "r_to_w": 1,
+              "w_to_r": 8,
+              "wilson_95ci": [
+                0.3109,
+                0.4439
+              ]
+            },
+            "matched_k_seq_logp_for_s_+0.50": {
+              "exact_mcnemar_p": 0.002599,
+              "k_ok": 53,
+              "n": 200,
+              "net_flip": -15,
+              "pass1_acc": 0.265,
+              "r_to_w": 19,
+              "w_to_r": 4,
+              "wilson_95ci": [
+                0.2087,
+                0.3302
+              ]
+            },
+            "matched_k_seq_logp_for_s_+1.00": {
+              "exact_mcnemar_p": 0.002599,
+              "k_ok": 53,
+              "n": 200,
+              "net_flip": -15,
+              "pass1_acc": 0.265,
+              "r_to_w": 19,
+              "w_to_r": 4,
+              "wilson_95ci": [
+                0.2087,
+                0.3302
+              ]
+            },
+            "oracle_1bit_ptrap_upper_bound": {
+              "exact_mcnemar_p": 0.003906,
+              "k_ok": 77,
+              "n": 200,
+              "net_flip": 9,
+              "pass1_acc": 0.385,
+              "r_to_w": 0,
+              "w_to_r": 9,
+              "wilson_95ci": [
+                0.3203,
+                0.454
+              ]
+            },
+            "sc3_disagree_top35": {
+              "exact_mcnemar_p": 0.179688,
+              "k_ok": 73,
+              "n": 200,
+              "net_flip": 5,
+              "pass1_acc": 0.365,
+              "r_to_w": 2,
+              "w_to_r": 7,
+              "wilson_95ci": [
+                0.3014,
+                0.4337
+              ]
+            },
+            "seq_logp_top35": {
+              "exact_mcnemar_p": 0.076813,
+              "k_ok": 60,
+              "n": 200,
+              "net_flip": -8,
+              "pass1_acc": 0.3,
+              "r_to_w": 12,
+              "w_to_r": 4,
+              "wilson_95ci": [
+                0.2407,
+                0.3668
+              ]
+            }
+          },
+          "holm_4_alora_contrasts": {
+            "alora_s05_top35": {
+              "holm_sig_0_05": false,
+              "holm_thresh": 0.025,
+              "m": 4,
+              "p_exact": 0.125,
+              "rank": 3
+            },
+            "alora_s10_top35": {
+              "holm_sig_0_05": false,
+              "holm_thresh": 0.05,
+              "m": 4,
+              "p_exact": 0.125,
+              "rank": 4
+            },
+            "alora_s_+0.50_discrete_ptrap": {
+              "holm_sig_0_05": false,
+              "holm_thresh": 0.0125,
+              "m": 4,
+              "p_exact": 0.039062,
+              "rank": 1
+            },
+            "alora_s_+1.00_discrete_ptrap": {
+              "holm_sig_0_05": false,
+              "holm_thresh": 0.016667,
+              "m": 4,
+              "p_exact": 0.039062,
+              "rank": 2
+            }
+          },
+          "n": 200,
+          "ood_mmlu_auroc": {
+            "alora_s_+0.00_base_auroc": 0.7066,
+            "alora_s_+0.50_auroc": 0.7201,
+            "alora_s_+1.00_auroc": 0.7313,
+            "n": 200
+          },
+          "russo_zou_floor_4arm": 0.0589,
+          "sc3_acc": 0.375,
+          "sc3_k": 75,
+          "sc3_wilson": [
+            0.3109,
+            0.4439
+          ]
+        },
+        "qwen4b": {
+          "auroc": {
+            "alora_s_+0.00_base": 0.9312,
+            "alora_s_+0.50": 0.9712,
+            "alora_s_+1.00": 0.9778,
+            "sc3_disagree": 0.7896,
+            "seq_mean_logp": 0.5977
+          },
+          "base_acc": 0.31,
+          "base_k": 62,
+          "base_wilson": [
+            0.25,
+            0.3772
+          ],
+          "conversions_exact_mcnemar": {
+            "alora_s05_top35": {
+              "exact_mcnemar_p": 0.5,
+              "k_ok": 64,
+              "n": 200,
+              "net_flip": 2,
+              "pass1_acc": 0.32,
+              "r_to_w": 0,
+              "w_to_r": 2,
+              "wilson_95ci": [
+                0.2593,
+                0.3875
+              ]
+            },
+            "alora_s10_top35": {
+              "exact_mcnemar_p": 0.5,
+              "k_ok": 64,
+              "n": 200,
+              "net_flip": 2,
+              "pass1_acc": 0.32,
+              "r_to_w": 0,
+              "w_to_r": 2,
+              "wilson_95ci": [
+                0.2593,
+                0.3875
+              ]
+            },
+            "alora_s_+0.50_discrete_ptrap": {
+              "exact_mcnemar_p": 0.125,
+              "k_ok": 66,
+              "n": 200,
+              "net_flip": 4,
+              "pass1_acc": 0.33,
+              "r_to_w": 0,
+              "w_to_r": 4,
+              "wilson_95ci": [
+                0.2686,
+                0.3978
+              ]
+            },
+            "alora_s_+1.00_discrete_ptrap": {
+              "exact_mcnemar_p": 0.125,
+              "k_ok": 66,
+              "n": 200,
+              "net_flip": 4,
+              "pass1_acc": 0.33,
+              "r_to_w": 0,
+              "w_to_r": 4,
+              "wilson_95ci": [
+                0.2686,
+                0.3978
+              ]
+            },
+            "matched_k_seq_logp_for_s_+0.50": {
+              "exact_mcnemar_p": 0.004344,
+              "k_ok": 48,
+              "n": 200,
+              "net_flip": -14,
+              "pass1_acc": 0.24,
+              "r_to_w": 18,
+              "w_to_r": 4,
+              "wilson_95ci": [
+                0.1861,
+                0.3037
+              ]
+            },
+            "matched_k_seq_logp_for_s_+1.00": {
+              "exact_mcnemar_p": 0.011818,
+              "k_ok": 50,
+              "n": 200,
+              "net_flip": -12,
+              "pass1_acc": 0.25,
+              "r_to_w": 16,
+              "w_to_r": 4,
+              "wilson_95ci": [
+                0.1951,
+                0.3143
+              ]
+            },
+            "oracle_1bit_ptrap_upper_bound": {
+              "exact_mcnemar_p": 0.0625,
+              "k_ok": 67,
+              "n": 200,
+              "net_flip": 5,
+              "pass1_acc": 0.335,
+              "r_to_w": 0,
+              "w_to_r": 5,
+              "wilson_95ci": [
+                0.2732,
+                0.403
+              ]
+            },
+            "sc3_disagree_top35": {
+              "exact_mcnemar_p": 0.726562,
+              "k_ok": 60,
+              "n": 200,
+              "net_flip": -2,
+              "pass1_acc": 0.3,
+              "r_to_w": 5,
+              "w_to_r": 3,
+              "wilson_95ci": [
+                0.2407,
+                0.3668
+              ]
+            },
+            "seq_logp_top35": {
+              "exact_mcnemar_p": 0.226562,
+              "k_ok": 57,
+              "n": 200,
+              "net_flip": -5,
+              "pass1_acc": 0.285,
+              "r_to_w": 8,
+              "w_to_r": 3,
+              "wilson_95ci": [
+                0.227,
+                0.3512
+              ]
+            }
+          },
+          "holm_4_alora_contrasts": {
+            "alora_s05_top35": {
+              "holm_sig_0_05": false,
+              "holm_thresh": 0.025,
+              "m": 4,
+              "p_exact": 0.5,
+              "rank": 3
+            },
+            "alora_s10_top35": {
+              "holm_sig_0_05": false,
+              "holm_thresh": 0.05,
+              "m": 4,
+              "p_exact": 0.5,
+              "rank": 4
+            },
+            "alora_s_+0.50_discrete_ptrap": {
+              "holm_sig_0_05": false,
+              "holm_thresh": 0.0125,
+              "m": 4,
+              "p_exact": 0.125,
+              "rank": 1
+            },
+            "alora_s_+1.00_discrete_ptrap": {
+              "holm_sig_0_05": false,
+              "holm_thresh": 0.016667,
+              "m": 4,
+              "p_exact": 0.125,
+              "rank": 2
+            }
+          },
+          "n": 200,
+          "ood_mmlu_auroc": {
+            "alora_s_+0.00_base_auroc": 0.6227,
+            "alora_s_+0.50_auroc": 0.7623,
+            "alora_s_+1.00_auroc": 0.7799,
+            "n": 200
+          },
+          "russo_zou_floor_4arm": 0.0589,
+          "sc3_acc": 0.325,
+          "sc3_k": 65,
+          "sc3_wilson": [
+            0.2639,
+            0.3927
+          ]
+        }
+      },
+      "honest_summary": "Headline 0.9778-0.9928 GSM8K AUROC is invalidated by max_new_tokens=220 truncation leaking 'Verdict for NONE:' so unmodified frozen base s=0.00 scored 0.9312 (Qwen4B) and 0.9655 (Gemma4). End-to-end Pass@1 conversion fails multiplicity on both models: Qwen4B +4/200 (4 w2r, 0 r2w) exact McNemar p=0.1250 (NS); Gemma4 +7/200 (8 w2r, 1 r2w) exact McNemar p=0.0391 fails Holm-Bonferroni (m=4, thresh=0.0125), fails Russo-Zou floor (+3.5 pp < 5.89 pp), and only ties SC@3 (0.375). Zero-shot OOD MMLU (0.7799 Qwen4B vs 0.6227 base; 0.7313 Gemma4 vs 0.7066 base) used random distractor letters (ERR-09). Only s=0.0 bit-exactness and the un-confounded MMLU signal direction warrant clean un-truncated replication alongside C2."
+    },
+    {
+      "id": "C4_4B_REAL_PLUMBING",
+      "fold": 1,
+      "ledger_verdict": "TRUE_MIRROR (bit_verdict=1; 2 fouls: MBPP dirty beat clean on both models)",
+      "post_audit_disposition": "NARROW_SURVIVING_MECHANISM_DOMAIN_BOUNDED_REQUIRES_CLEAN_REPLICATION",
+      "error_classes": [
+        "ERR-06",
+        "ERR-08"
+      ],
+      "source_files": [
+        "results/phase4_4b_assume_crap_20261212/phase4_ac4b_c4_real_plumbing_qwen4b.json",
+        "results/phase4_4b_assume_crap_20261212/phase4_ac4b_c4_real_plumbing_gemma4.json",
+        "scripts/phase4_4b_assume_crap_c4_real_plumbing.py:155-168,247,254,294-306"
+      ],
+      "chart_v2_dots": [],
+      "raw_metrics_and_exact_stats": {
+        "gemma4": {
+          "eval_gsm8k_200": {
+            "ptrap_vs_dirty": {
+              "delta_pp": 10.0,
+              "dirty_k": 12,
+              "dirty_wilson": [
+                0.07,
+                0.1981
+              ],
+              "fisher_p": 0.089208,
+              "mcnemar_bestcase_lb": 0.001953,
+              "n_wrong": 100,
+              "ptrap_k": 22,
+              "ptrap_wilson": [
+                0.15,
+                0.3107
+              ]
+            },
+            "water_hammer": {
+              "noisy_low_maxp_50pct": {
+                "lam_0.5_minus_lam_inf_delta_k": 7,
+                "lam_0.5_net_flip": 2,
+                "lam_0.5_vs_base_exact_mcnemar_p": 0.726562,
+                "lam_0.5_vs_lam_inf_fisher_p": 0.421909,
+                "lam_0.5_vs_lam_inf_mcnemar_lb": 0.015625,
+                "lam_0.5_w2r_r2w": [
+                  5,
+                  3
+                ],
+                "lam_inf_net_flip": -5,
+                "lam_inf_vs_base_exact_mcnemar_p": 0.332306,
+                "lam_inf_w2r_r2w": [
+                  6,
+                  11
+                ]
+              },
+              "oracle_1bit_wrong_only": {
+                "lam_0.5_minus_lam_inf_delta_k": -4,
+                "lam_0.5_net_flip": 5,
+                "lam_0.5_vs_base_exact_mcnemar_p": 0.0625,
+                "lam_0.5_vs_lam_inf_fisher_p": 0.712825,
+                "lam_0.5_vs_lam_inf_mcnemar_lb": 0.125,
+                "lam_0.5_w2r_r2w": [
+                  5,
+                  0
+                ],
+                "lam_inf_net_flip": 9,
+                "lam_inf_vs_base_exact_mcnemar_p": 0.003906,
+                "lam_inf_w2r_r2w": [
+                  9,
+                  0
+                ]
+              },
+              "random_null_50pct": {
+                "lam_0.5_minus_lam_inf_delta_k": 5,
+                "lam_0.5_net_flip": 1,
+                "lam_0.5_vs_base_exact_mcnemar_p": 1.0,
+                "lam_0.5_vs_lam_inf_fisher_p": 0.592482,
+                "lam_0.5_vs_lam_inf_mcnemar_lb": 0.0625,
+                "lam_0.5_w2r_r2w": [
+                  2,
+                  1
+                ],
+                "lam_inf_net_flip": -4,
+                "lam_inf_vs_base_exact_mcnemar_p": 0.42395,
+                "lam_inf_w2r_r2w": [
+                  5,
+                  9
+                ]
+              }
+            }
+          },
+          "mbpp_160_exec": {
+            "base_k_160": 19,
+            "base_pass1": 0.1187,
+            "delta_pp": -35.46,
+            "dirty_k": 50,
+            "dirty_wilson": [
+              0.2805,
+              0.4365
+            ],
+            "fisher_p": 0.0,
+            "mcnemar_bestcase_lb": 0.0,
+            "n_failed": 141,
+            "ptrap_k": 0,
+            "ptrap_wilson": [
+              0.0,
+              0.0265
+            ]
+          },
+          "mmlu_pro_200": {
+            "ptrap_vs_dirty": {
+              "delta_pp": 16.0,
+              "dirty_k": 14,
+              "dirty_wilson": [
+                0.0853,
+                0.2214
+              ],
+              "fisher_p": 0.009942,
+              "mcnemar_bestcase_lb": 3.1e-05,
+              "n_wrong": 100,
+              "ptrap_k": 30,
+              "ptrap_wilson": [
+                0.2189,
+                0.3958
+              ]
+            },
+            "water_hammer": {
+              "noisy_low_maxp_50pct": {
+                "lam_0.5_minus_lam_inf_delta_k": 9,
+                "lam_0.5_net_flip": -3,
+                "lam_0.5_vs_base_exact_mcnemar_p": 0.507812,
+                "lam_0.5_vs_lam_inf_fisher_p": 0.39764,
+                "lam_0.5_vs_lam_inf_mcnemar_lb": 0.003906,
+                "lam_0.5_w2r_r2w": [
+                  3,
+                  6
+                ],
+                "lam_inf_net_flip": -12,
+                "lam_inf_vs_base_exact_mcnemar_p": 0.035698,
+                "lam_inf_w2r_r2w": [
+                  8,
+                  20
+                ]
+              },
+              "oracle_1bit_wrong_only": {
+                "lam_0.5_minus_lam_inf_delta_k": -21,
+                "lam_0.5_net_flip": 3,
+                "lam_0.5_vs_base_exact_mcnemar_p": 0.25,
+                "lam_0.5_vs_lam_inf_fisher_p": 0.043936,
+                "lam_0.5_vs_lam_inf_mcnemar_lb": 1e-06,
+                "lam_0.5_w2r_r2w": [
+                  3,
+                  0
+                ],
+                "lam_inf_net_flip": 24,
+                "lam_inf_vs_base_exact_mcnemar_p": 0.0,
+                "lam_inf_w2r_r2w": [
+                  24,
+                  0
+                ]
+              },
+              "random_null_50pct": {
+                "lam_0.5_minus_lam_inf_delta_k": 26,
+                "lam_0.5_net_flip": 1,
+                "lam_0.5_vs_base_exact_mcnemar_p": 1.0,
+                "lam_0.5_vs_lam_inf_fisher_p": 0.007002,
+                "lam_0.5_vs_lam_inf_mcnemar_lb": 0.0,
+                "lam_0.5_w2r_r2w": [
+                  2,
+                  1
+                ],
+                "lam_inf_net_flip": -25,
+                "lam_inf_vs_base_exact_mcnemar_p": 0.000621,
+                "lam_inf_w2r_r2w": [
+                  13,
+                  38
+                ]
+              }
+            }
+          },
+          "ptrap_3domain_holm_fisher": {
+            "gsm8k": {
+              "holm_sig_0_05": false,
+              "holm_thresh": 0.05,
+              "m": 3,
+              "p_exact": 0.089208,
+              "rank": 3
+            },
+            "mbpp": {
+              "holm_sig_0_05": true,
+              "holm_thresh": 0.016667,
+              "m": 3,
+              "p_exact": 0.0,
+              "rank": 1
+            },
+            "mmlu": {
+              "holm_sig_0_05": true,
+              "holm_thresh": 0.025,
+              "m": 3,
+              "p_exact": 0.009942,
+              "rank": 2
+            }
+          }
+        },
+        "qwen4b": {
+          "eval_gsm8k_200": {
+            "ptrap_vs_dirty": {
+              "delta_pp": -2.0,
+              "dirty_k": 18,
+              "dirty_wilson": [
+                0.117,
+                0.2667
+              ],
+              "fisher_p": 0.850941,
+              "mcnemar_bestcase_lb": 0.5,
+              "n_wrong": 100,
+              "ptrap_k": 16,
+              "ptrap_wilson": [
+                0.101,
+                0.2442
+              ]
+            },
+            "water_hammer": {
+              "noisy_low_maxp_50pct": {
+                "lam_0.5_minus_lam_inf_delta_k": 1,
+                "lam_0.5_net_flip": 0,
+                "lam_0.5_vs_base_exact_mcnemar_p": 1.0,
+                "lam_0.5_vs_lam_inf_fisher_p": 1.0,
+                "lam_0.5_vs_lam_inf_mcnemar_lb": 1.0,
+                "lam_0.5_w2r_r2w": [
+                  5,
+                  5
+                ],
+                "lam_inf_net_flip": -1,
+                "lam_inf_vs_base_exact_mcnemar_p": 1.0,
+                "lam_inf_w2r_r2w": [
+                  7,
+                  8
+                ]
+              },
+              "oracle_1bit_wrong_only": {
+                "lam_0.5_minus_lam_inf_delta_k": -5,
+                "lam_0.5_net_flip": 6,
+                "lam_0.5_vs_base_exact_mcnemar_p": 0.03125,
+                "lam_0.5_vs_lam_inf_fisher_p": 0.518885,
+                "lam_0.5_vs_lam_inf_mcnemar_lb": 0.0625,
+                "lam_0.5_w2r_r2w": [
+                  6,
+                  0
+                ],
+                "lam_inf_net_flip": 11,
+                "lam_inf_vs_base_exact_mcnemar_p": 0.000977,
+                "lam_inf_w2r_r2w": [
+                  11,
+                  0
+                ]
+              },
+              "random_null_50pct": {
+                "lam_0.5_minus_lam_inf_delta_k": 1,
+                "lam_0.5_net_flip": 4,
+                "lam_0.5_vs_base_exact_mcnemar_p": 0.21875,
+                "lam_0.5_vs_lam_inf_fisher_p": 1.0,
+                "lam_0.5_vs_lam_inf_mcnemar_lb": 1.0,
+                "lam_0.5_w2r_r2w": [
+                  5,
+                  1
+                ],
+                "lam_inf_net_flip": 3,
+                "lam_inf_vs_base_exact_mcnemar_p": 0.581055,
+                "lam_inf_w2r_r2w": [
+                  8,
+                  5
+                ]
+              }
+            }
+          },
+          "mbpp_160_exec": {
+            "base_k_160": 97,
+            "base_pass1": 0.6062,
+            "delta_pp": -3.17,
+            "dirty_k": 5,
+            "dirty_wilson": [
+              0.0344,
+              0.1727
+            ],
+            "fisher_p": 0.717483,
+            "mcnemar_bestcase_lb": 0.5,
+            "n_failed": 63,
+            "ptrap_k": 3,
+            "ptrap_wilson": [
+              0.0163,
+              0.1309
+            ]
+          },
+          "mmlu_pro_200": {
+            "ptrap_vs_dirty": {
+              "delta_pp": 16.0,
+              "dirty_k": 10,
+              "dirty_wilson": [
+                0.0552,
+                0.1744
+              ],
+              "fisher_p": 0.005249,
+              "mcnemar_bestcase_lb": 3.1e-05,
+              "n_wrong": 100,
+              "ptrap_k": 26,
+              "ptrap_wilson": [
+                0.184,
+                0.3537
+              ]
+            },
+            "water_hammer": {
+              "noisy_low_maxp_50pct": {
+                "lam_0.5_minus_lam_inf_delta_k": 11,
+                "lam_0.5_net_flip": 3,
+                "lam_0.5_vs_base_exact_mcnemar_p": 0.663624,
+                "lam_0.5_vs_lam_inf_fisher_p": 0.316287,
+                "lam_0.5_vs_lam_inf_mcnemar_lb": 0.000977,
+                "lam_0.5_w2r_r2w": [
+                  12,
+                  9
+                ],
+                "lam_inf_net_flip": -8,
+                "lam_inf_vs_base_exact_mcnemar_p": 0.279956,
+                "lam_inf_w2r_r2w": [
+                  17,
+                  25
+                ]
+              },
+              "oracle_1bit_wrong_only": {
+                "lam_0.5_minus_lam_inf_delta_k": -15,
+                "lam_0.5_net_flip": 12,
+                "lam_0.5_vs_base_exact_mcnemar_p": 0.000488,
+                "lam_0.5_vs_lam_inf_fisher_p": 0.156352,
+                "lam_0.5_vs_lam_inf_mcnemar_lb": 6.1e-05,
+                "lam_0.5_w2r_r2w": [
+                  12,
+                  0
+                ],
+                "lam_inf_net_flip": 27,
+                "lam_inf_vs_base_exact_mcnemar_p": 0.0,
+                "lam_inf_w2r_r2w": [
+                  27,
+                  0
+                ]
+              },
+              "random_null_50pct": {
+                "lam_0.5_minus_lam_inf_delta_k": 39,
+                "lam_0.5_net_flip": 0,
+                "lam_0.5_vs_base_exact_mcnemar_p": 1.0,
+                "lam_0.5_vs_lam_inf_fisher_p": 8.7e-05,
+                "lam_0.5_vs_lam_inf_mcnemar_lb": 0.0,
+                "lam_0.5_w2r_r2w": [
+                  6,
+                  6
+                ],
+                "lam_inf_net_flip": -39,
+                "lam_inf_vs_base_exact_mcnemar_p": 0.0,
+                "lam_inf_w2r_r2w": [
+                  10,
+                  49
+                ]
+              }
+            }
+          },
+          "ptrap_3domain_holm_fisher": {
+            "gsm8k": {
+              "holm_sig_0_05": false,
+              "holm_thresh": 0.05,
+              "m": 3,
+              "p_exact": 0.850941,
+              "rank": 3
+            },
+            "mbpp": {
+              "holm_sig_0_05": false,
+              "holm_thresh": 0.025,
+              "m": 3,
+              "p_exact": 0.717483,
+              "rank": 2
+            },
+            "mmlu": {
+              "holm_sig_0_05": true,
+              "holm_thresh": 0.016667,
+              "m": 3,
+              "p_exact": 0.005249,
+              "rank": 1
+            }
+          }
+        }
+      },
+      "honest_summary": "Zero weight updates (Delta X=0.0). On MMLU-Pro, P-Trap + hard logit mask beat dirty retry by +16.0 pp on both models (Qwen4B 26/100 vs 10/100 Fisher p=0.0052, Holm sig; Gemma4 30/100 vs 14/100 Fisher p=0.0099, Holm sig), but P-Trap applied zp[h1_tid]-=1e9 (line 166) whereas dirty retry did not (line 159). On MBPP code debugging, P-Trap LOST on both models (Qwen4B -3.17 pp Fisher p=0.7175; Gemma4 -35.46 pp 0/141 vs 50/141 Fisher p<1e-15). On 160-token GSM8K, Qwen4B lost -2.0 pp (p=0.8509) and Gemma4 +10.0 pp was NS (p=0.0892). Water-Hammer lam=0.5 gave zero significant lift over base lam=0.0 under noisy_low_maxp_50pct (exact McNemar p=0.5078..1.0000 across all 4 cells), acting purely defensively against lam_inf collapse. Requires clean factorial MMLU/MBPP/1024-tok GSM8K replication."
+    },
+    {
+      "id": "C5_4B_ICOT_REPLAY_NOCOT",
+      "fold": 1,
+      "ledger_verdict": "FALSE_MIRROR (bit_verdict=0; |dX| exceeded 5pp on both models and both panels)",
+      "post_audit_disposition": "KILLED_BY_GLASS_AND_INVALIDATED_BY_EVAL_LEAKAGE",
+      "error_classes": [
+        "ERR-01",
+        "ERR-02",
+        "ERR-03",
+        "ERR-05"
+      ],
+      "source_files": [
+        "results/phase4_4b_assume_crap_20261212/phase4_ac4b_c5_icot_replay_qwen4b.json",
+        "results/phase4_4b_assume_crap_20261212/phase4_ac4b_c5_icot_replay_gemma4.json",
+        "scripts/phase4_4b_assume_crap_c5_icot_replay.py:216,238-261,300-302"
+      ],
+      "chart_v2_dots": [
+        "D4 (gemma4)",
+        "D5 (qwen4b)"
+      ],
+      "raw_metrics_and_exact_stats": {
+        "gemma4": {
+          "p1_ood_d24_reg_sacc_k24": 2,
+          "p1_x_delta_pp": 30.0,
+          "p1_x_fisher_p": 2e-06,
+          "p1_x_mcq_base_k60": 42,
+          "p1_x_mcq_trained_k60": 60,
+          "p2_gsm_base_k200": 34,
+          "p2_gsm_base_wilson": [
+            0.1243,
+            0.2282
+          ],
+          "p2_gsm_delta_pp": 4.0,
+          "p2_gsm_fisher_p": 0.37238,
+          "p2_gsm_trained_k200": 42,
+          "p2_gsm_trained_wilson": [
+            0.1593,
+            0.2716
+          ],
+          "p2_x_delta_pp": 23.33,
+          "p2_x_mcq_base_k60": 42,
+          "p2_x_mcq_trained_k60": 56
+        },
+        "qwen4b": {
+          "p1_ood_d24_reg_sacc_k24": 2,
+          "p1_x_delta_pp": 33.33,
+          "p1_x_fisher_p": 0.0,
+          "p1_x_mcq_base_k60": 40,
+          "p1_x_mcq_trained_k60": 60,
+          "p2_gsm_base_k200": 11,
+          "p2_gsm_base_wilson": [
+            0.031,
+            0.0958
+          ],
+          "p2_gsm_delta_pp": 16.0,
+          "p2_gsm_fisher_p": 3e-06,
+          "p2_gsm_trained_k200": 43,
+          "p2_gsm_trained_wilson": [
+            0.1637,
+            0.277
+          ],
+          "p2_x_delta_pp": 26.67,
+          "p2_x_mcq_base_k60": 40,
+          "p2_x_mcq_trained_k60": 56
+        }
+      },
+      "d50_mle": {
+        "D4_gemma4": {
+          "base_d50": 2.3452,
+          "post_d50": 5.5748,
+          "post_ci95": [
+            4.641,
+            6.6964
+          ],
+          "ood_d24_k24": 2
+        },
+        "D5_qwen4b": {
+          "base_d50": 1.2319,
+          "post_d50": 6.2026,
+          "post_ci95": [
+            4.9939,
+            7.7039
+          ],
+          "ood_d24_k24": 2
+        }
+      },
+      "honest_summary": "Killed directly by glass on |Delta X_mcq| > 5 pp and further exposed on code audit as literal test-set leakage (lines 216, 252, 301 trained directly on x_items, inflating X_mcq to 60/60 = 100.0% on Panel 1 and 56/60 = 93.33% on Panel 2). Even with 12K in-distribution SFT on d=2..16, both models collapsed to 2/24 (8.33%) at OOD d=24 and fell far short of the d_50 >= 14 target (mod97 2.5-2.8, signed_acc 3.71-4.0, s5 6.29-7.2, reg 6.67-8.0). Panel 2 GSM8K No-CoT lifted +4.0 pp on Gemma4 (Fisher p=0.3724 NS) and +16.0 pp on Qwen4B (11/200 -> 43/200, Fisher p=3e-6) but with leaked X_mcq (+26.7 pp)."
+    },
+    {
+      "id": "F2_08B_BS_YARDSTICK",
+      "fold": 2,
+      "ledger_verdict": "FALSE_MIRROR (bit_verdict=0; 0/3 domains cleared +0.05 over arm_toy_neg)",
+      "post_audit_disposition": "KILLED_BY_GLASS",
+      "error_classes": [
+        "ERR-06",
+        "ERR-09"
+      ],
+      "source_files": [
+        "results/phase4_4b_assume_crap_20261212/phase4_fold2_08b_bs_yardstick_math_qwen4b.json",
+        "results/phase4_4b_assume_crap_20261212/phase4_fold2_08b_bs_yardstick_code_qwen4b.json",
+        "results/phase4_4b_assume_crap_20261212/phase4_fold2_08b_bs_yardstick_science_qwen4b.json",
+        "scripts/phase4_fold2_08b_bs_yardstick.py:389,426"
+      ],
+      "chart_v2_dots": [],
+      "raw_metrics_and_exact_stats": {
+        "code": {
+          "clears_plus_0_05_gate": false,
+          "delta_08b_minus_toy": -0.0052,
+          "frozen_4b_t2_auroc": 0.594,
+          "raw_08b_ev_fluent": 0.43,
+          "raw_08b_tr_fluent": 0.3917,
+          "t2_best_08b_bs": 0.8247,
+          "t2_best_4b_self": 0.8464,
+          "t2_best_toy": 0.8299,
+          "t2_n": 92
+        },
+        "math": {
+          "clears_plus_0_05_gate": false,
+          "delta_08b_minus_toy": 0.0496,
+          "frozen_4b_t2_auroc": 0.6884,
+          "raw_08b_ev_fluent": 1.0,
+          "raw_08b_tr_fluent": 0.995,
+          "t2_best_08b_bs": 0.9672,
+          "t2_best_4b_self": 0.938,
+          "t2_best_toy": 0.9176,
+          "t2_n": 100
+        },
+        "science": {
+          "clears_plus_0_05_gate": false,
+          "delta_08b_minus_toy": 0.0411,
+          "frozen_4b_t2_auroc": 0.6425,
+          "raw_08b_ev_fluent": 1.0,
+          "raw_08b_tr_fluent": 0.99,
+          "t2_best_08b_bs": 0.8311,
+          "t2_best_4b_self": 0.8584,
+          "t2_best_toy": 0.79,
+          "t2_n": 82
+        }
+      },
+      "honest_summary": "Killed directly by glass: arm_08b_bs_neg cleared the +0.05 AUROC gate over synthetic arm_toy_neg on 0/3 domains (failed on 3/3: +0.0496 math [and math traces truncated at 180/200 tokens], -0.0052 code, +0.0411 science). Raw 0.8B code fluency was 39.17% train / 43.0% eval (below 60% gate) and Tier-1 code floor was 0.7375 (< 0.85). Cleanly documented the -20.18 pp random-distractor-to-authentic-error gap on science (0.9698 tier0_toy -> 0.7680 tier2_4b_self_err)."
+    },
+    {
+      "id": "F2_COT_NOCOT_2X2",
+      "fold": 2,
+      "ledger_verdict": "TRUE_MIRROR (bit_verdict=1; 3/4 cells failed, compaction-drift fouls on both math cells)",
+      "post_audit_disposition": "POPPED_ON_MULTIPLICITY_AND_3OF4_CELL_FAILURE",
+      "error_classes": [
+        "ERR-06",
+        "ERR-07"
+      ],
+      "source_files": [
+        "results/phase4_4b_assume_crap_20261212/phase4_fold2_within_host_2x2_qwen4b.json",
+        "results/phase4_4b_assume_crap_20261212/phase4_fold2_within_host_2x2_gemma4.json",
+        "scripts/phase4_fold2_within_host_cot_nocot_2x2.py:343-413"
+      ],
+      "chart_v2_dots": [],
+      "raw_metrics_and_exact_stats": {
+        "gemma4": {
+          "math": {
+            "contingency": {
+              "both_right_RR": 12,
+              "both_wrong_shared_blindspot_WW": 51,
+              "cot_rescues_nocot_WR": 47,
+              "nocot_rescues_cot_overthink_RW": 10
+            },
+            "delta_rho": 0.5991,
+            "k_cot1": 59,
+            "k_raw_k3": 51,
+            "k_sc3": 66,
+            "k_sum_k3": 43,
+            "k_tb1": 48,
+            "mean_toks_cot1": 180.7,
+            "n": 120,
+            "nocot_vs_cot1_exact_mcnemar_p": 1e-06,
+            "sum_vs_cot1_delta_pp": -13.33,
+            "sum_vs_cot1_fisher_p": 0.049908,
+            "sum_vs_cot1_mcnemar_lb": 3.1e-05,
+            "sum_vs_raw_delta_pp": -6.67,
+            "sum_vs_raw_fisher_p": 0.354644,
+            "sum_vs_raw_mcnemar_lb": 0.007812,
+            "sum_vs_sc3_delta_pp": -19.17,
+            "sum_vs_sc3_fisher_p": 0.004242,
+            "sum_vs_sc3_mcnemar_lb": 0.0,
+            "wilson_cot1": [
+              0.4039,
+              0.58
+            ],
+            "wilson_raw_k3": [
+              0.3402,
+              0.5144
+            ],
+            "wilson_sc3": [
+              0.4608,
+              0.6361
+            ],
+            "wilson_sum_k3": [
+              0.2782,
+              0.4473
+            ],
+            "wilson_tb1": [
+              0.3168,
+              0.4894
+            ]
+          },
+          "science": {
+            "contingency": {
+              "both_right_RR": 31,
+              "both_wrong_shared_blindspot_WW": 41,
+              "cot_rescues_nocot_WR": 25,
+              "nocot_rescues_cot_overthink_RW": 3
+            },
+            "delta_rho": 0.2309,
+            "k_cot1": 56,
+            "k_raw_k3": 51,
+            "k_sc3": 57,
+            "k_sum_k3": 52,
+            "k_tb1": 53,
+            "mean_toks_cot1": 97.7,
+            "n": 100,
+            "nocot_vs_cot1_exact_mcnemar_p": 2.7e-05,
+            "sum_vs_cot1_delta_pp": -4.0,
+            "sum_vs_cot1_fisher_p": 0.670492,
+            "sum_vs_cot1_mcnemar_lb": 0.125,
+            "sum_vs_raw_delta_pp": 1.0,
+            "sum_vs_raw_fisher_p": 1.0,
+            "sum_vs_raw_mcnemar_lb": 1.0,
+            "sum_vs_sc3_delta_pp": -5.0,
+            "sum_vs_sc3_fisher_p": 0.57016,
+            "sum_vs_sc3_mcnemar_lb": 0.0625,
+            "wilson_cot1": [
+              0.4623,
+              0.6533
+            ],
+            "wilson_raw_k3": [
+              0.4135,
+              0.6058
+            ],
+            "wilson_sc3": [
+              0.4722,
+              0.6627
+            ],
+            "wilson_sum_k3": [
+              0.4232,
+              0.6154
+            ],
+            "wilson_tb1": [
+              0.4329,
+              0.6249
+            ]
+          }
+        },
+        "holm_4cells_sum_vs_cot1_mcnemar_lb": {
+          "gemma4_math": {
+            "holm_sig_0_05": true,
+            "holm_thresh": 0.016667,
+            "m": 4,
+            "p_exact": 3.1e-05,
+            "rank": 2
+          },
+          "gemma4_science": {
+            "holm_sig_0_05": false,
+            "holm_thresh": 0.05,
+            "m": 4,
+            "p_exact": 0.125,
+            "rank": 4
+          },
+          "qwen4b_math": {
+            "holm_sig_0_05": true,
+            "holm_thresh": 0.0125,
+            "m": 4,
+            "p_exact": 1.5e-05,
+            "rank": 1
+          },
+          "qwen4b_science": {
+            "holm_sig_0_05": false,
+            "holm_thresh": 0.025,
+            "m": 4,
+            "p_exact": 0.125,
+            "rank": 3
+          }
+        },
+        "holm_4cells_sum_vs_raw_mcnemar_lb": {
+          "gemma4_math": {
+            "holm_sig_0_05": true,
+            "holm_thresh": 0.016667,
+            "m": 4,
+            "p_exact": 0.007812,
+            "rank": 2
+          },
+          "gemma4_science": {
+            "holm_sig_0_05": false,
+            "holm_thresh": 0.05,
+            "m": 4,
+            "p_exact": 1.0,
+            "rank": 4
+          },
+          "qwen4b_math": {
+            "holm_sig_0_05": true,
+            "holm_thresh": 0.0125,
+            "m": 4,
+            "p_exact": 0.000977,
+            "rank": 1
+          },
+          "qwen4b_science": {
+            "holm_sig_0_05": false,
+            "holm_thresh": 0.025,
+            "m": 4,
+            "p_exact": 0.25,
+            "rank": 3
+          }
+        },
+        "qwen4b": {
+          "math": {
+            "contingency": {
+              "both_right_RR": 2,
+              "both_wrong_shared_blindspot_WW": 69,
+              "cot_rescues_nocot_WR": 46,
+              "nocot_rescues_cot_overthink_RW": 3
+            },
+            "delta_rho": 0.4874,
+            "k_cot1": 48,
+            "k_raw_k3": 42,
+            "k_sc3": 55,
+            "k_sum_k3": 31,
+            "k_tb1": 35,
+            "mean_toks_cot1": 186.7,
+            "n": 120,
+            "nocot_vs_cot1_exact_mcnemar_p": 0.0,
+            "sum_vs_cot1_delta_pp": -14.17,
+            "sum_vs_cot1_fisher_p": 0.02764,
+            "sum_vs_cot1_mcnemar_lb": 1.5e-05,
+            "sum_vs_raw_delta_pp": -9.17,
+            "sum_vs_raw_fisher_p": 0.160353,
+            "sum_vs_raw_mcnemar_lb": 0.000977,
+            "sum_vs_sc3_delta_pp": -20.0,
+            "sum_vs_sc3_fisher_p": 0.001878,
+            "sum_vs_sc3_mcnemar_lb": 0.0,
+            "wilson_cot1": [
+              0.3168,
+              0.4894
+            ],
+            "wilson_raw_k3": [
+              0.2705,
+              0.4388
+            ],
+            "wilson_sc3": [
+              0.3719,
+              0.5474
+            ],
+            "wilson_sum_k3": [
+              0.1884,
+              0.3433
+            ],
+            "wilson_tb1": [
+              0.2178,
+              0.3784
+            ]
+          },
+          "science": {
+            "contingency": {
+              "both_right_RR": 34,
+              "both_wrong_shared_blindspot_WW": 40,
+              "cot_rescues_nocot_WR": 22,
+              "nocot_rescues_cot_overthink_RW": 4
+            },
+            "delta_rho": 0.1474,
+            "k_cot1": 56,
+            "k_raw_k3": 57,
+            "k_sc3": 54,
+            "k_sum_k3": 60,
+            "k_tb1": 53,
+            "mean_toks_cot1": 106.7,
+            "n": 100,
+            "nocot_vs_cot1_exact_mcnemar_p": 0.000534,
+            "sum_vs_cot1_delta_pp": 4.0,
+            "sum_vs_cot1_fisher_p": 0.667463,
+            "sum_vs_cot1_mcnemar_lb": 0.125,
+            "sum_vs_raw_delta_pp": 3.0,
+            "sum_vs_raw_fisher_p": 0.774194,
+            "sum_vs_raw_mcnemar_lb": 0.25,
+            "sum_vs_sc3_delta_pp": 6.0,
+            "sum_vs_sc3_fisher_p": 0.475245,
+            "sum_vs_sc3_mcnemar_lb": 0.03125,
+            "wilson_cot1": [
+              0.4623,
+              0.6533
+            ],
+            "wilson_raw_k3": [
+              0.4722,
+              0.6627
+            ],
+            "wilson_sc3": [
+              0.4426,
+              0.6344
+            ],
+            "wilson_sum_k3": [
+              0.502,
+              0.6906
+            ],
+            "wilson_tb1": [
+              0.4329,
+              0.6249
+            ]
+          }
+        }
+      },
+      "honest_summary": "Ledger TRUE_MIRROR masked 3/4 cell failures behind one noisy cell (qwen4b/science: sumK3 60/100 vs cot1 56/100 Fisher p=0.6675, McNemar LB p>=0.1250; vs rawK3 57/100 Fisher p=0.7742, McNemar LB p>=0.2500 \u2014 NS before Holm). Both math cells regressed under disagreement summarization (qwen4b -14.17 pp vs cot1 Fisher p=0.0276, -20.0 pp vs SC@3 p=0.0019; gemma4 -13.33 pp vs cot1 p=0.0499, -19.17 pp vs SC@3 p=0.0042) with math cot1 hitting the 200-token cap (186.7/180.7 mean tokens). Gemma4 science also lost -4.0 pp vs cot1 and -5.0 pp vs SC@3. Paired NoCoT vs CoT1 McNemar confirms CoT dominates NoCoT on all 4 cells (p <= 0.000534)."
+    },
+    {
+      "id": "F2_LOOPING_COLLAR_M12",
+      "fold": 2,
+      "ledger_verdict": "FALSE_MIRROR (bit_verdict=0; Mode 1 and Mode 2 Arms A & B all failed)",
+      "post_audit_disposition": "KILLED_BY_GLASS",
+      "error_classes": [
+        "ERR-01",
+        "ERR-02",
+        "ERR-03",
+        "ERR-06"
+      ],
+      "source_files": [
+        "results/phase4_4b_assume_crap_20261212/phase4_fold2_loop_mode1_qwen4b.json",
+        "results/phase4_4b_assume_crap_20261212/phase4_fold2_loop_mode2_a_qwen4b.json",
+        "results/phase4_4b_assume_crap_20261212/phase4_fold2_loop_mode2_b_mirror_qwen4b.json",
+        "scripts/phase4_fold2_looping_collar_modes12.py:343,470-499"
+      ],
+      "chart_v2_dots": [
+        "D3 (Mode 2 Arm A)",
+        "D6 (Mode 2 Arm B mirror)"
+      ],
+      "raw_metrics_and_exact_stats": {
+        "mode1": {
+          "base_k1": {
+            "k": 50,
+            "wilson": [
+              0.3324,
+              0.5061
+            ]
+          },
+          "dirty": {
+            "k": 40,
+            "wilson": [
+              0.2553,
+              0.4217
+            ]
+          },
+          "n": 120,
+          "ptrap_k3": {
+            "k": 36,
+            "wilson": [
+              0.2253,
+              0.3872
+            ]
+          },
+          "ptrap_vs_base_fisher_p": 0.079828,
+          "ptrap_vs_sc3_fisher_p": 0.01146,
+          "sc3": {
+            "k": 56,
+            "wilson": [
+              0.3798,
+              0.5556
+            ]
+          }
+        },
+        "mode2_arm_a": {
+          "ood_d24_reg_sacc_k24": "0/24 (0.0000)",
+          "x_mcq_k1_s0": "41/60 (0.6833)",
+          "x_mcq_k1_s1": "45/60 (0.7500)",
+          "x_mcq_k3_s1": "37/60 (0.6167)",
+          "x_mcq_k3_vs_base_delta_pp": -6.67,
+          "x_mcq_k3_vs_k1_s1_delta_pp": -13.33,
+          "x_mcq_k3_vs_k1_s1_fisher_p": 0.169137,
+          "y_all_k1_s0": "77/288 (0.2674)",
+          "y_all_k1_s1": "110/288 (0.3819)",
+          "y_all_k3_s1": "141/288 (0.4896)",
+          "y_all_k3_vs_k1_delta_pp": 10.76,
+          "y_all_k3_vs_k1_fisher_p": 0.011637,
+          "y_ge8_k1_s1": "55/204 (0.2696)",
+          "y_ge8_k3_s1": "72/204 (0.3529)",
+          "y_ge8_k3_vs_k1_delta_pp": 8.33,
+          "y_ge8_k3_vs_k1_fisher_p": 0.086915
+        },
+        "mode2_arm_b_mirror": {
+          "ood_d24_reg_sacc_k24": "1/24 (0.0417)",
+          "x_mcq_k1_s0": "41/60 (0.6833)",
+          "x_mcq_k1_s1": "47/60 (0.7833)",
+          "x_mcq_k3_s1": "40/60 (0.6667)",
+          "x_mcq_k3_vs_base_delta_pp": -1.67,
+          "x_mcq_k3_vs_k1_s1_delta_pp": -11.67,
+          "x_mcq_k3_vs_k1_s1_fisher_p": 0.219663,
+          "y_all_k1_s0": "77/288 (0.2674)",
+          "y_all_k1_s1": "90/288 (0.3125)",
+          "y_all_k3_s1": "118/288 (0.4097)",
+          "y_all_k3_vs_k1_delta_pp": 9.72,
+          "y_all_k3_vs_k1_fisher_p": 0.019067,
+          "y_ge8_k1_s1": "39/204 (0.1912)",
+          "y_ge8_k3_s1": "54/204 (0.2647)",
+          "y_ge8_k3_vs_k1_delta_pp": 7.35,
+          "y_ge8_k3_vs_k1_fisher_p": 0.098177
+        }
+      },
+      "d50_mle": {
+        "D3_mode2_a": {
+          "base_d50": 1.2319,
+          "post_d50": 4.5166,
+          "post_ci95": [
+            3.6559,
+            5.58
+          ],
+          "ood_d24_k24": 0
+        },
+        "D6_mode2_b": {
+          "base_d50": 1.2319,
+          "post_d50": 3.5801,
+          "post_ci95": [
+            2.84,
+            4.5129
+          ],
+          "ood_d24_k24": 1
+        }
+      },
+      "honest_summary": "Killed directly by glass across all 3 arms. Mode 1 visible P-Trap loop (36/120 = 30.0%) lost -11.67 pp to base_k1 (50/120, Fisher p=0.0798), -3.33 pp to dirty (40/120), and -16.67 pp to SC@3 (56/120, Fisher p=0.0115). Mode 2 trained 6K steps in-distribution on mod-10 d=2..16: Arm A failed |Delta X_mcq|<=5 pp (-6.67 pp vs base, -13.33 pp vs K=1,s=1), Arm B failed <+10 pp causal loop break (+9.72 pp all, +7.35 pp on d>=8 Fisher p=0.0982), Arm A on d>=8 was also +8.33 pp (<+10 pp, Fisher p=0.0869), and BOTH collapsed at OOD d=24 (0/24 Arm A, 1/24 Arm B on reg+sacc)."
+    },
+    {
+      "id": "F2_XOR_8STATE_TRUTHTABLE",
+      "fold": 2,
+      "ledger_verdict": "FALSE_MIRROR (bit_verdict=0; best 3-bit AUROC < v0 + 0.05 on both domains)",
+      "post_audit_disposition": "KILLED_BY_GLASS",
+      "error_classes": [
+        "ERR-06"
+      ],
+      "source_files": [
+        "results/phase4_4b_assume_crap_20261212/phase4_fold2_xor8_math_qwen4b.json",
+        "results/phase4_4b_assume_crap_20261212/phase4_fold2_xor8_math_qwen4b_records.jsonl",
+        "results/phase4_4b_assume_crap_20261212/phase4_fold2_xor8_science_qwen4b.json",
+        "results/phase4_4b_assume_crap_20261212/phase4_fold2_xor8_science_qwen4b_records.jsonl",
+        "scripts/phase4_fold2_xor_truthtable_pvf.py:482,496,501"
+      ],
+      "chart_v2_dots": [],
+      "raw_metrics_and_exact_stats": {
+        "math": {
+          "I_3bit_raw_vs_perm_p95": [
+            0.142541,
+            0.061438
+          ],
+          "best_3bit_auroc": 0.8891,
+          "delta_mi_mm_bits": 0.017913,
+          "n_test": 60,
+          "n_total": 120,
+          "paired_mcnemar_vs_v0_exact": {
+            "op1_xnor_same": {
+              "binary_acc": 0.5667,
+              "exact_mcnemar_p_vs_v0": 1.0,
+              "r_to_w_vs_v0": 0,
+              "w_to_r_vs_v0": 1
+            },
+            "op2_xor_flip": {
+              "binary_acc": 0.55,
+              "exact_mcnemar_p_vs_v0": 1.0,
+              "r_to_w_vs_v0": 0,
+              "w_to_r_vs_v0": 0
+            },
+            "op3_holo_ttf": {
+              "binary_acc": 0.5667,
+              "exact_mcnemar_p_vs_v0": 1.0,
+              "r_to_w_vs_v0": 0,
+              "w_to_r_vs_v0": 1
+            }
+          },
+          "v0_auroc": 0.8766
+        },
+        "science": {
+          "I_3bit_raw_vs_perm_p95": [
+            0.060325,
+            0.063492
+          ],
+          "best_3bit_auroc": 0.845,
+          "delta_mi_mm_bits": 0.026691,
+          "n_test": 50,
+          "n_total": 100,
+          "paired_mcnemar_vs_v0_exact": {
+            "op1_xnor_same": {
+              "binary_acc": 0.64,
+              "exact_mcnemar_p_vs_v0": 1.0,
+              "r_to_w_vs_v0": 0,
+              "w_to_r_vs_v0": 0
+            },
+            "op2_xor_flip": {
+              "binary_acc": 0.56,
+              "exact_mcnemar_p_vs_v0": 0.125,
+              "r_to_w_vs_v0": 4,
+              "w_to_r_vs_v0": 0
+            },
+            "op3_holo_ttf": {
+              "binary_acc": 0.56,
+              "exact_mcnemar_p_vs_v0": 0.125,
+              "r_to_w_vs_v0": 4,
+              "w_to_r_vs_v0": 0
+            }
+          },
+          "v0_auroc": 0.8467
+        }
+      },
+      "honest_summary": "Killed directly by glass on both domains. Adding (v_+, v_-) counterfactual/rearrangement hops added +0.0125 AUROC on math (0.8891 vs 0.8766; exact paired McNemar vs v0 p=1.0000 across op1/op2/op3 on n_test=60, 0-1 flips) and -0.0017 AUROC on science (0.8450 vs 0.8467; I_3bit_raw=0.060325 < perm_null_p95=0.063492; exact paired McNemar vs v0 p=1.0 on op1 and 0 w2r / 4 r2w regression p=0.125 on op2/op3). Empirical 8-state CV collapsed to 0.6286 (math) and 0.6167 (science)."
+    }
+  ],
+  "epistemic_boundary": {
+    "what_we_cannot_say": [
+      "We cannot claim Fold 1/2 demonstrated general No-CoT reasoning progress above the stock scaling line on any 4B model.",
+      "We cannot claim post-hoc Householder beta in (0,2) beats plain LoRA on 4B sequential state tracking or generalizes to OOD parity d=32 without X_mcq forgetting.",
+      "We cannot claim early_half aLoRA beats late_half aLoRA on pure-Transformer Gemma-4 (late_half edged early_half on Gemma-4) or on hybrid Qwen3.5-4B (where no late_half control was run).",
+      "We cannot claim C3 achieves 0.93-0.99 real math verification AUROC or statistically significant GSM8K Pass@1 gains (both were confounded by 220-token NONE truncation and failed Holm-Bonferroni / Russo-Zou gates).",
+      "We cannot claim P-Trap clean KV rollback beats dirty in-context retry universally (it lost on MBPP code debugging on both models, including -35.46 pp on Gemma-4, and its MMLU +16.0 pp win was confounded with an asymmetric -1e9 logit mask).",
+      "We cannot claim Water-Hammer soft damping lam=0.5 improves accuracy over unmodified base decoding under noisy confidence triggers (0/4 cells significant; p=0.51..1.00).",
+      "We cannot claim within-host CoT/No-CoT disagreement loops improve reasoning accuracy (3/4 cells failed, math crashed -13.3 to -14.2 pp, and the lone positive cell was NS).",
+      "We cannot make any claim about the still-blind 32B Vast holdout, Blind EOS v2, or any sealed directories untouched by this audit."
+    ],
+    "what_can_falsify_surviving_mechanisms": [
+      "On clean max_new_tokens=1024 GSM8K (zero NONE leakage, stratified on completed traces) and authentic greedy-argmax MMLU-Pro errors: if early_half aLoRA fails to beat frozen s=0.0 base AUROC by >= +0.05 across seeds, loses to matched late_half on both Qwen3.5-4B and Gemma-4, or fails to produce Holm-significant Pass@1 gains above Russo-Zou floor, the early_half verifier mechanism is falsified.",
+      "On clean 2x2 factorial MMLU-Pro (clean-KV vs dirty-KV crossed with hard logit mask vs no mask) and un-truncated 1024-token GSM8K + temperature-matched MBPP: if clean-KV rollback without asymmetric logit masking fails to beat dirty retry on MMLU-Pro and GSM8K, the P-Trap clean-KV advantage is falsified.",
+      "In prospective randomized audited-vs-unaudited branches (Experiment 3): if multi-stage hostile code-and-control audits fail to reduce false-positive promotion rates relative to single-pass checks under matched compute/attention budgets, the recursive falsification lift hypothesis is falsified."
+    ],
+    "what_cannot_be_falsified_from_fold12_alone": [
+      "Whether larger scales (e.g., 27B/32B) or distinct pretraining regimes exhibit qualitatively different OOD depth generalization or early-half verifier separability (requires untouched blind scale holdouts).",
+      "Whether true latent recurrence trained from scratch or at much larger pretraining budgets alters No-CoT scaling exponents (Fold 1/2 only tested post-hoc LoRA/collar retrofits at 6K-14K steps).",
+      "Exact paired item-level McNemar p-values for Fold 1/2 comparisons whose scripts discarded per-item correctness arrays (only exact marginal Fisher p-values and exact best-case McNemar lower bounds are recoverable from the archived JSONs).",
+      "Retrospective counterfactual compute savings across SELF-01..44 (causally unidentified on retrospective logs per Codex Round 6 / SELF-33; requires prospective randomized Experiment 3)."
+    ]
+  },
+  "inspected_event_log_prefix": {
+    "path": "results/fractal_interferometer_log_20261212/EVENT_LOG.jsonl",
+    "event_log_prefix_sha256": "b07703fe2029dd9517dbb6589b1a776f36d3aa5604d215f256efa85c69132063",
+    "prefix_line_count": 114,
+    "last_id_included": "SELF-44",
+    "last_ts_utc": "2026-12-13T08:13:32Z",
+    "repro_command": "head -n 114 results/fractal_interferometer_log_20261212/EVENT_LOG.jsonl | sha256sum"
+  },
+  "inspected_source_sha256": {
+    "results/blind_model7_landing_graph_20261212/SHA256SUMS.txt": "be67211a02dff3b384b2b0c5609fb60e6e9d804ea21688ee1d9cb05c4a8a793b",
+    "results/blind_model7_landing_graph_20261212/rejected_v1/SHA256SUMS.txt": "386557e3a25e99ef7ddeaadb310f27ce6a85faad2932d6ec59b8b11495b63f51",
+    "results/blind_model7_landing_graph_20261212/rejected_v1/render_landing_vs_line.py": "5d49b61d1433a3159099fca67266b0202c73138e1ee56b9f5937d2cc007b804f",
+    "results/blind_model7_landing_graph_20261212/render_landing_vs_line_v2.py": "cbf2abc4f2de0de12ae33a08f7ee8d781315b99c6c6b8bde0c4bdf0fe4e10b7d",
+    "results/fractal_interferometer_log_20261212/prior_art_and_existence_verification_20261213.json": "829b8a47418d1f68397c144884c92eed787c6f140abea211cba74c1a880e4ef7",
+    "results/fractal_interferometer_log_20261212/sprint_direct_spend_ledger_20261213.json": "7c46f8db9be71627bd708786f9ddf46745ff7ccfcebe3ad953dd3f042d16f971",
+    "results/phase4_4b_assume_crap_20261212/MICRO_SHANNON_LEDGER.json": "d8fe2355edb45c9a285ba75cd2a5fb58e036284ad2a7378a210b2456521d70b5",
+    "results/phase4_4b_assume_crap_20261212/phase4_ac4b_c1_hh_14k_lr25e3_4b.json": "b9bf97d72050ca9fbc8d872ab6a03cff686e73ab293b8c61c557fbd88cf3e62c",
+    "results/phase4_4b_assume_crap_20261212/phase4_ac4b_c1_hh_ctrl_10k_4b.json": "5376bafd9cbf10462884b87158cf45b9017dd949129ca1f28407f83b1bcf960b",
+    "results/phase4_4b_assume_crap_20261212/phase4_ac4b_c2_earlyhalf_2seed_ood200_gemma4.json": "cac942a6e21da9a1e7c04737d0730e56c07998a185c583016db8f98b3e6c6dee",
+    "results/phase4_4b_assume_crap_20261212/phase4_ac4b_c2_earlyhalf_3seed_ood200_4b.json": "3273bb8af3cdf8ed404a02c4d425ea279190a2c603a70d21876d57d8d30d36f8",
+    "results/phase4_4b_assume_crap_20261212/phase4_ac4b_c2_latehalf_ctrl_ood200_gemma4.json": "ddc81300b8675db5a21934b1d53184fafeccdc4fbfdf5577cadd7bcf79e41474",
+    "results/phase4_4b_assume_crap_20261212/phase4_ac4b_c3_alora_pass1_gemma4.json": "39330b30f47e26f9fc7149f7d30d106e75221eb8966fe359569943d4547f6152",
+    "results/phase4_4b_assume_crap_20261212/phase4_ac4b_c3_alora_pass1_qwen4b.json": "c48ffbfd55e2950ca6284f946aceea2e8fc82c18d930273030876d049a9c5eb6",
+    "results/phase4_4b_assume_crap_20261212/phase4_ac4b_c4_real_plumbing_gemma4.json": "b152b7b772d75ddf1b79d124f5422de87643db6e11faf5b28d1b9d60911705cd",
+    "results/phase4_4b_assume_crap_20261212/phase4_ac4b_c4_real_plumbing_qwen4b.json": "d8383d0215704e2a9725f9c69a4eba31887cfc5fe5d2910a13bd46f7bbd00371",
+    "results/phase4_4b_assume_crap_20261212/phase4_ac4b_c5_icot_replay_gemma4.json": "61f7bba13e6a5dc9ba5af6b90d316b500e0b1305cd0d5162a91dcb10052c3fb5",
+    "results/phase4_4b_assume_crap_20261212/phase4_ac4b_c5_icot_replay_qwen4b.json": "a10837e020e4642d6a403719efb9e1685b3c6bccbaa367e8ee3d2b18f6ddecb2",
+    "results/phase4_4b_assume_crap_20261212/phase4_fold2_08b_bs_yardstick_code_qwen4b.json": "acf593f4e73f08afa02fc4cf8d3ffc2a91a3ebb8e8c2d3ffa3de6d8041bbd1ea",
+    "results/phase4_4b_assume_crap_20261212/phase4_fold2_08b_bs_yardstick_math_qwen4b.json": "e9e1fdfa5a28a58ebe52345a7cd3e29a068daf14ee3d781361e7a016ac4385af",
+    "results/phase4_4b_assume_crap_20261212/phase4_fold2_08b_bs_yardstick_science_qwen4b.json": "0aeb52175d804e4c644d5394802217cfbaa719e2a43c33fc243e27a8ce82f8e8",
+    "results/phase4_4b_assume_crap_20261212/phase4_fold2_loop_mode1_qwen4b.json": "95b85c752d0f1b290715a456d62894879f8182505685455280212ebee1b93f26",
+    "results/phase4_4b_assume_crap_20261212/phase4_fold2_loop_mode2_a_qwen4b.json": "19d9b2095dab4002868760367054e24be6fbdf72b3c6cc95c122c430e2977d3e",
+    "results/phase4_4b_assume_crap_20261212/phase4_fold2_loop_mode2_b_mirror_qwen4b.json": "c1568bee3a96efe9d466d7f1047f65824daca1432db1ee7c8ca3979e0c9290d6",
+    "results/phase4_4b_assume_crap_20261212/phase4_fold2_within_host_2x2_gemma4.json": "0e2f1f5e64c1c23d4df277616aab99a1ce3dbeb0e12dec9e3c3e3e29d07b2412",
+    "results/phase4_4b_assume_crap_20261212/phase4_fold2_within_host_2x2_qwen4b.json": "e9b5db292b732652a729c993ce278b3bd2595d67e82bd4a261c731a6c623feb6",
+    "results/phase4_4b_assume_crap_20261212/phase4_fold2_xor8_math_qwen4b.json": "6b85a4b2e428e5482c3a35bd187d5e4b001fb1b052a7866d4c20a55406b961f6",
+    "results/phase4_4b_assume_crap_20261212/phase4_fold2_xor8_science_qwen4b.json": "d3bfffb275ede863122056bd0bc7757d2c80f35fc2df15e7b7a63911edd50d94"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "bucket": "context_failed_1x",
+  "bundle_id": "21_chain_cf16",
+  "certifies_zero_unknowns": false,
+  "claim_id": "cf16_boyajian_bowl_drw_rednoise_and_edd_classification",
+  "counterfactual_pairs_tested": 1,
+  "metrics": {
+    "block_30d_mcnemar_p": 0.015625,
+    "drw_mc_median_span_mag": 0.1962,
+    "drw_mc_p95_span_mag": 0.3258,
+    "drw_p_bowl_ge_observed": 0.398,
+    "drw_sigma_mag": 0.0862,
+    "drw_tau_days": 232.82,
+    "empirical_ctrl_vs_ctrl_false_dips": 0,
+    "fold1_holm_cutoff": 0.0002,
+    "obs_yearly_span_zr_mag": 0.2151,
+    "w1_bowl_flux_pct_vs_2023_2025_rec": 98.04,
+    "zg_bowl_flux_pct_vs_2023_2025_rec": 81.19,
+    "zi_bowl_flux_pct_vs_2023_2025_rec": 90.02,
+    "zr_bowl_flux_pct_vs_2023_2025_rec": 86.61
+  },
+  "schema": "ferm_counterfactual_record/v1",
+  "scope_limit": "Context-failed 1x in this tested context (ZTF DR23 2018-2025, PS1 g 2010-2013, ATLAS 2015-2017, Gaia DR3 2014-2017, NEOWISE-R 2014-2024): optical dimming vs quiet field controls is physically real (0/1,354 control-vs-control false dips), but severe autocorrelation (rho1=0.96, tau=232.8 d) deflates 30d-block McNemar to 7/0 (p=0.0156 > 0.0002 Holm), a stationary DRW produces an equally deep bowl 39.8% of the time (p=0.398), pre-ZTF data show continuous variability unlike Boyajian's flat 100.0%+/-0.1% continuum, and vbroad=12.38 km/s + flat NEOWISE + Marton+2016 Class III leave a young evolved Class III / RZ Psc disk uneliminated. Note: Post 4 arm1/arm5 raw i.i.d. PASS_SCREEN is invalid due to autocorrelation; arm2 hard-failed on unmasked Palomar 1-day diurnal alias (alias-masked max R^2<=0.057). Maybe longer multi-decade baselines + spectroscopy establish an EDD; we cannot know here.",
+  "stamp": "[x] 1x",
+  "verdict": "FALSIFIED"
+}

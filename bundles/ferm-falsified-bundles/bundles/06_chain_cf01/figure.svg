@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 540" width="980" height="540">
+  <style>
+    text { font-family: 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif; }
+    .title { font-size: 15.2px; font-weight: 700; fill: #0f172a; }
+    .sub { font-size: 11px; fill: #475569; }
+    .ptitle { font-size: 12.2px; font-weight: 700; fill: #1e293b; }
+    .axis { font-size: 10.5px; font-weight: 700; fill: #334155; }
+    .tick { font-size: 10px; fill: #475569; }
+    .val { font-size: 10px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 9.3px; fill: #475569; }
+    .foot { font-size: 9.1px; fill: #64748b; }
+  </style>
+  <rect width="980" height="540" fill="#ffffff"/>
+  <rect x="8" y="8" width="964" height="524" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="26" y="34" class="title">CF01: Sun-Like Warm Mid-IR Excess Within 100 pc — Claim vs. Live Census</text>
+  <text x="26" y="52" class="sub">H0 ("0 sun-like stars with warm mid-IR excess &lt;= 326 ly") falsified by 82 clean Gaia DR3 x AllWISE stars &amp; literature benchmarks</text>
+  <rect x="822" y="18" width="134" height="26" rx="13" fill="#fef2f2" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="889" y="35" text-anchor="middle" font-size="11" font-weight="700" fill="#b91c1c">FALSIFIED [x] 1x</text>
+  <rect x="24" y="68" width="452" height="422" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="38" y="90" class="ptitle">A. 100 pc G-Dwarf Pipeline Funnel (Log Scale)</text>
+  <text x="38" y="106" class="note">Why naive queries report 0: 89% W1 saturation + 10x threshold conflation</text>
+  <line x1="166.0" y1="120" x2="166.0" y2="452" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="166.0" y="468" text-anchor="middle" class="tick">1</text>
+  <line x1="219.5" y1="120" x2="219.5" y2="452" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="219.5" y="468" text-anchor="middle" class="tick">10</text>
+  <line x1="273.0" y1="120" x2="273.0" y2="452" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="273.0" y="468" text-anchor="middle" class="tick">100</text>
+  <line x1="326.5" y1="120" x2="326.5" y2="452" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="326.5" y="468" text-anchor="middle" class="tick">1k</text>
+  <line x1="380.0" y1="120" x2="380.0" y2="452" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="380.0" y="468" text-anchor="middle" class="tick">10k</text>
+  <line x1="166" y1="120" x2="166" y2="452" stroke="#334155" stroke-width="1.2"/>
+  <text x="158" y="141" text-anchor="end" class="tick">Patel+2014 lit (&lt;75 pc)</text>
+  <rect x="166" y="129" width="138.0" height="18" rx="3" fill="#0f766e"/>
+  <text x="310.0" y="142" class="val">379 (lit)</text>
+  <text x="158" y="174" text-anchor="end" class="tick">Clean-W4 G-dwarfs</text>
+  <rect x="166" y="162" width="206.4" height="18" rx="3" fill="#64748b"/>
+  <text x="378.4" y="175" class="val">7,200</text>
+  <text x="158" y="207" text-anchor="end" class="tick">W1 saturated (&lt;8.1)</text>
+  <rect x="166" y="195" width="203.7" height="18" rx="3" fill="#d97706"/>
+  <text x="375.7" y="208" class="val">6,408 (89.0%)</text>
+  <text x="158" y="240" text-anchor="end" class="tick">Ks-W4 &gt;= 0.50 (cc0)</text>
+  <rect x="166" y="228" width="112.4" height="18" rx="3" fill="#1d4ed8"/>
+  <text x="284.4" y="241" class="val">126</text>
+  <text x="158" y="273" text-anchor="end" class="tick">Full cc_flags=0000</text>
+  <rect x="166" y="261" width="102.4" height="18" rx="3" fill="#1d4ed8"/>
+  <text x="274.4" y="274" class="val">82</text>
+  <text x="158" y="306" text-anchor="end" class="tick">Unsat W1 + cc=0000</text>
+  <rect x="166" y="294" width="94.7" height="18" rx="3" fill="#2563eb"/>
+  <text x="266.7" y="307" class="val">59</text>
+  <text x="158" y="339" text-anchor="end" class="tick">W4 &gt;= 2.0x (cc=0000)</text>
+  <rect x="166" y="327" width="61.3" height="18" rx="3" fill="#1d4ed8"/>
+  <text x="233.3" y="340" class="val">14</text>
+  <text x="158" y="372" text-anchor="end" class="tick">Top-15 |b| &gt;= 10 deg</text>
+  <rect x="166" y="360" width="51.1" height="18" rx="3" fill="#0f766e"/>
+  <text x="223.1" y="373" class="val">9 clean</text>
+  <text x="158" y="405" text-anchor="end" class="tick">W4 &gt;= 10x (|b|&gt;=10)</text>
+  <circle cx="169" cy="402" r="4" fill="#dc2626"/>
+  <text x="178" y="406" class="val" fill="#dc2626">0 (Dyson cut)</text>
+  <text x="158" y="438" text-anchor="end" class="tick">Post 1 H0 Claim</text>
+  <circle cx="169" cy="435" r="4" fill="#dc2626"/>
+  <text x="178" y="439" class="val" fill="#dc2626">0 (claimed)</text>
+  <text x="273.0" y="481" text-anchor="middle" class="axis">Star Count (log10 scale, +0 marker)</text>
+  <rect x="492" y="68" width="464" height="422" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="506" y="90" class="ptitle">B. Measured AllWISE Counterexamples vs. Cygnus-X Confound</text>
+  <text x="506" y="106" class="note">Only stars with measured Gaia x AllWISE W4/F_phot plotted; dropped disks noted below</text>
+  <rect x="554" y="128" width="352.3" height="44.1" fill="#fef2f2" opacity="0.65"/>
+  <line x1="554.0" y1="128" x2="554.0" y2="398" stroke="#e2e8f0"/>
+  <text x="554.0" y="413" text-anchor="middle" class="tick">0</text>
+  <line x1="608.0" y1="128" x2="608.0" y2="398" stroke="#e2e8f0"/>
+  <text x="608.0" y="413" text-anchor="middle" class="tick">50</text>
+  <line x1="662.0" y1="128" x2="662.0" y2="398" stroke="#e2e8f0"/>
+  <text x="662.0" y="413" text-anchor="middle" class="tick">100</text>
+  <line x1="716.0" y1="128" x2="716.0" y2="398" stroke="#e2e8f0"/>
+  <text x="716.0" y="413" text-anchor="middle" class="tick">150</text>
+  <line x1="770.0" y1="128" x2="770.0" y2="398" stroke="#e2e8f0"/>
+  <text x="770.0" y="413" text-anchor="middle" class="tick">200</text>
+  <line x1="824.0" y1="128" x2="824.0" y2="398" stroke="#e2e8f0"/>
+  <text x="824.0" y="413" text-anchor="middle" class="tick">250</text>
+  <line x1="878.0" y1="128" x2="878.0" y2="398" stroke="#e2e8f0"/>
+  <text x="878.0" y="413" text-anchor="middle" class="tick">300</text>
+  <line x1="932.0" y1="128" x2="932.0" y2="398" stroke="#e2e8f0"/>
+  <text x="932.0" y="413" text-anchor="middle" class="tick">350</text>
+  <line x1="554" y1="388.1" x2="932" y2="388.1" stroke="#e2e8f0"/>
+  <text x="546" y="392.1" text-anchor="end" class="tick">1x</text>
+  <line x1="554" y1="323.1" x2="932" y2="323.1" stroke="#e2e8f0"/>
+  <text x="546" y="327.1" text-anchor="end" class="tick">2x</text>
+  <line x1="554" y1="285.0" x2="932" y2="285.0" stroke="#e2e8f0"/>
+  <text x="546" y="289.0" text-anchor="end" class="tick">3x</text>
+  <line x1="554" y1="237.1" x2="932" y2="237.1" stroke="#e2e8f0"/>
+  <text x="546" y="241.1" text-anchor="end" class="tick">5x</text>
+  <line x1="554" y1="172.1" x2="932" y2="172.1" stroke="#e2e8f0"/>
+  <text x="546" y="176.1" text-anchor="end" class="tick">10x</text>
+  <line x1="554" y1="134.1" x2="932" y2="134.1" stroke="#e2e8f0"/>
+  <text x="546" y="138.1" text-anchor="end" class="tick">15x</text>
+  <line x1="554" y1="172.1" x2="932" y2="172.1" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="5,4"/>
+  <line x1="554" y1="388.1" x2="932" y2="388.1" stroke="#64748b" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="906.3" y1="128" x2="906.3" y2="398" stroke="#334155" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <text x="560" y="185.1" font-size="9.3" font-weight="700" fill="#b91c1c">10x Dyson threshold (0 clean |b|&gt;=10 deg)</text>
+  <text x="560" y="383.1" text-anchor="start" class="note">Photosphere (1x)</text>
+  <text x="901.3" y="142" text-anchor="end" font-size="9.2" font-weight="700" fill="#334155">326.16 ly (100 pc)</text>
+  <line x1="554" y1="398" x2="932" y2="398" stroke="#334155" stroke-width="1.2"/>
+  <line x1="554" y1="128" x2="554" y2="398" stroke="#334155" stroke-width="1.2"/>
+  <circle cx="861.3" cy="253.9" r="5" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.2"/>
+  <text x="851.3" y="245.9" text-anchor="end" font-size="9.1" font-weight="700" fill="#1d4ed8">5498909546... (4.18x, b=-29 deg)</text>
+  <circle cx="829.2" cy="296.0" r="5" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.2"/>
+  <text x="821.2" y="288.0" text-anchor="end" font-size="9.1" font-weight="700" fill="#1d4ed8">4867855155... (2.67x, b=-41 deg)</text>
+  <circle cx="898.3" cy="300.7" r="5" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.2"/>
+  <text x="888.3" y="314.7" text-anchor="end" font-size="9.1" font-weight="700" fill="#1d4ed8">650178... (2.54x)</text>
+  <circle cx="894.8" cy="303.3" r="5" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="682.4" cy="321.2" r="5" fill="#0f766e" stroke="#ffffff" stroke-width="1.2"/>
+  <text x="690.4" y="332.2" text-anchor="start" font-size="9.1" font-weight="700" fill="#0f766e">HD 61005 (2.04x, 119 ly)</text>
+  <circle cx="689.3" cy="359.3" r="5" fill="#0f766e" stroke="#ffffff" stroke-width="1.2"/>
+  <text x="697.3" y="371.3" text-anchor="start" font-size="9.1" font-weight="700" fill="#0f766e">HD 377 (1.36x, 5.85 sigma)</text>
+  <polygon points="903.2,147.0 909.2,153.0 903.2,159.0 897.2,153.0" fill="#d97706" stroke="#ffffff" stroke-width="1"/>
+  <text x="893.2" y="157.0" text-anchor="end" font-size="9.1" font-weight="700" fill="#b45309">Cygnus-X cirrus confound (12.26x, b=-0.13 deg)</text>
+  <text x="743.0" y="427" text-anchor="middle" class="axis">Distance from Sun (light-years)</text>
+  <text x="514" y="263.0" text-anchor="middle" class="axis" transform="rotate(-90 514 263.0)">AllWISE 22 um Excess (W4 / F_phot)</text>
+  <rect x="506" y="438" width="436" height="42" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="516" y="454" font-size="9.2" font-weight="700" fill="#0f766e">Dropped by gaiadr3.allwise_best_neighbour (W4 null in Gaia xmatch):</text>
+  <text x="516" y="470" font-size="8.8" fill="#475569">HD 69830 (41 ly, b=+12.8 deg), HD 107146 (90 ly, b=+77 deg), HD 38858 (50 ly).</text>
+  <text x="26" y="516" class="foot">Sources: ESA Gaia DR3 x 2MASS x AllWISE (7,200 clean-W4 100 pc G-dwarfs); Beichman+2005 (ApJ 626, 1061); Patel+2014 (ApJS 212, 10); Cotten &amp; Song 2016 (ApJS 225, 15).</text>
+</svg>

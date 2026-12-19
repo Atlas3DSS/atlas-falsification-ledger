@@ -1,0 +1,120 @@
+{
+  "rule_0_recursive_blind_hostile_lit_review": {
+    "required_before_any_glass_or_claim": true,
+    "all_blind": true,
+    "pass_1_kill_hard_falsies": "Check published prior art + internal falsified bundles to kill any question already hard-falsified under identical boundary conditions.",
+    "pass_2_recursive_blind_seam_hunt": "In the same Step-0 review, independent blind agents actively hunt shared seams and compound partial truths across prior art + internal bundles and emit testable PVF-T seam hypotheses right at Step 0.",
+    "depth_and_fanout_limiter": "Two-sided hard limiter via frm_review_budget.py (fail-closed on both ends): upper bound caps recursion depth <= 2 and fan-out against combinatorial blowup; lower/output Monkey Bound caps context and deliverable size to a minimal-viable human-legible graph against context rot."
+  },
+  "base_stack_inputs": {
+    "atlas_ingine_runtime": {
+      "all_blind": true,
+      "arms_required": [
+        "baseline_all_features_off_bit_exact_null_toggle",
+        "single_feature_on_isolations_for_every_separate_ingine_and_lfg_feature",
+        "leave_one_out_ablations_from_full_stack",
+        "full_verified_stack_all_features_on"
+      ],
+      "explicit_separate_features_to_ablate_with_and_without": [
+        "long_context_10m_with_and_without_vs_standard_context_with_hardware_admission_and_degradation_audit",
+        "lfg_with_and_without_fail_closed_gate",
+        "verified_ledger_ngram_memory_with_and_without",
+        "each_separate_atlas_ingine_feature_isolated_on_and_off",
+        "all_features_off_baseline_and_full_verified_stack_on"
+      ],
+      "feature_ablation_matrix": "FULL_WITH_AND_WITHOUT_EACH_SEPARATE_FEATURE_FACTORIAL",
+      "hard_invariant": "null_toggle_diff == 0.0 when each optional feature is toggled off; fail-closed if unverified feature lacks glass proof",
+      "version_policy": "BEST_VERIFIED_ATLAS_INGINE_AT_EXP2_CLOSEOUT"
+    },
+    "best_local_27b_candidates": [
+      "<local-models>/Qwen3.8-27B",
+      "<local-models>/Qwen3.8-27B-NVFP4",
+      "<local-models>/Qwen3.8-27B-atlas-14g-ingine",
+      "<local-models>/Arete-27B"
+    ],
+    "exp1_init_corpus_readonly": [
+      "<local-corpus>/authethnogrpahic-experiment-1-wrap-up",
+      "<local-results>/monkey_musings_update_20261212/repo/papers"
+    ],
+    "host_gate_tools": "<local-results>/frm_tools_v02_release_20261213",
+    "lfg_mode": "best_post_exp2_verified_lfg_on_with_fail_closed_gate",
+    "omni_ux_baseline": "<local-results>/mv_human_first_omni_20261212"
+  },
+  "blinding_policy": "STRICTLY_BLIND_TO_BOTH_OWNER_AND_COORDINATOR_STERILE_RECEIPTS_ONLY",
+  "compute_policy": "LOCAL_ONLY_ZERO_VAST_SPEND",
+  "context_bound_and_foveation_triggers": {
+    "context_ladder_to_sweep": [
+      "narrow_foveated_or_blind_isolated_counterfactual_slice",
+      "standard_short_context",
+      "medium_extended_context",
+      "wide_long_context_up_to_10m_with_hardware_admission_gate"
+    ],
+    "measured_metrics": [
+      "task_accuracy_on_masters_scope",
+      "confounder_distractor_contamination_rate",
+      "firewall_rejection_rate",
+      "latency_and_vram_ram_failure_cliff"
+    ],
+    "name": "monkey_bound_on_context_and_foveation_triggers",
+    "never_assume_unbounded_context_helps": true,
+    "trigger_hypotheses_to_test": [
+      "when_wide_context_improves_synthesis_vs_when_it_imports_confounder_distractors",
+      "when_narrow_foveated_or_blind_counterfactual_context_prevents_anchoring_and_slop_amplification",
+      "explicit_host_controlled_triggers_for_context_widening_vs_blind_foveation"
+    ]
+  },
+  "created_utc": "2026-12-13T17:47:57.153305+00:00",
+  "dataset_confounder_preservation_rule": {
+    "non_masters_topics_policy": "IGNORE_IN_PRIMARY_EVALUATION_BUT_DO_NOT_REMOVE_FROM_DATASET",
+    "rationale": "Non-Master's topics in the Experiment 1 bubble are preserved untouched inside the immutable dataset as explicit confounders and distractors (zero cherry-picking/deletion) while primary audit/falsification targets Master's-level topics only.",
+    "target_scope": "STRICTLY_MASTERS_ANTHROPOLOGY_AND_MULTISCALE_PUBLIC_POLICY_TOPICS_ONLY"
+  },
+  "epistemic_stance": "ASSUME_NOTHING_TEST_EVERYTHING_ALL_BLIND_ALL_LOCAL_ONLY",
+  "experiment_3_subtrack": "3.A (Blind Local-27B Omni+LFG Ethnographer & 4-Scale Policy Audit of Experiment 1 — separate from ML seam-patching track 3.B)",
+  "experiment_designation": "EXPERIMENT_3A",
+  "id": "EXPERIMENT_3A_BLIND_OMNI_EXP1_AUDIT",
+  "not_part_of_experiment_3": false,
+  "pipeline_stages": [
+    {
+      "rule": "Mandatory before any build or glass run; compound-seam assume-crap fractal review (fan to depth 3 where needed) with independent hostile lit auditor per leaf + deterministic Python cross-index join.",
+      "stage": "STEP_0_HOSTILE_LIT_REVIEW",
+      "tracks": [
+        "field_ethnographer_offline_dual_channel_ux_and_cryptographic_fieldwork",
+        "multiscale_public_policy_analysis_local_regional_national_global",
+        "experiment_1_init_corpus_prior_art_and_falsification"
+      ]
+    },
+    {
+      "rule": "Rebuild best post-Exp2 local-27B Omni+LFG+UX (WCAG AA, 21-pair CVD, 4-chunk calm surface, always-live safety layer, verified SQLite ledger, local-only fail-closed) across 5 specialized lenses; each passes automated CPU + headless Brave CDP tests + independent Author != Auditor check (0 CRIT / 0 MOD).",
+      "stage": "STAGE_1_REBUILD_5_BLIND_LOCAL_27B_OMNIS",
+      "variants": [
+        "in_the_field_ethnographer_omni",
+        "public_policy_analyst_local_scale_omni",
+        "public_policy_analyst_regional_scale_omni",
+        "public_policy_analyst_national_scale_omni",
+        "public_policy_analyst_global_scale_omni"
+      ]
+    },
+    {
+      "rule": "Conditional on Stage 1 passing 0 CRIT / 0 MOD; aim all 5 blind local-27B Omnis back at Experiment 1 init corpus; assume ALL crap; run full local-only deterministic PVF + frm_experiment_gate + frm_ratchet v0.2 loop.",
+      "stage": "STAGE_2_AIM_ALL_5_AT_EXPERIMENT_1_INIT_ASSUME_ALL_CRAP"
+    },
+    {
+      "mechanical_gates": [
+        "Graph-determined dependency DAG decomposition (one bounded seam per node; zero bloat)",
+        "frm_review_budget.py check-repo-tiers --max-front-words 400 --require-caveat (Tier 1 Front Door <= 400 words + caveat, Tier 2 CENTAUR.md/AGENT.md, Tier 3 deep evidence)",
+        "frm_review_budget.py check-markdown --max-categories 3 --max-facts 5 --max-universals 1 --reject-packed-items --verify-anchors",
+        "Epistemic Boundary Footer (What We Can Falsify / What We Cannot Say / What We Cannot Falsify / certifies_zero_unknowns: false)",
+        "atlas-paper-style tight declarative prose",
+        "SHA256SUMS.txt verified via sha256sum --strict -c and vault sealed 0444/0555"
+      ],
+      "rule": "Organize final blind outputs strictly by our verified paper-stack procedure.",
+      "stage": "STAGE_3_MINIMAL_VIABLE_HUMAN_UNDERSTANDABLE_GRAPH_DETERMINED_PAPER_STACK"
+    }
+  ],
+  "separation_of_duties": "STRICT Author != Auditor != Reviewer enforced at every stage; no agent ever audits or reviews its own output.",
+  "status": "PRE_REGISTERED_CONDITIONAL_ON_EXPERIMENT_2_CLOSEOUT",
+  "target_vault_dir": "<target-vault-exp3a>",
+  "trigger_precondition": "Run ONLY after Experiment 2 audit closeout finishes deterministically.",
+  "updated_utc": "2026-12-13T17:54:02.156898+00:00"
+}

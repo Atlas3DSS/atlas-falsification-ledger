@@ -1,0 +1,77 @@
+{
+  "rule_0_recursive_blind_hostile_lit_review": {
+    "required_before_any_glass_or_claim": true,
+    "all_blind": true,
+    "pass_1_kill_hard_falsies": "Check published prior art + internal falsified bundles to kill any question already hard-falsified under identical boundary conditions.",
+    "pass_2_recursive_blind_seam_hunt": "In the same Step-0 review, independent blind agents actively hunt shared seams and compound partial truths across prior art + internal bundles and emit testable PVF-T seam hypotheses right at Step 0.",
+    "depth_and_fanout_limiter": "Two-sided hard limiter via frm_review_budget.py (fail-closed on both ends): upper bound caps recursion depth <= 2 and fan-out against combinatorial blowup; lower/output Monkey Bound caps context and deliverable size to a minimal-viable human-legible graph against context rot."
+  },
+  "architecture_under_test": {
+    "always_on_top_host_firewall_invariant": {
+      "never_ablated": true,
+      "required": true,
+      "role": "Overall top-level host coordinator managing both cards is ALWAYS active and fail-closed at every ingress and egress boundary so known toxic/confounded/unverified bullshit is never admitted in or emitted out."
+    },
+    "card_level_management": "Each card is self-host managed by its own deterministic card-local host gatekeeper/coordinator (admission, VRAM/KV/latency bounds, isolation, monotonic commit-or-keep).",
+    "cluster_level_management": "A top-level deterministic host coordinator manages both self-managed cards (cross-card scheduling, health/fail-closed fencing, synchronization, unified append-only audit ledger).",
+    "heterogeneous_dyad_context_ablation": {
+      "assume_nothing": true,
+      "hypothesis": "Test pairing narrow/foveated or blind counterfactual dyads against wide-context dyads inside the 2x2 tiles under the ALWAYS-ON top-level host firewall."
+    },
+    "heterogeneous_dyad_feature_ablation": {
+      "epistemic_stance": "ASSUME_NOTHING_MEASURE_BOTH_EXPLORATION_LIFT_AND_TOXIC_LEAKAGE_REJECTION_RATE",
+      "hypothesis_to_test": "Test whether heterogeneous feature assignments across dyads/seats inside the 2x2 tiles (e.g., one dyad or seat running with VL=OFF and/or ngram=OFF while paired seats run VL=ON/ngram=ON) outperform homogeneous all-features-on tiles under the ALWAYS-ON top-level host firewall.",
+      "required_arms": [
+        "homogeneous_all_seats_full_features_under_always_on_host",
+        "heterogeneous_one_dyad_without_VL_under_always_on_host",
+        "heterogeneous_one_dyad_without_ngram_under_always_on_host",
+        "heterogeneous_one_dyad_without_VL_and_ngram_under_always_on_host",
+        "asymmetric_card0_vs_card1_feature_split_under_always_on_host"
+      ]
+    },
+    "per_card_topology": "2x2_dyad_tile_inside_each_card (4 roles / 2 paired dyads per card = 8 tiled seats across 2 cards)",
+    "physical_cards": 2,
+    "separation_of_duties": "STRICT Author != Auditor != Reviewer across tile members and across card/top-host verification."
+  },
+  "blinding_policy": "STRICTLY_BLIND_TO_BOTH_OWNER_AND_COORDINATOR_STERILE_RECEIPTS_ONLY",
+  "compute_policy": "LOCAL_ONLY_ZERO_VAST_SPEND_VIA_LOCAL_SCHEDULER",
+  "context_bound_and_foveation_triggers": {
+    "context_ladder_to_sweep": [
+      "narrow_foveated_or_blind_isolated_counterfactual_slice",
+      "standard_short_context",
+      "medium_extended_context",
+      "wide_long_context_up_to_10m_with_hardware_admission_gate"
+    ],
+    "measured_metrics": [
+      "task_accuracy_on_masters_scope",
+      "confounder_distractor_contamination_rate",
+      "firewall_rejection_rate",
+      "latency_and_vram_ram_failure_cliff"
+    ],
+    "name": "monkey_bound_on_context_and_foveation_triggers",
+    "never_assume_unbounded_context_helps": true,
+    "trigger_hypotheses_to_test": [
+      "when_wide_context_improves_synthesis_vs_when_it_imports_confounder_distractors",
+      "when_narrow_foveated_or_blind_counterfactual_context_prevents_anchoring_and_slop_amplification",
+      "explicit_host_controlled_triggers_for_context_widening_vs_blind_foveation"
+    ]
+  },
+  "created_utc": "2026-12-13T17:51:15.109947+00:00",
+  "epistemic_stance": "ASSUME_NOTHING_TEST_EVERYTHING_LOG_EVERYTHING_ALL_BLIND",
+  "experiment_designation": "EXPERIMENT_3B",
+  "id": "EXPERIMENT_3B_2X2_DYAD_TILE",
+  "mandatory_gates": [
+    "Step 0 pre-glass hostile lit + hardware VRAM/RAM/throughput admission check (fail-closed, zero silent OOM/swapping)",
+    "Deterministic PVF test suite (tile isolation, card-local self-host fault recovery, top-host failover/fencing, monotonic commit-or-keep, cross-card parity)",
+    "frm_experiment_gate.py + frm_ratchet.py v0.2 + frm_review_budget.py paper-stack gates",
+    "Independent fresh Hostile Auditor (0 CRIT / 0 MOD) + SHA256SUMS.txt + 0444/0555 blind seal"
+  ],
+  "status": "PRE_REGISTERED_CONDITIONAL_ON_EXPERIMENT_3A_COMPLETION_ONLY",
+  "target_vault_dir": "<target-vault-exp3b>",
+  "trigger_precondition": {
+    "conditional_on_3a_results": false,
+    "depends_on": "EXPERIMENT_3A_COMPLETION_ONLY",
+    "rationale": "Launches automatically once Experiment 3.A reaches verified terminal completion regardless of 3.A's outcome."
+  },
+  "updated_utc": "2026-12-13T17:54:02.156898+00:00"
+}

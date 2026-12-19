@@ -1,0 +1,21 @@
+{
+  "bucket": "context_failed_1x",
+  "bundle_id": "23_chain_cf18",
+  "certifies_zero_unknowns": false,
+  "claim_id": "cf18_1227155036451758208_prior_literature_and_elg4",
+  "counterfactual_pairs_tested": 1,
+  "metrics": {
+    "arxiv_alias_hits": 0,
+    "dedicated_single_object_papers": 0,
+    "elg4_prior_lead_hours": 58.56,
+    "gaia_vari_summary_rows": 0,
+    "oldest_record_lead_years": 10.62,
+    "peer_reviewed_survey_catalog_count": 3,
+    "public_prior_release_count": 1,
+    "simbad_entries": 0
+  },
+  "schema": "ferm_counterfactual_record/v1",
+  "scope_limit": "Context-failed 1x for Posts 3-4 'uncataloged / 0 prior papers' on Gaia DR3 1227155036451758208: <=1\" coordinate cross-matching finds 3 peer-reviewed survey catalog papers (Marton+2016 MNRAS 458, 3479 Class III YSO; Heinze+2018 AJ 156, 241 ATLAS 1.58x chromatic variable; Chen+2020 ApJS 249, 18 ZTF variable) plus public GitHub anomaly release ELG-4 (pharaouk/elg-discoveries) 58.56 hours before Post 3. Narrow surviving subset: 0 SIMBAD entries, 0 arXiv alias hits (across 7 IDs), 0 Gaia vari_summary / AAVSO VSX rows, and 0 dedicated single-object papers. Maybe under the narrower scope '0 dedicated single-object papers' it holds; the unqualified 'uncataloged / 0 prior papers' claim fails.",
+  "stamp": "[x] 1x",
+  "verdict": "FALSIFIED"
+}

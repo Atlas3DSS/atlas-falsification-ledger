@@ -1,0 +1,26 @@
+{
+  "bucket": "context_failed_1x",
+  "bundle_id": "13_chain_cf08",
+  "certifies_zero_unknowns": false,
+  "claim_id": "cf08_star3_galaxy_bleed_distance_and_two_galaxy_bridge",
+  "counterfactual_pairs_tested": 1,
+  "de_morgan_split": {
+    "physical_extragalactic_bleed_confirmed": true,
+    "single_galaxy_10arcsec_geometry_confirmed": false
+  },
+  "metrics": {
+    "claimed_sep_arcsec": 10.0,
+    "distance_error_pct": 43.3,
+    "primary_galaxy_sep_arcsec": 14.33,
+    "primary_to_star_w4_flux_ratio": 3.54,
+    "star_unwise_w4_center_mean": -3569.0,
+    "star_w4_rchi2": 1.588,
+    "w4_overlap_at_claimed_10as": 0.1458,
+    "w4_overlap_companion_11p37as": 0.083,
+    "w4_overlap_primary_14p33as": 0.0192
+  },
+  "schema": "ferm_counterfactual_record/v1",
+  "scope_limit": "Context-failed 1x via strict De Morgan split: the claimed '10\"' single-galaxy distance is falsified (NED galaxy WISEA J231047.65+292731.8 sits 14.33\" NE, 43% farther, with only 1.92% point-PSF W4 overlap < 5%), whereas physical extragalactic bleed IS confirmed (Star #3 unWISE W4 center is negative -3,569, bridged by extended companion galaxy 2MASXi J2310480+292722 at 11.37\" E with 8.30% overlap). Maybe in another context a single-galaxy approximation suffices; we cannot know from here.",
+  "stamp": "[x] 1x",
+  "verdict": "FALSIFIED"
+}

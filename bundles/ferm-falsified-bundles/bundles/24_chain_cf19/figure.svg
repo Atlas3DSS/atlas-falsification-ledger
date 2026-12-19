@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 450" width="960" height="450">
+  <style>
+    text { font-family: 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif; }
+    .title { font-size: 14.8px; font-weight: 700; fill: #0f172a; }
+    .sub { font-size: 10.8px; fill: #475569; }
+    .ptitle { font-size: 12px; font-weight: 700; fill: #1e293b; }
+    .tick { font-size: 10px; fill: #334155; }
+    .val { font-size: 9.6px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 9.2px; fill: #475569; }
+    .foot { font-size: 9.1px; fill: #64748b; }
+  </style>
+  <rect width="960" height="450" fill="#ffffff"/>
+  <rect x="8" y="8" width="944" height="434" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="26" y="34" class="title">CF19: Post 1 C1 Lookup-Free Autonomous Rediscovery — Gate 0 Provenance Audit</text>
+  <text x="26" y="52" class="sub">All 3 named Post 1 targets were public 4.5-31.2 months before 2026-12-12T21:53Z with 0 signed execution or cutoff logs</text>
+  <rect x="802" y="18" width="134" height="26" rx="13" fill="#fef2f2" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="869" y="35" text-anchor="middle" font-size="11" font-weight="700" fill="#b91c1c">FALSIFIED [x] 1x</text>
+  <rect x="24" y="68" width="912" height="252" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="38" y="88" class="ptitle">Prior Public Availability of All 3 Named Post 1 Targets Before 2026-12-12 21:53 UTC</text>
+  <line x1="642.0" y1="116" x2="642.0" y2="294" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="642.0" y="310" text-anchor="middle" class="tick">0 mo</text>
+  <line x1="677.0" y1="116" x2="677.0" y2="294" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="677.0" y="310" text-anchor="middle" class="tick">6 mo</text>
+  <line x1="712.0" y1="116" x2="712.0" y2="294" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="712.0" y="310" text-anchor="middle" class="tick">12 mo</text>
+  <line x1="747.0" y1="116" x2="747.0" y2="294" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="747.0" y="310" text-anchor="middle" class="tick">18 mo</text>
+  <line x1="782.0" y1="116" x2="782.0" y2="294" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="782.0" y="310" text-anchor="middle" class="tick">24 mo</text>
+  <line x1="817.0" y1="116" x2="817.0" y2="294" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="817.0" y="310" text-anchor="middle" class="tick">30 mo</text>
+  <line x1="852.0" y1="116" x2="852.0" y2="294" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="852.0" y="310" text-anchor="middle" class="tick">36 mo</text>
+  <line x1="642" y1="116" x2="642" y2="294" stroke="#334155" stroke-width="1.2"/>
+  <text x="747.0" y="110" text-anchor="middle" font-size="9.5" font-weight="700" fill="#334155">Public Lead Time Before Post 1 (months)</text>
+  <rect x="36" y="122" width="594" height="34" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="42" y="129" width="104" height="20" rx="3" fill="#1d4ed8"/>
+  <text x="94" y="142" text-anchor="middle" font-size="8.4" font-weight="700" fill="#ffffff">PEER-REV PAPER</text>
+  <text x="154" y="137" font-size="9.6" font-weight="700" fill="#0f172a">Suazo et al. (2024, MNRAS 531, 695; arXiv:2405.02927)</text>
+  <text x="154" y="150" class="note">Project Hephaistos II: Candidate F published 31.2 mo before Post 1</text>
+  <rect x="642" y="130" width="182.2" height="18" rx="3" fill="#1d4ed8"/>
+  <text x="830.2" y="143" class="val" fill="#1d4ed8">-31.2 mo</text>
+  <rect x="36" y="164" width="594" height="34" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="42" y="171" width="104" height="20" rx="3" fill="#0f766e"/>
+  <text x="94" y="184" text-anchor="middle" font-size="8.4" font-weight="700" fill="#ffffff">STScI PROGRAM</text>
+  <text x="154" y="179" font-size="9.6" font-weight="700" fill="#0f172a">STScI JWST Cycle 4 GO 8301 (8301.pdf, PI Inseok Song)</text>
+  <text x="154" y="192" class="note">Target #17 Gaia-DR2-4936999799344230400 public 18.4 mo before Post 1</text>
+  <rect x="642" y="172" width="107.3" height="18" rx="3" fill="#0f766e"/>
+  <text x="755.3" y="185" class="val" fill="#0f766e">-18.4 mo</text>
+  <rect x="36" y="206" width="594" height="34" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="42" y="213" width="104" height="20" rx="3" fill="#d97706"/>
+  <text x="94" y="226" text-anchor="middle" font-size="8.4" font-weight="700" fill="#ffffff">ARXIV PREPRINT</text>
+  <text x="154" y="221" font-size="9.6" font-weight="700" fill="#0f172a">Ren et al. (2026-07-03, arXiv:2607.03619)</text>
+  <text x="154" y="234" class="note">Archival audit of expanded Hephaistos cohort (A-J) public 5.4 mo prior</text>
+  <rect x="642" y="214" width="31.2" height="18" rx="3" fill="#d97706"/>
+  <text x="679.2" y="227" class="val" fill="#d97706">-5.4 mo</text>
+  <rect x="36" y="248" width="594" height="34" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="42" y="255" width="104" height="20" rx="3" fill="#d97706"/>
+  <text x="94" y="268" text-anchor="middle" font-size="8.4" font-weight="700" fill="#ffffff">ARXIV PREPRINT</text>
+  <text x="154" y="263" font-size="9.6" font-weight="700" fill="#0f172a">Korn et al. (2026-07-28, arXiv:2607.25701)</text>
+  <text x="154" y="276" class="note">Project Hephaistos III cohort characterization public 4.5 mo prior</text>
+  <rect x="642" y="256" width="26.4" height="18" rx="3" fill="#d97706"/>
+  <text x="674.4" y="269" class="val" fill="#d97706">-4.5 mo</text>
+  <rect x="24" y="330" width="912" height="72" rx="5" fill="#fef2f2" stroke="#dc2626" stroke-width="0.9"/>
+  <text x="38" y="349" font-size="10" font-weight="700" fill="#b91c1c">Gate 0 Non-Identifiability Boundary (Not an Accusation of Misconduct):</text>
+  <text x="38" y="366" class="note">Signed tool-call logs supplied: FALSE (0). Verified air-gapped knowledge-cutoff isolation: FALSE (0).</text>
+  <text x="38" y="382" class="note">Because all 3 named targets were already public 4.5-31.2 mo prior, independent rediscovery vs. web/memory recall cannot be separated.</text>
+  <text x="26" y="424" class="foot">Sources: Suazo+2024 (MNRAS 531, 695; arXiv:2405.02927); STScI JWST Cycle 4 GO 8301 (8301.pdf); Ren+2026 (arXiv:2607.03619); Korn+2026 (arXiv:2607.25701).</text>
+</svg>

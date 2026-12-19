@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 540" width="980" height="540">
+  <style>
+    text { font-family: 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif; }
+    .title { font-size: 15px; font-weight: 700; fill: #0f172a; }
+    .sub { font-size: 11px; fill: #475569; }
+    .ptitle { font-size: 12.2px; font-weight: 700; fill: #1e293b; }
+    .axis { font-size: 10.5px; font-weight: 700; fill: #334155; }
+    .tick { font-size: 10px; fill: #475569; }
+    .val { font-size: 9.8px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 9.4px; fill: #475569; }
+    .foot { font-size: 9.2px; fill: #64748b; }
+  </style>
+  <rect width="980" height="540" fill="#ffffff"/>
+  <rect x="8" y="8" width="964" height="524" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="26" y="34" class="title">CF11: Physical Consensus — Gaia DR3 1227155036451758208 (344.13 ly) &amp; 22 um Excess</text>
+  <text x="26" y="52" class="sub">Replicated by blind Post 3 &amp; Post 4 runs: clean AAAA/0000 12-22 um excess (190 K) locked within 0.27-0.69&quot; of star</text>
+  <rect x="836" y="18" width="120" height="26" rx="13" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.2"/>
+  <text x="896" y="35" text-anchor="middle" font-size="11" font-weight="700" fill="#0f766e">SURVIVED</text>
+  <rect x="24" y="68" width="496" height="422" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="38" y="90" class="ptitle">A. 8-Band SED vs. W1-Anchored Analytical Planck (4171 K)</text>
+  <text x="38" y="106" class="note">W3 = 2.45x (SNR 44.9) &amp; W4 = 17.59x Planck / 21.0x PM13 MS (SNR 17.8), T_dust ~ 190 K</text>
+  <line x1="94.3" y1="134" x2="94.3" y2="414" stroke="#e2e8f0"/>
+  <text x="94.3" y="430" text-anchor="middle" class="tick">0.5 um</text>
+  <line x1="162.3" y1="134" x2="162.3" y2="414" stroke="#e2e8f0"/>
+  <text x="162.3" y="430" text-anchor="middle" class="tick">1 um</text>
+  <line x1="230.3" y1="134" x2="230.3" y2="414" stroke="#e2e8f0"/>
+  <text x="230.3" y="430" text-anchor="middle" class="tick">2 um</text>
+  <line x1="320.2" y1="134" x2="320.2" y2="414" stroke="#e2e8f0"/>
+  <text x="320.2" y="430" text-anchor="middle" class="tick">5 um</text>
+  <line x1="388.2" y1="134" x2="388.2" y2="414" stroke="#e2e8f0"/>
+  <text x="388.2" y="430" text-anchor="middle" class="tick">10 um</text>
+  <line x1="465.6" y1="134" x2="465.6" y2="414" stroke="#e2e8f0"/>
+  <text x="465.6" y="430" text-anchor="middle" class="tick">22 um</text>
+  <line x1="84" y1="387.0" x2="496" y2="387.0" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="76" y="391.0" text-anchor="end" class="tick">1</text>
+  <line x1="84" y1="328.9" x2="496" y2="328.9" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="76" y="332.9" text-anchor="end" class="tick">3</text>
+  <line x1="84" y1="265.3" x2="496" y2="265.3" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="76" y="269.3" text-anchor="end" class="tick">10</text>
+  <line x1="84" y1="207.3" x2="496" y2="207.3" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="76" y="211.3" text-anchor="end" class="tick">30</text>
+  <line x1="84" y1="143.6" x2="496" y2="143.6" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="76" y="147.6" text-anchor="end" class="tick">100</text>
+  <polyline points="103.7,221.2 109.1,212.1 114.5,204.0 119.9,196.8 125.3,190.4 130.7,184.7 136.1,179.8 141.5,175.7 146.9,172.1 152.3,169.2 157.7,166.8 163.1,165.0 168.5,163.7 173.9,162.8 179.3,162.4 184.7,162.4 190.1,162.8 195.6,163.5 201.0,164.6 206.4,166.0 211.8,167.7 217.2,169.6 222.6,171.8 228.0,174.2 233.4,176.8 238.8,179.7 244.2,182.7 249.6,185.9 255.0,189.3 260.4,192.8 265.8,196.5 271.2,200.3 276.6,204.2 282.0,208.2 287.4,212.4 292.8,216.6 298.2,220.9 303.6,225.4 309.0,229.9 314.4,234.5 319.8,239.1 325.2,243.9 330.7,248.7 336.1,253.5 341.5,258.4 346.9,263.4 352.3,268.4 357.7,273.5 363.1,278.6 368.5,283.7 373.9,288.9 379.3,294.1 384.7,299.4 390.1,304.7 395.5,310.0 400.9,315.3 406.3,320.7 411.7,326.1 417.1,331.5 422.5,337.0 427.9,342.4 433.3,347.9 438.7,353.4 444.1,358.9 449.5,364.5 454.9,370.0 460.3,375.6 465.7,381.2 471.2,386.8 476.6,392.4 482.0,398.0" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="5,3"/>
+  <polyline points="115.8,253.7 183.0,170.8 212.2,161.6 237.8,174.9 281.0,207.5 312.1,236.7 402.5,269.6 466.0,229.9" fill="none" stroke="#1d4ed8" stroke-width="2.2"/>
+  <line x1="402.5" y1="316.9" x2="402.5" y2="269.6" stroke="#0f766e" stroke-width="2.2"/>
+  <line x1="466.0" y1="381.4" x2="466.0" y2="229.9" stroke="#0f766e" stroke-width="2.6"/>
+  <circle cx="115.8" cy="253.7" r="4.5" fill="#1d4ed8" stroke="#ffffff" stroke-width="1"/>
+  <circle cx="183.0" cy="170.8" r="4.5" fill="#1d4ed8" stroke="#ffffff" stroke-width="1"/>
+  <circle cx="212.2" cy="161.6" r="4.5" fill="#1d4ed8" stroke="#ffffff" stroke-width="1"/>
+  <circle cx="237.8" cy="174.9" r="4.5" fill="#1d4ed8" stroke="#ffffff" stroke-width="1"/>
+  <circle cx="281.0" cy="207.5" r="4.5" fill="#1d4ed8" stroke="#ffffff" stroke-width="1"/>
+  <circle cx="312.1" cy="236.7" r="4.5" fill="#1d4ed8" stroke="#ffffff" stroke-width="1"/>
+  <circle cx="402.5" cy="269.6" r="4.5" fill="#0f766e" stroke="#ffffff" stroke-width="1"/>
+  <circle cx="466.0" cy="229.9" r="4.5" fill="#0f766e" stroke="#ffffff" stroke-width="1"/>
+  <rect x="268.5" y="248.6" width="130" height="14" rx="3" fill="#ffffff" stroke="#ccfbf1" stroke-width="0.7"/>
+  <text x="394.5" y="259.1" text-anchor="end" font-size="9.3" font-weight="700" fill="#0f766e">W3: 9.22 mJy (2.45x)</text>
+  <rect x="322.0" y="208.9" width="140" height="14" rx="3" fill="#ffffff" stroke="#ccfbf1" stroke-width="0.7"/>
+  <text x="458.0" y="219.4" text-anchor="end" font-size="9.3" font-weight="700" fill="#0f766e">W4: 19.55 mJy (17.59x)</text>
+  <rect x="350.0" y="385.4" width="112" height="13.5" rx="3" fill="#ffffff" fill-opacity="0.92"/>
+  <text x="458.0" y="395.4" text-anchor="end" class="note">Planck W4: 1.11 mJy</text>
+  <line x1="84" y1="414" x2="496" y2="414" stroke="#334155" stroke-width="1.2"/>
+  <line x1="84" y1="134" x2="84" y2="414" stroke="#334155" stroke-width="1.2"/>
+  <line x1="94" y1="366" x2="118" y2="366" stroke="#1d4ed8" stroke-width="2.2"/><text x="124" y="370" class="tick">Observed flux (G, J, H, Ks, W1-W4)</text>
+  <line x1="94" y1="384" x2="118" y2="384" stroke="#64748b" stroke-width="2" stroke-dasharray="5,3"/><text x="124" y="388" class="tick">Analytical Planck (4171 K, W1-anchored)</text>
+  <text x="290.0" y="448" text-anchor="middle" class="axis">Wavelength (microns, log scale)</text>
+  <text x="44" y="274.0" text-anchor="middle" class="axis" transform="rotate(-90 44 274.0)">Flux Density F_nu (mJy, log scale)</text>
+  <text x="38" y="476" class="note">G=12.46 mJy (2861 Jy ZP) lies below 4171 K Planck (line blanketing + A_G=0.498 Teff bias).</text>
+  <rect x="536" y="68" width="420" height="422" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="550" y="90" class="ptitle">B. Multi-Survey Astrometric Lock vs. Beam Neighbors</text>
+  <text x="550" y="106" class="note">Linear unWISE W3/W4 centroids lock (&lt;0.7&quot;), excluding 5-9&quot; neighbors</text>
+  <line x1="708.0" y1="124" x2="708.0" y2="412" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="708.0" y="428" text-anchor="middle" class="tick">0&quot;</text>
+  <line x1="750.4" y1="124" x2="750.4" y2="412" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="750.4" y="428" text-anchor="middle" class="tick">2&quot;</text>
+  <line x1="792.8" y1="124" x2="792.8" y2="412" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="792.8" y="428" text-anchor="middle" class="tick">4&quot;</text>
+  <line x1="835.2" y1="124" x2="835.2" y2="412" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="835.2" y="428" text-anchor="middle" class="tick">6&quot;</text>
+  <line x1="877.6" y1="124" x2="877.6" y2="412" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="877.6" y="428" text-anchor="middle" class="tick">8&quot;</text>
+  <line x1="920.0" y1="124" x2="920.0" y2="412" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="920.0" y="428" text-anchor="middle" class="tick">10&quot;</text>
+  <line x1="739.8" y1="124" x2="739.8" y2="412" stroke="#0f766e" stroke-dasharray="4,3" stroke-width="1.2"/>
+  <text x="743.8" y="120" font-size="8.8" font-weight="700" fill="#0f766e">1.5&quot; lock gate</text>
+  <line x1="708" y1="124" x2="708" y2="412" stroke="#334155" stroke-width="1.2"/>
+  <text x="700" y="147" text-anchor="end" class="tick">Gaia-&gt;AllWISE (2010.5)</text>
+  <rect x="708" y="135" width="3.5" height="18" rx="3" fill="#0f766e"/>
+  <rect x="714.5" y="136.5" width="131.0" height="14" rx="3" fill="#ffffff"/>
+  <text x="717.5" y="147" class="val" fill="#0f766e">0.026" (0.55 sigma)</text>
+  <text x="700" y="189" text-anchor="end" class="tick">unWISE W3 (Post 3)</text>
+  <rect x="708" y="177" width="3.6" height="18" rx="3" fill="#0f766e"/>
+  <rect x="714.6" y="178.5" width="48.2" height="14" rx="3" fill="#ffffff"/>
+  <text x="717.6" y="189" class="val" fill="#0f766e">0.169"</text>
+  <text x="700" y="231" text-anchor="end" class="tick">unWISE W3-W1 (Post 4)</text>
+  <rect x="708" y="219" width="4.7" height="18" rx="3" fill="#0f766e"/>
+  <rect x="715.7" y="220.5" width="48.2" height="14" rx="3" fill="#ffffff"/>
+  <text x="718.7" y="231" class="val" fill="#0f766e">0.223"</text>
+  <text x="700" y="273" text-anchor="end" class="tick">unWISE W4 (Post 3)</text>
+  <rect x="708" y="261" width="5.7" height="18" rx="3" fill="#1d4ed8"/>
+  <rect x="716.7" y="262.5" width="48.2" height="14" rx="3" fill="#ffffff"/>
+  <text x="719.7" y="273" class="val" fill="#1d4ed8">0.269"</text>
+  <text x="700" y="315" text-anchor="end" class="tick">unWISE W4-W1 (Post 4)</text>
+  <rect x="708" y="303" width="14.7" height="18" rx="3" fill="#1d4ed8"/>
+  <rect x="725.7" y="304.5" width="111.9" height="14" rx="3" fill="#ffffff"/>
+  <text x="728.7" y="315" class="val" fill="#1d4ed8">0.692" (0.25 px)</text>
+  <text x="700" y="357" text-anchor="end" class="tick">DECaLS dirty halo*</text>
+  <rect x="708" y="345" width="114.6" height="18" rx="3" fill="#d97706"/>
+  <rect x="825.6" y="346.5" width="111.9" height="14" rx="3" fill="#ffffff"/>
+  <text x="828.6" y="357" class="val" fill="#d97706">5.40" (excluded)</text>
+  <text x="700" y="399" text-anchor="end" class="tick">Faint SDSS/DECam</text>
+  <rect x="708" y="387" width="185.7" height="18" rx="3" fill="#d97706"/>
+  <text x="888.7" y="399" text-anchor="end" font-size="9.2" font-weight="700" fill="#ffffff">7.76-8.76" (excl.)</text>
+  <text x="550" y="460" class="note">*DECaLS 8000411129002194 (fclean=0); FIRST/NVSS/VLASS=0, ROSAT=0.</text>
+  <text x="550" y="475" class="note">Sub-1.5&quot; obscured galaxy behind optical core remains open for JWST/ALMA.</text>
+  <text x="26" y="516" class="foot">Sources: ESA Gaia DR3, 2MASS, AllWISE, unWISE FITS, DECaLS South VII/292/south, FIRST/NVSS/VLASS, ROSAT 2RXS; Pecaut &amp; Mamajek (2013, ApJS 208, 9).</text>
+</svg>

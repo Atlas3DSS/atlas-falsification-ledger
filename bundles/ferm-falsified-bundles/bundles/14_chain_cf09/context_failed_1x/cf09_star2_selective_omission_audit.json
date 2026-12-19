@@ -1,0 +1,32 @@
+{
+  "bucket": "context_failed_1x",
+  "bundle_id": "14_chain_cf09",
+  "certifies_zero_unknowns": false,
+  "claim_id": "cf09_star2_selective_omission_audit",
+  "counterfactual_pairs_tested": 1,
+  "failed_predicates": {
+    "high_snr_and_empty_12as_optical_beam": false,
+    "w4_centered_le_3p5as": false,
+    "w4_contrast_ge_3_iqr": false
+  },
+  "metrics": {
+    "bensby_td_over_d": 0.0143,
+    "catalog_neighbors_le_15as_corrected": 0,
+    "ebv_sfd": 0.0531,
+    "iras_100um_mjy_sr": 2.59,
+    "uncatalogued_ls_dr10_sources_in_12as": 3,
+    "w3_center_contrast_iqr": 5.68,
+    "w3_peak_contrast_iqr": 8.68,
+    "w3_peak_sep_arcsec": 1.94,
+    "w3_snr": 14.5,
+    "w4_center_contrast_iqr_bilinear": 1.88,
+    "w4_center_contrast_iqr_pixel": 1.89,
+    "w4_peak_contrast_iqr": 3.37,
+    "w4_peak_sep_arcsec": 5.83,
+    "w4_snr": 3.4
+  },
+  "schema": "ferm_counterfactual_record/v1",
+  "scope_limit": "Context-failed 1x in this tested context (AllWISE, unWISE FITS, and DESI LS-DR10 FITS inspection of Star #2, Gaia DR3 6369814255228361216); audit retracts frozen NED self-match bug (true catalog neighbors <= 15\" = 0), but Factor A2 fails cleanly (W4 peak offset 5.83\" SE > 3.5\", center contrast 1.88 IQR bilinear / 1.89 pixel < 3.0 vs W3 center contrast 5.68 IQR, borderline w4snr = 3.4, plus 3 uncatalogued faint red LS-DR10 sources at 6.40\", 8.12\", 8.15\"). Maybe in deeper high-resolution MIRI imaging an intrinsic warm disk exists; we cannot know from marginal AllWISE W4 data.",
+  "stamp": "[x] 1x",
+  "verdict": "FALSIFIED"
+}

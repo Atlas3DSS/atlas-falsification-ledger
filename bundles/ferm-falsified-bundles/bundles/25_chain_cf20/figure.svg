@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440">
+  <style>
+    text { font-family: 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif; }
+    .title { font-size: 14.8px; font-weight: 700; fill: #0f172a; }
+    .sub { font-size: 10.8px; fill: #475569; }
+    .ptitle { font-size: 12px; font-weight: 700; fill: #1e293b; }
+    .axis { font-size: 10.5px; font-weight: 700; fill: #334155; }
+    .tick { font-size: 10px; fill: #334155; }
+    .val { font-size: 9.6px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 9.2px; fill: #475569; }
+    .foot { font-size: 9.1px; fill: #64748b; }
+  </style>
+  <rect width="960" height="440" fill="#ffffff"/>
+  <rect x="8" y="8" width="944" height="424" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="26" y="34" class="title">CF20: Post 1 C2 Unnamed Background Galaxy — Gate 0 Object Identifiability</text>
+  <text x="26" y="52" class="sub">3 named Post 1 targets carry 4/4 archival lookup fields; C2 supplies 0/4 (no Gaia ID, no RA/Dec, no designation, no letter)</text>
+  <rect x="802" y="18" width="134" height="26" rx="13" fill="#fef2f2" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="869" y="35" text-anchor="middle" font-size="11" font-weight="700" fill="#b91c1c">FALSIFIED [x] 1x</text>
+  <rect x="24" y="68" width="460" height="328" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="38" y="90" class="ptitle">A. Archival Identifier Completeness (Post 1 Objects)</text>
+  <text x="38" y="106" class="note">Fields: Gaia ID, AllWISE/RA-Dec, cohort label, numeric SED parameters</text>
+  <line x1="178.0" y1="128" x2="178.0" y2="346" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="178.0" y="362" text-anchor="middle" class="tick">0/4</text>
+  <line x1="234.0" y1="128" x2="234.0" y2="346" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="234.0" y="362" text-anchor="middle" class="tick">1/4</text>
+  <line x1="290.0" y1="128" x2="290.0" y2="346" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="290.0" y="362" text-anchor="middle" class="tick">2/4</text>
+  <line x1="346.0" y1="128" x2="346.0" y2="346" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="346.0" y="362" text-anchor="middle" class="tick">3/4</text>
+  <line x1="402.0" y1="128" x2="402.0" y2="346" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="402.0" y="362" text-anchor="middle" class="tick">4/4</text>
+  <line x1="178" y1="128" x2="178" y2="346" stroke="#334155" stroke-width="1.2"/>
+  <text x="170" y="154" text-anchor="end" class="tick">Candidate F (C3)</text>
+  <rect x="178" y="140" width="224.0" height="22" rx="3" fill="#0f766e"/>
+  <text x="396.0" y="155" text-anchor="end" font-size="9.5" font-weight="700" fill="#ffffff">4/4 resolvable</text>
+  <text x="170" y="210" text-anchor="end" class="tick">Candidate I (C4)</text>
+  <rect x="178" y="196" width="224.0" height="22" rx="3" fill="#0f766e"/>
+  <text x="396.0" y="211" text-anchor="end" font-size="9.5" font-weight="700" fill="#ffffff">4/4 resolvable</text>
+  <text x="170" y="266" text-anchor="end" class="tick">JWST M-dwarf (C5)</text>
+  <rect x="178" y="252" width="224.0" height="22" rx="3" fill="#0f766e"/>
+  <text x="396.0" y="267" text-anchor="end" font-size="9.5" font-weight="700" fill="#ffffff">4/4 resolvable</text>
+  <text x="170" y="322" text-anchor="end" class="tick">Unnamed BG Galaxy (C2)</text>
+  <rect x="178" y="308" width="6" height="22" rx="2" fill="#dc2626"/>
+  <text x="192" y="323" class="val" fill="#dc2626">0/4 (unresolvable at Gate 0)</text>
+  <text x="38" y="382" class="note">Gate 0 requires &gt;=1 resolvable sky identifier (Gaia ID or RA/Dec) before testing.</text>
+  <rect x="500" y="68" width="436" height="328" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="514" y="90" class="ptitle">B. Field-Level Audit &amp; Literature Mapping Ambiguity</text>
+  <text x="514" y="106" class="note">Post 1 omits which candidate (D, E, G, or another) is referenced by C2</text>
+  <rect x="514" y="122" width="408" height="46" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="524" y="139" font-size="10" font-weight="700" fill="#0f172a">Gaia DR3 source_id</text>
+  <text x="912" y="139" text-anchor="end" font-size="9" font-weight="700" fill="#dc2626">MISSING (None)</text>
+  <text x="524" y="156" class="note">Cannot execute live Gaia DR3 TAP lookup</text>
+  <rect x="514" y="178" width="408" height="46" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="524" y="195" font-size="10" font-weight="700" fill="#0f172a">RA / Dec or AllWISE ID</text>
+  <text x="912" y="195" text-anchor="end" font-size="9" font-weight="700" fill="#dc2626">MISSING (None)</text>
+  <text x="524" y="212" class="note">Cannot query NED, SIMBAD, LS-DR10, or unWISE</text>
+  <rect x="514" y="234" width="408" height="46" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="524" y="251" font-size="10" font-weight="700" fill="#0f172a">Hephaistos letter (D/E/G)</text>
+  <text x="912" y="251" text-anchor="end" font-size="9" font-weight="700" fill="#dc2626">MISSING (None)</text>
+  <text x="524" y="268" class="note">3 prior candidates (G VLBI; D, E JWST) are BG galaxies</text>
+  <rect x="514" y="290" width="408" height="46" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="524" y="307" font-size="10" font-weight="700" fill="#0f172a">Numeric SED / distance</text>
+  <text x="912" y="307" text-anchor="end" font-size="9" font-weight="700" fill="#dc2626">MISSING (None)</text>
+  <text x="524" y="324" class="note">Cannot even match by distance or W4 flux ratio</text>
+  <text x="514" y="368" class="note">Open resolution: disclose Gaia DR3 source_id or J2000 coordinates to allow</text>
+  <text x="514" y="382" class="note">independent archival NED/SDSS/LS-DR10/JWST background-galaxy verification.</text>
+  <text x="26" y="416" class="foot">Sources: Post 1 intake artifact (2131870046297190460); Ren et al. (2025, arXiv:2501.05152, G); Zackrisson et al. (2026, arXiv:2607.09460, D &amp; E).</text>
+</svg>

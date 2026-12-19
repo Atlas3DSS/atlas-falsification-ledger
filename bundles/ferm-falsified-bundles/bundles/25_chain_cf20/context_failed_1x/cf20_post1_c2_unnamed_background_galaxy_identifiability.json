@@ -1,0 +1,19 @@
+{
+  "bucket": "context_failed_1x",
+  "bundle_id": "25_chain_cf20",
+  "certifies_zero_unknowns": false,
+  "claim_id": "cf20_post1_c2_unnamed_background_galaxy_identifiability",
+  "counterfactual_pairs_tested": 1,
+  "metrics": {
+    "c2_archivally_resolvable": false,
+    "c2_identifier_fields_possible": 4,
+    "c2_identifier_fields_present": 0,
+    "hephaistos_resolved_bg_galaxies_in_lit": 3,
+    "named_post1_targets_count": 3,
+    "named_post1_targets_min_fields": 4
+  },
+  "schema": "ferm_counterfactual_record/v1",
+  "scope_limit": "Context-failed 1x at Gate 0 (object non-identifiability) for Post 1 C2: unlike the three named Post 1 targets (4/4 identifier fields each), the claimed background galaxy carries 0/4 identifier fields (no Gaia DR3 source_id, no RA/Dec, no AllWISE/NED designation, no Hephaistos candidate letter D/E/G). Live archival replication or falsification of the object's physical nature is impossible until coordinates or a catalog ID are disclosed.",
+  "stamp": "[x] 1x",
+  "verdict": "FALSIFIED"
+}

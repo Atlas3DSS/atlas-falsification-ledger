@@ -1,0 +1,33 @@
+{
+  "bucket": "survived",
+  "bundle_id": "08_chain_cf03",
+  "certifies_zero_unknowns": false,
+  "claim_id": "cf03_cand_f_and_jwst_mdwarf_catalog_replication",
+  "counterfactual_pairs_tested": 1,
+  "metrics": {
+    "cand_f": {
+      "dist_rel_err": 3e-05,
+      "gamma_rel_err": 0.1014,
+      "t_ds_rel_err": 0.0189,
+      "t_star_abs_err_k": 125.7,
+      "w3_snr": 5.65,
+      "w4_ratio_rel_err": 0.0233,
+      "w4_snr": 4.47
+    },
+    "jwst_go8301_pdf_bytes": 137884,
+    "jwst_go8301_target_17_confirmed": true,
+    "jwst_mdwarf": {
+      "dist_rel_err": 0.0,
+      "gamma_rel_err": 0.0373,
+      "t_ds_rel_err": 0.011,
+      "t_star_abs_err_k": 130.0,
+      "w3_snr": 31.93,
+      "w4_ratio_rel_err": 0.0631,
+      "w4_snr": 8.97
+    }
+  },
+  "schema": "ferm_counterfactual_record/v1",
+  "scope_limit": "Survived strictly for catalog photometry, distances, STScI JWST GO 8301 Target #17 membership, and monochromatic 2-blackbody arithmetic. Does NOT validate a technosignature interpretation: GO 8301 targets 4936999799344230400 as a warm M-dwarf debris disk, and Wright (2010) / Hephaistos III calibrated atmosphere fits shift Cand F to T_DS = 111-176 K and L_IR/L* = 4.7-16.7%.",
+  "stamp": null,
+  "verdict": "SURVIVED"
+}

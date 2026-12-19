@@ -1,0 +1,51 @@
+{
+  "bucket": "context_failed_1x",
+  "bundle_id": "11_chain_cf06",
+  "certifies_zero_unknowns": false,
+  "claim_id": "cf06_ancient_high_velocity_vtan55_kinematics",
+  "counterfactual_pairs_tested": 1,
+  "metrics": {
+    "m1_combined_clean_kill_frac": 0.819,
+    "m1_combined_odds_ratio": 0.71,
+    "m1_stratum_a_clean_kill_frac": 1.0,
+    "max_td_over_d": 0.0368,
+    "max_vtan_km_s": 35.9,
+    "per_star": [
+      {
+        "passes_threshold": false,
+        "rank": 1,
+        "source_id": "3208239969095305728",
+        "td_over_d": 0.0368,
+        "v_tan_computed_km_s": 35.9
+      },
+      {
+        "passes_threshold": false,
+        "rank": 2,
+        "source_id": "6369814255228361216",
+        "td_over_d": 0.0143,
+        "v_tan_computed_km_s": 35.44
+      },
+      {
+        "passes_threshold": false,
+        "rank": 3,
+        "source_id": "1885383032540711680",
+        "td_over_d": 0.0141,
+        "v_tan_computed_km_s": 27.17
+      },
+      {
+        "passes_threshold": false,
+        "rank": 4,
+        "source_id": "4344458139729859968",
+        "td_over_d": 0.0129,
+        "v_tan_computed_km_s": 11.87
+      }
+    ],
+    "stars_bensby_thick_or_halo": 0,
+    "stars_evaluated": 4,
+    "stars_meeting_vtan_gt_55": 0
+  },
+  "schema": "ferm_counterfactual_record/v1",
+  "scope_limit": "Context-failed 1x in this tested context (4 audited Post 2 stars plus n = 600 live Gaia DR3 x AllWISE M-dwarf/bright-star benchmark); 0/4 satisfy the figure's own v_tan > 55 km/s header, all 4 are Bensby thin-disk (TD/D = 0.0129-0.0368 << 0.1), and enforcing v_tan > 55 destroys 81.9% of clean W4 stars (100% of clean M dwarfs). Maybe in a genuine halo-star kinematic catalog it separates older populations; we cannot know from this thin-disk sample.",
+  "stamp": "[x] 1x",
+  "verdict": "FALSIFIED"
+}

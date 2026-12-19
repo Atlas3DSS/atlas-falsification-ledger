@@ -1,0 +1,23 @@
+{
+  "bucket": "context_failed_1x",
+  "bundle_id": "22_chain_cf17",
+  "certifies_zero_unknowns": false,
+  "claim_id": "cf17_crosspost_sole_survivor_435ly_and_prior_filter_art",
+  "counterfactual_pairs_tested": 1,
+  "metrics": {
+    "clean_b20_survivors": 26,
+    "clean_b30_monotonic_blue": 7,
+    "clean_b30_not_in_gaia_varcat": 10,
+    "clean_b30_strict_aaaa": 4,
+    "clean_b30_survivors": 12,
+    "clean_b60_monotonic_notvar_survivors": 2,
+    "k7v_twin_id": "4404112795931977984",
+    "post1_target_4936999799344230400_refutes_post3": true,
+    "prior_art_papers_count": 4,
+    "total_435ly_b20_vg3pct_scanned": 100734
+  },
+  "schema": "ferm_counterfactual_record/v1",
+  "scope_limit": "Context-failed 1x on both factors and by direct cross-post self-contradiction: (a) every filter component predates Post 3 (Suazo+2024 Hephaistos II, Contardo & Hogg 2024, Disk Detective, Barber & Mann 2023); (b) ESA Gaia DR3 x AllWISE yields 26 clean MS survivors at |b|>=20 deg, 12 at |b|>=30 deg, 4 strict AAAA/RUWE<=1.1 (incl. K7V twin 4404112795931977984), and 2 even at |b|>=60 deg with BP>G>RP and not in Gaia varcat \u2014 the second being Post 1's own JWST M-dwarf 4936999799344230400 (292.0 ly, b=-62.0 deg). Note caveat: automated CV cutout vetting was not run on all 25 non-target survivors, but Post 1's 4936999799344230400 was already visually vetted in Post 1's own cutout figure. Maybe under an unpublished tighter cut only 1 survives; under the published criteria >= 2-26 survive.",
+  "stamp": "[x] 1x",
+  "verdict": "FALSIFIED"
+}

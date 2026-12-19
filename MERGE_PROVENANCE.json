@@ -1,0 +1,25 @@
+{
+  "schema_version": "atlas-merge-provenance-v1",
+  "merged_on": "2026-12-18",
+  "note": "Each tree is copied byte for byte from the pinned source commit. The source repositories add a pointer banner to their README after this merge, so their later commits differ from the pinned tree in README.md only.",
+  "merges": [
+    {
+      "source_repository": "https://github.com/Atlas3DSS/ferm-falsified-bundles",
+      "pinned_commit": "c2264b061c73e7e7b84d9e56e3706d706c542913",
+      "pinned_tree": "a831b846996dd1bedcd4a580cd09ad4b430bcb79",
+      "ledger_path": "bundles/ferm-falsified-bundles/",
+      "file_count": 184,
+      "manifest_sha256": "dab5f346199eaf0d0e4b43a21fea01c317dd2d71e0d7cba10e5a2fc580c1c9f1",
+      "manifest_format": "sha256sum lines (digest, two spaces, path relative to ledger_path) for all files, sorted by path, joined by newline with a trailing newline"
+    },
+    {
+      "source_repository": "https://github.com/Atlas3DSS/frm-falsified-maybes",
+      "pinned_commit": "f4c10d14ccef4ccdb62c95941bde3aa10ac9befa",
+      "pinned_tree": "52af0fba2025c611d5256541727cc19d22306db4",
+      "ledger_path": "registries/frm-falsified-maybes/",
+      "file_count": 7,
+      "manifest_sha256": "1af0b5e0206e72af56ba113586fd56041061dca74ac02b749289ba372b9f7739",
+      "manifest_format": "sha256sum lines (digest, two spaces, path relative to ledger_path) for all files, sorted by path, joined by newline with a trailing newline"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440">
+  <style>
+    text { font-family: 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif; }
+    .title { font-size: 14.8px; font-weight: 700; fill: #0f172a; }
+    .sub { font-size: 10.8px; fill: #475569; }
+    .ptitle { font-size: 12px; font-weight: 700; fill: #1e293b; }
+    .tick { font-size: 10px; fill: #334155; }
+    .val { font-size: 9.6px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 9.2px; fill: #475569; }
+    .foot { font-size: 9.1px; fill: #64748b; }
+  </style>
+  <rect width="960" height="440" fill="#ffffff"/>
+  <rect x="8" y="8" width="944" height="424" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="26" y="34" class="title">CF18: Gaia DR3 1227155036451758208 "0 Prior Papers" vs. Survey Catalogs &amp; ELG-4</text>
+  <text x="26" y="52" class="sub">Coordinate matching (&lt;=0.3&quot;) finds 3 peer-reviewed survey catalog papers (2016-2020) plus public ELG-4 release (-58.56 hr)</text>
+  <rect x="802" y="18" width="134" height="26" rx="13" fill="#fef2f2" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="869" y="35" text-anchor="middle" font-size="11" font-weight="700" fill="#b91c1c">FALSIFIED [x] 1x</text>
+  <rect x="24" y="68" width="912" height="252" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="38" y="88" class="ptitle">Verified Preceding Records for Gaia DR3 1227155036451758208 Before Post 3 (2026-12-12 22:14Z)</text>
+  <line x1="696.3" y1="116" x2="696.3" y2="294" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="696.3" y="310" text-anchor="middle" class="tick">1 d</text>
+  <line x1="754.5" y1="116" x2="754.5" y2="294" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="754.5" y="310" text-anchor="middle" class="tick">1 mo</text>
+  <line x1="797.3" y1="116" x2="797.3" y2="294" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="797.3" y="310" text-anchor="middle" class="tick">1 yr</text>
+  <line x1="836.6" y1="116" x2="836.6" y2="294" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="836.6" y="310" text-anchor="middle" class="tick">10 yr</text>
+  <line x1="642" y1="116" x2="642" y2="294" stroke="#334155" stroke-width="1.2"/>
+  <text x="742.0" y="110" text-anchor="middle" font-size="9.5" font-weight="700" fill="#334155">Lead Time Before Post 3 (log10 hr)</text>
+  <rect x="36" y="122" width="594" height="34" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="42" y="129" width="108" height="20" rx="3" fill="#1d4ed8"/>
+  <text x="96" y="142" text-anchor="middle" font-size="8.4" font-weight="700" fill="#ffffff">PEER-REV CATALOG</text>
+  <text x="158" y="137" font-size="9.6" font-weight="700" fill="#0f172a">Marton et al. (2016, MNRAS 458, 3479, J/MNRAS/458/3479/clasiii)</text>
+  <text x="158" y="150" class="note">J141635.61+135935.0 (sep 0.28"): AllWISE Class III / evolved YSO candidate</text>
+  <rect x="642" y="130" width="195.7" height="18" rx="3" fill="#1d4ed8"/>
+  <text x="843.7" y="143" class="val" fill="#1d4ed8">-10.6 yr</text>
+  <rect x="36" y="164" width="594" height="34" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="42" y="171" width="108" height="20" rx="3" fill="#1d4ed8"/>
+  <text x="96" y="184" text-anchor="middle" font-size="8.4" font-weight="700" fill="#ffffff">PEER-REV CATALOG</text>
+  <text x="158" y="179" font-size="9.6" font-weight="700" fill="#0f172a">Heinze et al. (2018, AJ 156, 241, J/AJ/156/241/table4)</text>
+  <text x="158" y="192" class="note">ATO J214.1484+13.9930 (sep 0.05", 175 epochs, 1.58x chromatic scatter)</text>
+  <rect x="642" y="172" width="190.9" height="18" rx="3" fill="#1d4ed8"/>
+  <text x="838.9" y="185" class="val" fill="#1d4ed8">-8.0 yr</text>
+  <rect x="36" y="206" width="594" height="34" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="42" y="213" width="108" height="20" rx="3" fill="#1d4ed8"/>
+  <text x="96" y="226" text-anchor="middle" font-size="8.4" font-weight="700" fill="#ffffff">PEER-REV CATALOG</text>
+  <text x="158" y="221" font-size="9.6" font-weight="700" fill="#0f172a">Chen et al. (2020, ApJS 249, 18, J/ApJS/249/18 table3)</text>
+  <text x="158" y="234" class="note">ZTFJ141635.63+135934.8 (sep 0.05", gAmp=0.164, rAmp=0.162)</text>
+  <rect x="642" y="214" width="187.1" height="18" rx="3" fill="#1d4ed8"/>
+  <text x="835.1" y="227" class="val" fill="#1d4ed8">-6.5 yr</text>
+  <rect x="36" y="248" width="594" height="34" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="42" y="255" width="108" height="20" rx="3" fill="#dc2626"/>
+  <text x="96" y="268" text-anchor="middle" font-size="8.4" font-weight="700" fill="#ffffff">PUBLIC GITHUB</text>
+  <text x="158" y="263" font-size="9.6" font-weight="700" fill="#0f172a">pharaouk/elg-discoveries commit 765cde4c6355b2308a438eca97aee9263aabab2c</text>
+  <text x="158" y="276" class="note">ELG-4 mid-IR + optical anomaly released 58.56 hours before Post 3</text>
+  <rect x="642" y="256" width="69.6" height="18" rx="3" fill="#dc2626"/>
+  <text x="717.6" y="269" class="val" fill="#dc2626">-58.56 hr</text>
+  <rect x="24" y="330" width="912" height="64" rx="5" fill="#f0fdfa" stroke="#0f766e" stroke-width="0.9"/>
+  <text x="38" y="349" font-size="10" font-weight="700" fill="#0f766e">De Morgan Narrow Surviving Subset (Gaia DR3 1227155036451758208):</text>
+  <text x="38" y="366" class="note">0 SIMBAD entries, 0 arXiv alias hits across 7 identifiers, 0 Gaia vari_summary / AAVSO VSX rows, and 0 dedicated single-object papers.</text>
+  <text x="38" y="382" class="note">String-searching only the Gaia integer ID misses coordinate-matched AllWISE / ATLAS / ZTF survey-catalog aliases.</text>
+  <text x="26" y="416" class="foot">Sources: VizieR J/MNRAS/458/3479 (Marton+2016), J/AJ/156/241 (Heinze+2018), J/ApJS/249/18 (Chen+2020); pharaouk/elg-discoveries (765cde4c63).</text>
+</svg>

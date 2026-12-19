@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 540" width="980" height="540">
+  <style>
+    text { font-family: 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif; }
+    .title { font-size: 15px; font-weight: 700; fill: #0f172a; }
+    .sub { font-size: 11px; fill: #475569; }
+    .ptitle { font-size: 12.2px; font-weight: 700; fill: #1e293b; }
+    .axis { font-size: 10.5px; font-weight: 700; fill: #334155; }
+    .tick { font-size: 10px; fill: #475569; }
+    .val { font-size: 9.8px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 9.4px; fill: #475569; }
+    .foot { font-size: 9.2px; fill: #64748b; }
+  </style>
+  <rect width="980" height="540" fill="#ffffff"/>
+  <rect x="8" y="8" width="964" height="524" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="26" y="34" class="title">CF08: Star #3 "10&quot; IR Galaxy" Beam Bleed — Geometry vs. Mechanism Split</text>
+  <text x="26" y="52" class="sub">Primary NED galaxy is 14.33&quot; NE (1.92% W4 wing); physical bleed via 11.37&quot; bridge &amp; -3,569 center</text>
+  <rect x="786" y="18" width="170" height="26" rx="13" fill="#fef2f2" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="871" y="35" text-anchor="middle" font-size="10.5" font-weight="700" fill="#b91c1c">FALSIFIED [x] 1x (SPLIT)</text>
+  <rect x="24" y="68" width="474" height="422" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="38" y="90" class="ptitle">A. WISE W4 (12&quot;) &amp; W3 (6.5&quot;) Point-Source PSF Wing Profile</text>
+  <text x="38" y="106" class="note">exp(-4 ln 2 * (r / FWHM)^2) evaluated at claimed 10&quot;, 11.37&quot; bridge, 14.33&quot; NED</text>
+  <line x1="84" y1="414.0" x2="474" y2="414.0" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="76" y="418.0" text-anchor="end" class="tick">0%</text>
+  <line x1="84" y1="358.0" x2="474" y2="358.0" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="76" y="362.0" text-anchor="end" class="tick">20%</text>
+  <line x1="84" y1="302.0" x2="474" y2="302.0" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="76" y="306.0" text-anchor="end" class="tick">40%</text>
+  <line x1="84" y1="246.0" x2="474" y2="246.0" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="76" y="250.0" text-anchor="end" class="tick">60%</text>
+  <line x1="84" y1="190.0" x2="474" y2="190.0" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="76" y="194.0" text-anchor="end" class="tick">80%</text>
+  <line x1="84" y1="134.0" x2="474" y2="134.0" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="76" y="138.0" text-anchor="end" class="tick">100%</text>
+  <line x1="84.0" y1="134" x2="84.0" y2="414" stroke="#e2e8f0"/>
+  <text x="84.0" y="430" text-anchor="middle" class="tick">0"</text>
+  <line x1="149.0" y1="134" x2="149.0" y2="414" stroke="#e2e8f0"/>
+  <text x="149.0" y="430" text-anchor="middle" class="tick">3"</text>
+  <line x1="214.0" y1="134" x2="214.0" y2="414" stroke="#e2e8f0"/>
+  <text x="214.0" y="430" text-anchor="middle" class="tick">6"</text>
+  <line x1="279.0" y1="134" x2="279.0" y2="414" stroke="#e2e8f0"/>
+  <text x="279.0" y="430" text-anchor="middle" class="tick">9"</text>
+  <line x1="344.0" y1="134" x2="344.0" y2="414" stroke="#e2e8f0"/>
+  <text x="344.0" y="430" text-anchor="middle" class="tick">12"</text>
+  <line x1="409.0" y1="134" x2="409.0" y2="414" stroke="#e2e8f0"/>
+  <text x="409.0" y="430" text-anchor="middle" class="tick">15"</text>
+  <line x1="474.0" y1="134" x2="474.0" y2="414" stroke="#e2e8f0"/>
+  <text x="474.0" y="430" text-anchor="middle" class="tick">18"</text>
+  <line x1="84" y1="400.0" x2="474" y2="400.0" stroke="#0f766e" stroke-dasharray="4,3" stroke-width="1.2"/>
+  <text x="90" y="395.0" text-anchor="start" font-size="9.2" font-weight="700" fill="#0f766e">5% PSF bleed threshold</text>
+  <polyline points="84.0,134.0 88.3,134.7 92.7,136.9 97.0,140.5 101.3,145.5 105.7,151.8 110.0,159.2 114.3,167.8 118.7,177.3 123.0,187.6 127.3,198.6 131.7,210.2 136.0,222.1 140.3,234.3 144.7,246.6 149.0,258.9 153.3,271.0 157.7,282.9 162.0,294.4 166.3,305.5 170.7,316.0 175.0,326.0 179.3,335.4 183.7,344.2 188.0,352.3 192.3,359.7 196.7,366.5 201.0,372.7 205.3,378.2 209.7,383.2 214.0,387.6 218.3,391.5 222.7,395.0 227.0,397.9 231.3,400.5 235.7,402.8 240.0,404.7 244.3,406.3 248.7,407.7 253.0,408.8 257.3,409.8 261.7,410.6 266.0,411.3 270.3,411.8 274.7,412.3 279.0,412.6 283.3,412.9 287.7,413.2 292.0,413.3 296.3,413.5 300.7,413.6 305.0,413.7 309.3,413.8 313.7,413.8 318.0,413.9 322.3,413.9 326.7,413.9 331.0,413.9 335.3,414.0 339.7,414.0 344.0,414.0 348.3,414.0 352.7,414.0 357.0,414.0 361.3,414.0 365.7,414.0 370.0,414.0 374.3,414.0 378.7,414.0 383.0,414.0 387.3,414.0 391.7,414.0 396.0,414.0 400.3,414.0 404.7,414.0 409.0,414.0 413.3,414.0 417.7,414.0 422.0,414.0 426.3,414.0 430.7,414.0 435.0,414.0 439.3,414.0 443.7,414.0 448.0,414.0 452.3,414.0 456.7,414.0 461.0,414.0 465.3,414.0 469.7,414.0 474.0,414.0" fill="none" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <polyline points="84.0,134.0 88.3,134.2 92.7,134.9 97.0,135.9 101.3,137.4 105.7,139.3 110.0,141.7 114.3,144.4 118.7,147.5 123.0,150.9 127.3,154.8 131.7,158.9 136.0,163.4 140.3,168.2 144.7,173.2 149.0,178.5 153.3,184.1 157.7,189.9 162.0,195.8 166.3,202.0 170.7,208.2 175.0,214.6 179.3,221.1 183.7,227.7 188.0,234.3 192.3,241.0 196.7,247.6 201.0,254.3 205.3,260.9 209.7,267.5 214.0,274.0 218.3,280.4 222.7,286.8 227.0,293.0 231.3,299.1 235.7,305.0 240.0,310.8 244.3,316.4 248.7,321.9 253.0,327.2 257.3,332.3 261.7,337.3 266.0,342.0 270.3,346.6 274.7,351.0 279.0,355.1 283.3,359.1 287.7,362.9 292.0,366.5 296.3,369.9 300.7,373.2 305.0,376.2 309.3,379.1 313.7,381.8 318.0,384.4 322.3,386.8 326.7,389.0 331.0,391.1 335.3,393.0 339.7,394.8 344.0,396.5 348.3,398.1 352.7,399.5 357.0,400.8 361.3,402.1 365.7,403.2 370.0,404.2 374.3,405.2 378.7,406.0 383.0,406.8 387.3,407.6 391.7,408.2 396.0,408.8 400.3,409.4 404.7,409.9 409.0,410.3 413.3,410.7 417.7,411.1 422.0,411.4 426.3,411.7 430.7,412.0 435.0,412.2 439.3,412.4 443.7,412.6 448.0,412.8 452.3,412.9 456.7,413.1 461.0,413.2 465.3,413.3 469.7,413.4 474.0,413.5" fill="none" stroke="#1d4ed8" stroke-width="2.4"/>
+  <line x1="300.7" y1="373.2" x2="300.7" y2="414" stroke="#dc2626" stroke-dasharray="2,2" stroke-width="1.2"/>
+  <circle cx="300.7" cy="373.2" r="5" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+  <line x1="300.7" y1="373.2" x2="294.7" y2="343.2" stroke="#dc2626" stroke-width="0.9"/>
+  <line x1="330.3" y1="390.8" x2="330.3" y2="414" stroke="#0f766e" stroke-dasharray="2,2" stroke-width="1.2"/>
+  <circle cx="330.3" cy="390.8" r="5" fill="#0f766e" stroke="#ffffff" stroke-width="1.2"/>
+  <line x1="330.3" y1="390.8" x2="336.3" y2="338.8" stroke="#0f766e" stroke-width="0.9"/>
+  <line x1="394.5" y1="408.6" x2="394.5" y2="414" stroke="#b45309" stroke-dasharray="2,2" stroke-width="1.2"/>
+  <circle cx="394.5" cy="408.6" r="5" fill="#b45309" stroke="#ffffff" stroke-width="1.2"/>
+  <line x1="394.5" y1="408.6" x2="394.5" y2="374.6" stroke="#b45309" stroke-width="0.9"/>
+  <rect x="160.7" y="328.7" width="138.0" height="14" rx="3" fill="#ffffff" stroke="#dc2626" stroke-opacity="0.35" stroke-width="0.7"/>
+  <text x="294.7" y="339.2" text-anchor="end" font-size="9.0" font-weight="700" fill="#dc2626">Claimed 10.0" (14.6%)</text>
+  <rect x="332.3" y="324.3" width="128.0" height="14" rx="3" fill="#ffffff" stroke="#0f766e" stroke-opacity="0.35" stroke-width="0.7"/>
+  <text x="336.3" y="334.8" text-anchor="start" font-size="9.0" font-weight="700" fill="#0f766e">2MASXi 11.37" (8.3%)</text>
+  <rect x="320.5" y="360.1" width="150.0" height="14" rx="3" fill="#ffffff" stroke="#b45309" stroke-opacity="0.35" stroke-width="0.7"/>
+  <text x="466.5" y="370.6" text-anchor="end" font-size="9.0" font-weight="700" fill="#b45309">NED G 14.33" (1.9% (&lt;5%))</text>
+  <line x1="84" y1="414" x2="474" y2="414" stroke="#334155" stroke-width="1.2"/>
+  <line x1="84" y1="134" x2="84" y2="414" stroke="#334155" stroke-width="1.2"/>
+  <line x1="252" y1="150" x2="276" y2="150" stroke="#1d4ed8" stroke-width="2.4"/><text x="282" y="154" class="tick">W4 PSF (12.0" FWHM)</text>
+  <line x1="252" y1="168" x2="276" y2="168" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="5,3"/><text x="282" y="172" class="tick">W3 PSF (6.5" FWHM)</text>
+  <text x="279.0" y="448" text-anchor="middle" class="axis">Angular Separation from Star #3 (arcsec)</text>
+  <text x="44" y="274.0" text-anchor="middle" class="axis" transform="rotate(-90 44 274.0)">Point-Source Gaussian PSF Wing (%)</text>
+  <rect x="514" y="68" width="442" height="422" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="528" y="90" class="ptitle">B. Measured unWISE W4 Flux Profile &amp; Two-Galaxy Bridge</text>
+  <text x="528" y="106" class="note">Zero intrinsic W4 point source on Star #3 (4 center pixels strictly negative)</text>
+  <line x1="584" y1="355.9" x2="932" y2="355.9" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="576" y="359.9" text-anchor="end" class="tick">-5k</text>
+  <line x1="584" y1="335.7" x2="932" y2="335.7" stroke="#334155"/>
+  <text x="576" y="339.7" text-anchor="end" class="tick">0k</text>
+  <line x1="584" y1="295.4" x2="932" y2="295.4" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="576" y="299.4" text-anchor="end" class="tick">10k</text>
+  <line x1="584" y1="255.0" x2="932" y2="255.0" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="576" y="259.0" text-anchor="end" class="tick">20k</text>
+  <line x1="584" y1="214.7" x2="932" y2="214.7" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="576" y="218.7" text-anchor="end" class="tick">30k</text>
+  <line x1="584" y1="174.3" x2="932" y2="174.3" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="576" y="178.3" text-anchor="end" class="tick">40k</text>
+  <line x1="584" y1="134.0" x2="932" y2="134.0" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="576" y="138.0" text-anchor="end" class="tick">50k</text>
+  <rect x="610.0" y="335.7" width="64" height="14.4" rx="4" fill="#dc2626"/>
+  <text x="642.0" y="363.1" text-anchor="middle" class="val" fill="#dc2626">-3,569</text>
+  <text x="642.0" y="375.1" text-anchor="middle" font-size="8.8" fill="#dc2626">(no star W4)</text>
+  <text x="642.0" y="394" text-anchor="middle" class="tick">Star #3 Center</text>
+  <text x="642.0" y="407" text-anchor="middle" class="tick">(4 px mean)</text>
+  <rect x="726.0" y="260.3" width="64" height="75.4" rx="4" fill="#0f766e"/>
+  <text x="758.0" y="254.3" text-anchor="middle" class="val" fill="#0f766e">+18,690</text>
+  <text x="758.0" y="394" text-anchor="middle" class="tick">W4 Bridge Low</text>
+  <text x="758.0" y="407" text-anchor="middle" class="tick">(11.37" 2MASXi)</text>
+  <rect x="842.0" y="155.9" width="64" height="179.8" rx="4" fill="#1d4ed8"/>
+  <text x="874.0" y="149.9" text-anchor="middle" class="val" fill="#1d4ed8">+44,569</text>
+  <text x="874.0" y="394" text-anchor="middle" class="tick">W4 Bridge Peak</text>
+  <text x="874.0" y="407" text-anchor="middle" class="tick">(NE to 14.33" NED)</text>
+  <line x1="584" y1="134" x2="584" y2="368" stroke="#334155" stroke-width="1.2"/>
+  <text x="534" y="251.0" text-anchor="middle" class="axis" transform="rotate(-90 534 251.0)">unWISE W4 Linear Flux (counts)</text>
+  <rect x="528" y="424" width="414" height="54" rx="5" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="538" y="441" font-size="9.5" font-weight="700" fill="#1e293b">De Morgan Summary (not(A and B and C)):</text>
+  <text x="538" y="456" class="note">FALSIFIED: "10" IR galaxy" (primary NED G z=0.0646 is 14.33" NE, 3.54x W4).</text>
+  <text x="538" y="470" class="note">CONFIRMED: Extragalactic W4 bleed (w4rchi2=1.59; 2MASXi 11.37" companion).</text>
+  <text x="26" y="516" class="foot">Sources: NASA/IPAC NED &amp; IRSA AllWISE; unWISE W3/W4 FITS (2.75"/px); DESI LS-DR10 FITS; Cutri et al. (2013) WISE PSF FWHM.</text>
+</svg>

@@ -1,0 +1,23 @@
+{
+  "bucket": "survived",
+  "bundle_id": "12_chain_cf07",
+  "certifies_zero_unknowns": false,
+  "claim_id": "cf07_catalog_clean_dust_wall_and_cirrus_photobombers",
+  "counterfactual_pairs_tested": 1,
+  "metrics": {
+    "catalog_clean_stars": 4,
+    "confirmed_dust_photobomber_ranks": [
+      1,
+      4
+    ],
+    "m2_artifact_miss_rate": 0.9879,
+    "m3_stratum_a_artifact_pass_rate": 0.6707,
+    "m4_clean_star_kill_rate": 0.3714,
+    "silverberg2018_mdwarf_w4_fp_rate": 1.0,
+    "stratum_a_raw_w4_artifact_rate": 0.99
+  },
+  "schema": "ferm_counterfactual_record/v1",
+  "scope_limit": "Survived for Post 2's core operational thesis: all 4 targets pass Gaia/AllWISE catalog hygiene (AAAB/0000/ext=0, RUWE=0.981-1.083) and catalog-only screens (M2-M4), while #1 (Orion-Eridanus wall, E(B-V)=0.396, I100=17.04 MJy/sr) and #4 (Ophiuchus cirrus, E(B-V)=0.308, I100=20.11 MJy/sr; knife-edge cirrus knot J162658.14-094248.2 at 8.25\" with w4snr=4.9) are confirmed extended dust photobombers exposed only by image-level unWISE/dust inspection. Does NOT rescue Post 2's failed v_tan>55 header (CF06), Star #3 10\" distance (CF08), Star #2 omission (CF09), or WISE legend error (CF10).",
+  "stamp": null,
+  "verdict": "SURVIVED"
+}

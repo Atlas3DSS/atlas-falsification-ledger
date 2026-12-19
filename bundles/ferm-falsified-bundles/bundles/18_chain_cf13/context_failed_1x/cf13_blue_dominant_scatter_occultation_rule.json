@@ -1,0 +1,28 @@
+{
+  "bucket": "context_failed_1x",
+  "bundle_id": "18_chain_cf13",
+  "certifies_zero_unknowns": false,
+  "claim_id": "cf13_blue_dominant_scatter_occultation_rule",
+  "counterfactual_pairs_tested": 1,
+  "metrics": {
+    "arm1_starspot_fpr": 1.0,
+    "ccm89_dust_median_bp_over_rp": 1.606,
+    "observed_bp_over_rp": 1.328,
+    "planck_spot_3500k_on_3910k_bp_over_rp": 1.337,
+    "planck_spot_3500k_on_4171k_bp_over_rp": 1.264,
+    "tess_s50_dips_gt_5sig": 0,
+    "tess_s50_n_cadences": 2141,
+    "tess_s50_rms_pct": 0.299,
+    "ztf_2021_to_2025_zg_brightening_mag": -0.272,
+    "ztf_cody_m_by_band": {
+      "zg": -0.316,
+      "zi": -0.6235,
+      "zr": 0.2333
+    },
+    "ztf_max_cody_m": 0.2333
+  },
+  "schema": "ferm_counterfactual_record/v1",
+  "scope_limit": "Context-failed 1x in this tested context (K-dwarf cool-starspot Planck physics arm1 n=500, ZTF 7.4-yr light curves, and TESS Sector 50 2,141 cadences): cool starspots produce BP > G > RP 100% of the time (250/250, p=1.0), Gaia v_g is unsigned RMS scatter, ZTF shows a smooth 2021-2025 brightening wave (-0.272 mag; exact Cody M zg=-0.3160, zr=+0.2333 [including bad-PSF outlier expid 154841694], zi=-0.6235, all < +0.25), and TESS S50 is flat to 0.30% RMS with 0 dips >5 sigma. Note audit disclosure: frozen arm3 paired sorted order statistics (p=3.44e-13 invalid as i.i.d. McNemar); falsification stands independently on arm1, Cody M, and TESS S50. Maybe in another star with asymmetric dipper skewness blue-dominant dimming identifies dust occultation; it fails as a standalone rule here.",
+  "stamp": "[x] 1x",
+  "verdict": "FALSIFIED"
+}

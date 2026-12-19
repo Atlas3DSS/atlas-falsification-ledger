@@ -1,0 +1,20 @@
+{
+  "bucket": "context_failed_1x",
+  "bundle_id": "24_chain_cf19",
+  "certifies_zero_unknowns": false,
+  "claim_id": "cf19_post1_c1_autonomous_discovery_provenance",
+  "counterfactual_pairs_tested": 1,
+  "metrics": {
+    "airgapped_knowledge_cutoff_verified": false,
+    "max_lead_months": 31.2,
+    "min_lead_months": 4.5,
+    "named_targets_public_prior": 3,
+    "prior_public_records_count": 4,
+    "ren2026_lead_months": 5.4,
+    "signed_tool_call_logs_supplied": false
+  },
+  "schema": "ferm_counterfactual_record/v1",
+  "scope_limit": "Context-failed 1x at Gate 0 (non-identifiable provenance) for Post 1 C1: all 3 named targets (2956570141274256512, 4936999799344230400, 3854090071297359616) were published 4.5-31.2 months prior to Post 1 (Suazo+2024: 31.2 mo; STScI GO 8301: 18.4 mo; Ren+2026: 5.4 mo; Korn+2026: 4.5 mo), and 0 signed tool-call transcripts or air-gapped knowledge-cutoff logs were supplied. Prior public availability proves non-identifiability, not cheating: genuine independent rediscovery and recall/lookup are observationally indistinguishable without audited execution logs.",
+  "stamp": "[x] 1x",
+  "verdict": "FALSIFIED"
+}

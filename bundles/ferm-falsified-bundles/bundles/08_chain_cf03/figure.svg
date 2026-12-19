@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 540" width="980" height="540">
+  <style>
+    text { font-family: 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif; }
+    .title { font-size: 15px; font-weight: 700; fill: #0f172a; }
+    .sub { font-size: 11px; fill: #475569; }
+    .ptitle { font-size: 12.2px; font-weight: 700; fill: #1e293b; }
+    .axis { font-size: 10.5px; font-weight: 700; fill: #334155; }
+    .tick { font-size: 10px; fill: #475569; }
+    .val { font-size: 9.8px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 9.4px; fill: #475569; }
+    .foot { font-size: 9.2px; fill: #64748b; }
+  </style>
+  <rect width="980" height="540" fill="#ffffff"/>
+  <rect x="8" y="8" width="964" height="524" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="26" y="34" class="title">CF03: Catalog &amp; JWST GO 8301 Replication — Candidate F &amp; M-Dwarf 4936999799344230400</text>
+  <text x="26" y="52" class="sub">Both objects replicate live Gaia DR3, AllWISE (SNR 4.5-31.9), and STScI GO 8301 Target #17 within preregistered bounds</text>
+  <rect x="836" y="18" width="120" height="26" rx="13" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.2"/>
+  <text x="896" y="35" text-anchor="middle" font-size="11" font-weight="700" fill="#0f766e">SURVIVED</text>
+  <rect x="24" y="68" width="452" height="422" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="38" y="90" class="ptitle">A. Hephaistos Candidate F (Gaia 2956570141274256512)</text>
+  <text x="38" y="106" class="note">AllWISE ph_qual=AABB, W3 SNR=5.65, W4 SNR=4.47, 0 nb in 15"</text>
+  <line x1="132.0" y1="122" x2="132.0" y2="420" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="132.0" y="434" text-anchor="middle" class="tick">0.6x</text>
+  <line x1="181.6" y1="122" x2="181.6" y2="420" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="181.6" y="434" text-anchor="middle" class="tick">0.8x</text>
+  <line x1="231.2" y1="122" x2="231.2" y2="420" stroke="#334155"/>
+  <text x="231.2" y="434" text-anchor="middle" class="tick">1.0x</text>
+  <line x1="280.8" y1="122" x2="280.8" y2="420" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="280.8" y="434" text-anchor="middle" class="tick">1.2x</text>
+  <line x1="330.4" y1="122" x2="330.4" y2="420" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="330.4" y="434" text-anchor="middle" class="tick">1.4x</text>
+  <line x1="380.0" y1="122" x2="380.0" y2="420" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="380.0" y="434" text-anchor="middle" class="tick">1.6x</text>
+  <text x="124" y="156" text-anchor="end" class="axis">Distance (ly)</text>
+  <line x1="231.2" y1="138" x2="231.2" y2="138" stroke="#dc2626" stroke-width="2.5"/>
+  <circle cx="231.2" cy="138" r="4.5" fill="#dc2626"/>
+  <text x="388" y="141.5" class="val" fill="#dc2626">875</text>
+  <line x1="231.2" y1="155" x2="231.2" y2="155" stroke="#1d4ed8" stroke-width="2.5"/>
+  <circle cx="231.2" cy="155" r="4.5" fill="#1d4ed8"/>
+  <text x="388" y="158.5" class="val" fill="#1d4ed8">875.0</text>
+  <line x1="231.2" y1="172" x2="228.2" y2="172" stroke="#0f766e" stroke-width="2.5"/>
+  <circle cx="228.2" cy="172" r="4.5" fill="#0f766e"/>
+  <text x="388" y="175.5" class="val" fill="#0f766e">864.4 BJ</text>
+  <text x="124" y="214" text-anchor="end" class="axis">T* (K)</text>
+  <line x1="231.2" y1="196" x2="231.2" y2="196" stroke="#dc2626" stroke-width="2.5"/>
+  <circle cx="231.2" cy="196" r="4.5" fill="#dc2626"/>
+  <text x="388" y="199.5" class="val" fill="#dc2626">3800</text>
+  <line x1="231.2" y1="213" x2="223.0" y2="213" stroke="#1d4ed8" stroke-width="2.5"/>
+  <circle cx="223.0" cy="213" r="4.5" fill="#1d4ed8"/>
+  <text x="388" y="216.5" class="val" fill="#1d4ed8">3674</text>
+  <line x1="231.2" y1="230" x2="213.8" y2="230" stroke="#0f766e" stroke-width="2.5"/>
+  <circle cx="213.8" cy="230" r="4.5" fill="#0f766e"/>
+  <text x="388" y="233.5" class="val" fill="#0f766e">3533 lit</text>
+  <text x="124" y="272" text-anchor="end" class="axis">W4 / F_phot</text>
+  <line x1="231.2" y1="254" x2="231.2" y2="254" stroke="#dc2626" stroke-width="2.5"/>
+  <circle cx="231.2" cy="254" r="4.5" fill="#dc2626"/>
+  <text x="388" y="257.5" class="val" fill="#dc2626">33x</text>
+  <line x1="231.2" y1="271" x2="225.6" y2="271" stroke="#1d4ed8" stroke-width="2.5"/>
+  <circle cx="225.6" cy="271" r="4.5" fill="#1d4ed8"/>
+  <text x="388" y="274.5" class="val" fill="#1d4ed8">32.3x</text>
+  <line x1="231.2" y1="288" x2="223.9" y2="288" stroke="#0f766e" stroke-width="2.5"/>
+  <circle cx="223.9" cy="288" r="4.5" fill="#0f766e"/>
+  <text x="388" y="291.5" class="val" fill="#0f766e">32.0x W10</text>
+  <text x="124" y="330" text-anchor="end" class="axis">T_DS (K)</text>
+  <line x1="231.2" y1="312" x2="231.2" y2="312" stroke="#dc2626" stroke-width="2.5"/>
+  <circle cx="231.2" cy="312" r="4.5" fill="#dc2626"/>
+  <text x="388" y="315.5" class="val" fill="#dc2626">140 K</text>
+  <line x1="231.2" y1="329" x2="226.6" y2="329" stroke="#1d4ed8" stroke-width="2.5"/>
+  <circle cx="226.6" cy="329" r="4.5" fill="#1d4ed8"/>
+  <text x="388" y="332.5" class="val" fill="#1d4ed8">137 K</text>
+  <line x1="231.2" y1="346" x2="180.4" y2="346" stroke="#0f766e" stroke-width="2.5"/>
+  <circle cx="180.4" cy="346" r="4.5" fill="#0f766e"/>
+  <text x="388" y="349.5" class="val" fill="#0f766e">111 K W10</text>
+  <text x="124" y="388" text-anchor="end" class="axis">gamma (%)</text>
+  <line x1="231.2" y1="370" x2="231.2" y2="370" stroke="#dc2626" stroke-width="2.5"/>
+  <circle cx="231.2" cy="370" r="4.5" fill="#dc2626"/>
+  <text x="388" y="373.5" class="val" fill="#dc2626">3.1%</text>
+  <line x1="231.2" y1="387" x2="259.2" y2="387" stroke="#1d4ed8" stroke-width="2.5"/>
+  <circle cx="259.2" cy="387" r="4.5" fill="#1d4ed8"/>
+  <text x="388" y="390.5" class="val" fill="#1d4ed8">3.5%</text>
+  <line x1="231.2" y1="404" x2="341.6" y2="404" stroke="#0f766e" stroke-width="2.5"/>
+  <circle cx="341.6" cy="404" r="4.5" fill="#0f766e"/>
+  <text x="388" y="407.5" class="val" fill="#0f766e">4.5% W10</text>
+  <text x="256.0" y="451" text-anchor="middle" class="axis">Ratio Relative to Post 1 Claim (1.0x = exact match)</text>
+  <text x="38" y="476" class="note">Note: Hephaistos III calibrated atmosphere gives T_DS=176+/-21 K, L_DS/L*=16.7%.</text>
+  <rect x="504" y="68" width="452" height="422" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="518" y="90" class="ptitle">B. JWST GO 8301 Target #17 (Gaia 4936999799344230400)</text>
+  <text x="518" y="106" class="note">AllWISE ph_qual=AAAB, W3 SNR=31.93, W4 SNR=8.97, STScI 8301.pdf</text>
+  <line x1="612.0" y1="122" x2="612.0" y2="420" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="612.0" y="434" text-anchor="middle" class="tick">0.6x</text>
+  <line x1="661.6" y1="122" x2="661.6" y2="420" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="661.6" y="434" text-anchor="middle" class="tick">0.8x</text>
+  <line x1="711.2" y1="122" x2="711.2" y2="420" stroke="#334155"/>
+  <text x="711.2" y="434" text-anchor="middle" class="tick">1.0x</text>
+  <line x1="760.8" y1="122" x2="760.8" y2="420" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="760.8" y="434" text-anchor="middle" class="tick">1.2x</text>
+  <line x1="810.4" y1="122" x2="810.4" y2="420" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="810.4" y="434" text-anchor="middle" class="tick">1.4x</text>
+  <line x1="860.0" y1="122" x2="860.0" y2="420" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="860.0" y="434" text-anchor="middle" class="tick">1.6x</text>
+  <text x="604" y="156" text-anchor="end" class="axis">Distance (ly)</text>
+  <line x1="711.2" y1="138" x2="711.2" y2="138" stroke="#dc2626" stroke-width="2.5"/>
+  <circle cx="711.2" cy="138" r="4.5" fill="#dc2626"/>
+  <text x="868" y="141.5" class="val" fill="#dc2626">292</text>
+  <line x1="711.2" y1="155" x2="711.2" y2="155" stroke="#1d4ed8" stroke-width="2.5"/>
+  <circle cx="711.2" cy="155" r="4.5" fill="#1d4ed8"/>
+  <text x="868" y="158.5" class="val" fill="#1d4ed8">292.0</text>
+  <line x1="711.2" y1="172" x2="711.2" y2="172" stroke="#0f766e" stroke-width="2.5"/>
+  <circle cx="711.2" cy="172" r="4.5" fill="#0f766e"/>
+  <text x="868" y="175.5" class="val" fill="#0f766e">292.0</text>
+  <text x="604" y="214" text-anchor="end" class="axis">T* (K)</text>
+  <line x1="711.2" y1="196" x2="711.2" y2="196" stroke="#dc2626" stroke-width="2.5"/>
+  <circle cx="711.2" cy="196" r="4.5" fill="#dc2626"/>
+  <text x="868" y="199.5" class="val" fill="#dc2626">3300</text>
+  <line x1="711.2" y1="213" x2="701.4" y2="213" stroke="#1d4ed8" stroke-width="2.5"/>
+  <circle cx="701.4" cy="213" r="4.5" fill="#1d4ed8"/>
+  <text x="868" y="216.5" class="val" fill="#1d4ed8">3170</text>
+  <line x1="711.2" y1="230" x2="701.4" y2="230" stroke="#0f766e" stroke-width="2.5"/>
+  <circle cx="701.4" cy="230" r="4.5" fill="#0f766e"/>
+  <text x="868" y="233.5" class="val" fill="#0f766e">3170</text>
+  <text x="604" y="272" text-anchor="end" class="axis">W4 / F_phot</text>
+  <line x1="711.2" y1="254" x2="711.2" y2="254" stroke="#dc2626" stroke-width="2.5"/>
+  <circle cx="711.2" cy="254" r="4.5" fill="#dc2626"/>
+  <text x="868" y="257.5" class="val" fill="#dc2626">16x</text>
+  <line x1="711.2" y1="271" x2="696.5" y2="271" stroke="#1d4ed8" stroke-width="2.5"/>
+  <circle cx="696.5" cy="271" r="4.5" fill="#1d4ed8"/>
+  <text x="868" y="274.5" class="val" fill="#1d4ed8">15.1x</text>
+  <line x1="711.2" y1="288" x2="699.9" y2="288" stroke="#0f766e" stroke-width="2.5"/>
+  <circle cx="699.9" cy="288" r="4.5" fill="#0f766e"/>
+  <text x="868" y="291.5" class="val" fill="#0f766e">15.3x W10</text>
+  <text x="604" y="330" text-anchor="end" class="axis">T_DS (K)</text>
+  <line x1="711.2" y1="312" x2="711.2" y2="312" stroke="#dc2626" stroke-width="2.5"/>
+  <circle cx="711.2" cy="312" r="4.5" fill="#dc2626"/>
+  <text x="868" y="315.5" class="val" fill="#dc2626">275 K</text>
+  <line x1="711.2" y1="329" x2="708.5" y2="329" stroke="#1d4ed8" stroke-width="2.5"/>
+  <circle cx="708.5" cy="329" r="4.5" fill="#1d4ed8"/>
+  <text x="868" y="332.5" class="val" fill="#1d4ed8">272 K</text>
+  <line x1="711.2" y1="346" x2="708.5" y2="346" stroke="#0f766e" stroke-width="2.5"/>
+  <circle cx="708.5" cy="346" r="4.5" fill="#0f766e"/>
+  <text x="868" y="349.5" class="val" fill="#0f766e">272 K W10</text>
+  <text x="604" y="388" text-anchor="end" class="axis">gamma (%)</text>
+  <line x1="711.2" y1="370" x2="711.2" y2="370" stroke="#dc2626" stroke-width="2.5"/>
+  <circle cx="711.2" cy="370" r="4.5" fill="#dc2626"/>
+  <text x="868" y="373.5" class="val" fill="#dc2626">3.1%</text>
+  <line x1="711.2" y1="387" x2="720.8" y2="387" stroke="#1d4ed8" stroke-width="2.5"/>
+  <circle cx="720.8" cy="387" r="4.5" fill="#1d4ed8"/>
+  <text x="868" y="390.5" class="val" fill="#1d4ed8">3.2%</text>
+  <line x1="711.2" y1="404" x2="728.0" y2="404" stroke="#0f766e" stroke-width="2.5"/>
+  <circle cx="728.0" cy="404" r="4.5" fill="#0f766e"/>
+  <text x="868" y="407.5" class="val" fill="#0f766e">3.3% W10</text>
+  <text x="736.0" y="451" text-anchor="middle" class="axis">Ratio Relative to Post 1 Claim (1.0x = exact match)</text>
+  <text x="518" y="476" class="note">Confirmed Target #17 in STScI JWST Cycle 4 GO 8301 (warm M-dwarf debris disk).</text>
+  <circle cx="38" cy="500" r="4" fill="#dc2626"/><text x="48" y="504" class="tick">Post 1 Claim (1.0x ref)</text>
+  <circle cx="195" cy="500" r="4" fill="#1d4ed8"/><text x="205" y="504" class="tick">Live Gaia/AllWISE Monochromatic BB</text>
+  <circle cx="422" cy="500" r="4" fill="#0f766e"/><text x="432" y="504" class="tick">True Wright (2010) Table 1 / Literature</text>
+  <text x="26" y="520" class="foot">Sources: ESA Gaia DR3, 2MASS, AllWISE; STScI JWST GO 8301 (8301.pdf, PI I. Song); Wright+2010 (AJ 140, 1868); Korn+2026 (arXiv:2607.25701).</text>
+</svg>

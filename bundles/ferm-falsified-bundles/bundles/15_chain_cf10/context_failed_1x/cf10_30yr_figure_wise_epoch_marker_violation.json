@@ -1,0 +1,25 @@
+{
+  "bucket": "context_failed_1x",
+  "bundle_id": "15_chain_cf10",
+  "certifies_zero_unknowns": false,
+  "claim_id": "cf10_30yr_figure_wise_epoch_marker_violation",
+  "counterfactual_pairs_tested": 1,
+  "metrics": {
+    "frozen_script_bug_disclosure": "Frozen strict cyan mask (R<90 & G>180 & B>200) clipped Star #1's yellow-bg W3/W4 rings to 9 & 5 px (<15), inverting wise_panels_with_cyan==8 to False.",
+    "optical_panels_compliant": 8,
+    "star1_ls_dr10_cyan_offset_px": [
+      -7.8,
+      4.5
+    ],
+    "star1_wise_w3_cyan_px_count": 206,
+    "star1_wise_w4_cyan_px_count": 187,
+    "total_panels": 16,
+    "wise_panels_cyan_only_at_2010_center": 8,
+    "wise_panels_total": 8,
+    "wise_panels_with_red_2010": 0
+  },
+  "schema": "ferm_counterfactual_record/v1",
+  "scope_limit": "Context-failed 1x via explicit Author \u2260 Auditor downgrade of C08: all 8/8 optical panels (DSS2 + LS-DR10) use genuine archival cutouts with accurate Gaia DR3 PM vectors, but 0/8 WISE W3/W4 panels plot the legend's RED 2010 circle and 8/8 plot ONLY a CYAN circle at the 2010 center (dx ~ 0, dy ~ 0). Maybe in another version of the plotting script the epoch markers match the legend; we cannot know from this figure.",
+  "stamp": "[x] 1x",
+  "verdict": "FALSIFIED"
+}

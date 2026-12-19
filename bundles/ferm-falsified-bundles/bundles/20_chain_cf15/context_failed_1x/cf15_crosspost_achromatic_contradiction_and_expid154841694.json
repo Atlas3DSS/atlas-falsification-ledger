@@ -1,0 +1,35 @@
+{
+  "bucket": "context_failed_1x",
+  "bundle_id": "20_chain_cf15",
+  "certifies_zero_unknowns": false,
+  "claim_id": "cf15_crosspost_achromatic_contradiction_and_expid154841694",
+  "counterfactual_pairs_tested": 1,
+  "cross_post_contradiction": {
+    "post3_claim": "stronger in blue (9.9% BP > 8.1% G > 7.5% RP)",
+    "post3_utc": "2026-12-12T22:14:20Z",
+    "post4_claim": "almost perfectly achromatic (std_g = 0.111, std_r = 0.111) -> opaque material",
+    "post4_utc": "2026-12-12T22:20:53Z",
+    "resolution": "Post 3's chromaticity was real; Post 4's achromaticity was induced by 1 corrupted ZTF frame (expid 154841694)."
+  },
+  "metrics": {
+    "atlas_rms_c_over_o": 1.582,
+    "deming_dg_dr": 1.2669,
+    "deming_dg_dr_30d_ci_lo": 1.22,
+    "gaia_v_bp_over_rp_post3": 1.328,
+    "neowise_arm4_lockstep_drops_of_86": 0,
+    "neowise_w1_flux_drop_pct": 1.96,
+    "neowise_w1_over_r_ratio": 0.1377,
+    "neowise_w2_flux_drop_pct": 0.73,
+    "neowise_w2_over_r_ratio": 0.0512,
+    "same_ccd_controls_dropped_on_expid154841694": 2,
+    "std_zg_clean": 0.11084,
+    "std_zi_clean": 0.07007,
+    "std_zr_clean": 0.08911,
+    "std_zr_inflated_analytic": 0.1112,
+    "std_zr_with_expid154841694": 0.11119
+  },
+  "schema": "ferm_counterfactual_record/v1",
+  "scope_limit": "Context-failed 1x across four independent observatories (ZTF DR23, ATLAS, Gaia DR3, NEOWISE-R) and cross-post internal consistency: Post 4's std_g = std_r = 0.111 equality was an artifact of ONE unflagged bad-PSF frame (expid 154841694, dropping two same-CCD control stars by +2.40 and +1.70 mag; exact 1-outlier variance formula inflates target std_zr from 0.0891 to 0.1112); true clean ZTF stds are 0.1108 / 0.0891 / 0.0701, Deming dg/dr = 1.267 (30d-block 95% CI [1.220, 1.329], >6 sigma above 1.0), ATLAS rms_c/rms_o = 1.58, Gaia DR3 BP/RP = 1.328 (Post 3's own metric), and NEOWISE W1/W2 is nearly flat (-1.96% / -0.73%, 0/86 lockstep drops). Opaque achromatic screens are ruled out in favor of micron-scale dust (R_V ~ 4-5). Maybe in another star opaque occulters exist; this star is strongly chromatic.",
+  "stamp": "[x] 1x",
+  "verdict": "FALSIFIED"
+}

@@ -1,0 +1,34 @@
+{
+  "bucket": "context_failed_1x",
+  "bundle_id": "07_chain_cf02",
+  "certifies_zero_unknowns": false,
+  "claim_id": "cf02_mdwarf_nir_planck_photosphere_bias",
+  "counterfactual_pairs_tested": 1,
+  "failed_predicates": {
+    "gamma_within_35pct": false,
+    "mdwarf_pop_hit_rate_ge_50pct": false,
+    "teff_within_150k": false,
+    "w3_snr_ge_3": false
+  },
+  "metrics": {
+    "arm2_empirical_iqr_mag": 0.147,
+    "arm2_empirical_ks_0p42_hit_rate": 0.844,
+    "arm2_single_bb_hit_rate": 0.232,
+    "arm2_single_bb_iqr_mag": 0.52,
+    "cand_i_gamma_claimed_pct": 6.3,
+    "cand_i_gamma_rel_error": 0.4945,
+    "cand_i_gamma_true_wright2010_pct": 12.464,
+    "cand_i_l_ir_lstar_claimed_pct": 6.72,
+    "cand_i_l_ir_lstar_true_wright2010_pct": 14.24,
+    "cand_i_t_claimed_k": 3900.0,
+    "cand_i_t_error_k": 572.9,
+    "cand_i_t_error_vs_korn2026_k": 646.0,
+    "cand_i_t_gaia_k": 3327.1,
+    "cand_i_w3_snr": 2.42,
+    "stefan_boltzmann_t4_factor": 1.888
+  },
+  "schema": "ferm_counterfactual_record/v1",
+  "scope_limit": "Context-failed 1x in this tested context (cool M-dwarf photospheres affected by the 1.6 um H- opacity minimum, Candidate I Gaia DR3 3854090071297359616, and n = 500 Gaia DR3 x AllWISE M-dwarfs); near-IR blackbody fits remain closer on hotter FGK stars with weak molecular absorption. Maybe in another context it works; we cannot know from here.",
+  "stamp": "[x] 1x",
+  "verdict": "FALSIFIED"
+}

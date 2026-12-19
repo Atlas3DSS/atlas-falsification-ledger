@@ -1,0 +1,24 @@
+{
+  "bucket": "context_failed_1x",
+  "bundle_id": "09_chain_cf04",
+  "certifies_zero_unknowns": false,
+  "claim_id": "cf04_hephaistos_10star_resolution_accounting",
+  "counterfactual_pairs_tested": 1,
+  "de_morgan_split": {
+    "all_other_eight_definitively_resolved": "FALSIFIED (only 3/10 G, D, E definitively resolved; A, H, J marginal/suggestive; B, C archival only)",
+    "zero_archival_flags_is_two_F_and_I": "CONFIRMED (F, I)"
+  },
+  "metrics": {
+    "claimed_unresolved_count": 2,
+    "definitively_resolved_count": 3,
+    "lacking_definitive_resolution_count": 7,
+    "significant_archival_count": 2,
+    "suggestive_or_marginal_archival_count": 3,
+    "total_cohort": 10,
+    "zero_archival_flags_count": 2
+  },
+  "schema": "ferm_counterfactual_record/v1",
+  "scope_limit": "Context-failed 1x in this tested context (Project Hephaistos 10-star A-J literature record through July 2026: arXiv:2501.05152, 2607.03619, 2607.09460, 2607.25701); F and I are strictly the 2 candidates with zero archival flags in Ren+2026, not the only 2 unresolved stars overall (7/10 lack definitive VLBI/JWST confirmation). Maybe in another context (if all archival flags are later confirmed) it works; we cannot know from here.",
+  "stamp": "[x] 1x",
+  "verdict": "FALSIFIED"
+}

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 540" width="980" height="540">
+  <style>
+    text { font-family: 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif; }
+    .title { font-size: 15px; font-weight: 700; fill: #0f172a; }
+    .sub { font-size: 11px; fill: #475569; }
+    .ptitle { font-size: 12.2px; font-weight: 700; fill: #1e293b; }
+    .axis { font-size: 10.5px; font-weight: 700; fill: #334155; }
+    .tick { font-size: 10px; fill: #475569; }
+    .val { font-size: 9.8px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 9.4px; fill: #475569; }
+    .foot { font-size: 9.2px; fill: #64748b; }
+  </style>
+  <rect width="980" height="540" fill="#ffffff"/>
+  <rect x="8" y="8" width="964" height="524" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="26" y="34" class="title">CF12: Gaia RUWE = 0.993 Close-Binary Astrometric Blind Spot at 105.5 pc</text>
+  <text x="26" y="52" class="sub">RUWE &lt;= 1.05 beats a 50% dummy overall (81%), yet leaks 59.7% of P &lt;= 10 d, 69.4% of P &lt;= 5 d, &amp; 29.3% of q &gt;= 0.95 binaries</text>
+  <rect x="822" y="18" width="134" height="26" rx="13" fill="#fef2f2" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="889" y="35" text-anchor="middle" font-size="11" font-weight="700" fill="#b91c1c">FALSIFIED [x] 1x</text>
+  <rect x="24" y="68" width="490" height="422" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="38" y="90" class="ptitle">A. Binary False-Single Leakage at RUWE &lt;= 1.05 (d = 105.5 pc)</text>
+  <text x="38" y="106" class="note">arm4 (n=500) + Keplerian wobble: P=5 d (0.13 mas), q=0.98 (0.05 mas)</text>
+  <line x1="90" y1="414.0" x2="492" y2="414.0" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="82" y="418.0" text-anchor="end" class="tick">0%</text>
+  <line x1="90" y1="344.0" x2="492" y2="344.0" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="82" y="348.0" text-anchor="end" class="tick">20%</text>
+  <line x1="90" y1="274.0" x2="492" y2="274.0" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="82" y="278.0" text-anchor="end" class="tick">40%</text>
+  <line x1="90" y1="204.0" x2="492" y2="204.0" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="82" y="208.0" text-anchor="end" class="tick">60%</text>
+  <line x1="90" y1="134.0" x2="492" y2="134.0" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="82" y="138.0" text-anchor="end" class="tick">80%</text>
+  <rect x="112.2" y="338.4" width="56" height="75.6" rx="4" fill="#d97706"/>
+  <text x="140.2" y="332.4" text-anchor="middle" class="val" fill="#d97706">21.6%</text>
+  <text x="140.2" y="430" text-anchor="middle" class="tick">All Binaries</text>
+  <text x="140.2" y="443" text-anchor="middle" class="tick">(arm4 pool)</text>
+  <rect x="212.8" y="311.4" width="56" height="102.6" rx="4" fill="#d97706"/>
+  <text x="240.8" y="305.4" text-anchor="middle" class="val" fill="#d97706">29.3%</text>
+  <text x="240.8" y="430" text-anchor="middle" class="tick">Equal-Mass</text>
+  <text x="240.8" y="443" text-anchor="middle" class="tick">(q &gt;= 0.95)</text>
+  <rect x="313.2" y="205.0" width="56" height="209.0" rx="4" fill="#dc2626"/>
+  <text x="341.2" y="199.0" text-anchor="middle" class="val" fill="#dc2626">59.7%</text>
+  <text x="341.2" y="430" text-anchor="middle" class="tick">Close Orbit</text>
+  <text x="341.2" y="443" text-anchor="middle" class="tick">(P &lt;= 10 d)</text>
+  <rect x="413.8" y="171.1" width="56" height="242.9" rx="4" fill="#dc2626"/>
+  <text x="441.8" y="165.1" text-anchor="middle" class="val" fill="#dc2626">69.4%</text>
+  <text x="441.8" y="430" text-anchor="middle" class="tick">Tight Orbit</text>
+  <text x="441.8" y="443" text-anchor="middle" class="tick">(P &lt;= 5 d)</text>
+  <line x1="90" y1="379.0" x2="492" y2="379.0" stroke="#0f766e" stroke-dasharray="5,4" stroke-width="1.3"/>
+  <rect x="336.0" y="362.0" width="152" height="14" rx="3" fill="#ffffff" stroke="#99f6e4" stroke-width="0.8"/>
+  <text x="484.0" y="372.5" text-anchor="end" font-size="9.1" font-weight="700" fill="#0f766e">10% certification ceiling</text>
+  <line x1="90" y1="414" x2="492" y2="414" stroke="#334155" stroke-width="1.2"/>
+  <line x1="90" y1="134" x2="90" y2="414" stroke="#334155" stroke-width="1.2"/>
+  <text x="48" y="274.0" text-anchor="middle" class="axis" transform="rotate(-90 48 274.0)">True Binaries Passing RUWE &lt;= 1.05 (%)</text>
+  <text x="38" y="476" class="note">Raw Post 3 C03 routed survived/ on general arm4 (81%, p=1.1e-22); certification fails.</text>
+  <rect x="530" y="68" width="426" height="422" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="544" y="90" class="ptitle">B. Target Archival Checklist (Gaia 1227155036451758208)</text>
+  <text x="544" y="106" class="note">Quiet archival diagnostics vs. unresolved youth/close-binary tensions</text>
+  <rect x="544" y="120" width="398" height="40" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="554" y="135" font-size="10" font-weight="700" fill="#0f172a">RUWE = 0.9925, NSS = 0</text>
+  <text x="932" y="135" text-anchor="end" font-size="8.8" font-weight="700" fill="#0f766e">PASSES ASTROMETRIC CUT</text>
+  <text x="554" y="151" class="note">Rules out intermediate orbits; blind to P&lt;=10d / q~1</text>
+  <rect x="544" y="167" width="398" height="40" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="554" y="182" font-size="10" font-weight="700" fill="#0f172a">Gaia DR2/DR3 RV (-0.01 vs +2.2)</text>
+  <text x="932" y="182" text-anchor="end" font-size="8.8" font-weight="700" fill="#0f766e">NO LARGE RV JUMP</text>
+  <text x="554" y="198" class="note">Consistent within 1 sigma (only 2 sparse epochs)</text>
+  <rect x="544" y="214" width="398" height="40" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="554" y="229" font-size="10" font-weight="700" fill="#0f172a">ROSAT 2RXS = 0, GALEX = 0</text>
+  <text x="932" y="229" text-anchor="end" font-size="8.8" font-weight="700" fill="#0f766e">NO STRONG X-RAY / UV</text>
+  <text x="554" y="245" class="note">Argues against extreme young T Tauri accretion</text>
+  <rect x="544" y="261" width="398" height="40" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="554" y="276" font-size="10" font-weight="700" fill="#0f172a">H-alpha EW = -0.05 +/- 0.09 nm</text>
+  <text x="932" y="276" text-anchor="end" font-size="8.8" font-weight="700" fill="#0f766e">QUIET CHROMOSPHERE</text>
+  <text x="554" y="292" class="note">Consistent with zero strong H-alpha emission</text>
+  <rect x="544" y="308" width="398" height="40" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="554" y="323" font-size="10" font-weight="700" fill="#0f172a">Gaia v_g = 8.11% (Barber+2023)</text>
+  <text x="932" y="323" text-anchor="end" font-size="8.8" font-weight="700" fill="#d97706">YOUTH / ACTIVITY PROXY</text>
+  <text x="554" y="339" class="note">High Gaia scatter scales inversely with age (~t^-0.4)</text>
+  <rect x="544" y="355" width="398" height="40" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="554" y="370" font-size="10" font-weight="700" fill="#0f172a">Gaia vbroad = 12.38 km/s</text>
+  <text x="932" y="370" text-anchor="end" font-size="8.8" font-weight="700" fill="#dc2626">FAST ROTATION TENSION</text>
+  <text x="554" y="386" class="note">Fast rotator for a mature K9V/M0V; favors ~20-100 Myr</text>
+  <rect x="544" y="402" width="398" height="40" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="554" y="417" font-size="10" font-weight="700" fill="#0f172a">Optical spectra (Li 6708 A)</text>
+  <text x="932" y="417" text-anchor="end" font-size="8.8" font-weight="700" fill="#dc2626">MISSING (0 SPECTRA)</text>
+  <text x="554" y="433" class="note">Required for age &amp; multi-epoch RV binary elimination</text>
+  <text x="544" y="464" class="note">Thin-disk UVW: |V_helio|=22.7 km/s, V_LSR=34.6 km/s, z=+96.5 pc</text>
+  <text x="544" y="478" class="note">(compatible with both mature field stars and young ~20-100 Myr dwarfs).</text>
+  <text x="26" y="516" class="foot">Sources: Belokurov et al. (2020, MNRAS 496, 1922, DOI: 10.1093/mnras/staa1522); Barber &amp; Mann (2023, ApJ 953, 127, DOI: 10.3847/1538-4357/ace044); ESA Gaia DR3.</text>
+</svg>

@@ -1,0 +1,120 @@
+{
+  "id": "EXPERIMENT_3C_EMBARRASS_VIA_FLEX",
+  "experiment_designation": "EXPERIMENT_3C",
+  "nickname": "embarrass_via_the_flex",
+  "status": "PRE_REGISTERED_CONDITIONAL_ON_EXPERIMENT_2_CLOSEOUT",
+  "rule_0_recursive_blind_hostile_lit_review": {
+    "required_before_any_glass_or_claim": true,
+    "all_blind": true,
+    "pass_1_kill_hard_falsies": "Hostile prior-art + internal-falsification review BEFORE asking or running any test so we never spend compute re-asking questions already hard-falsified under identical boundary conditions unless a verified regime/architecture delta distinguishes the test.",
+    "pass_2_recursive_blind_seam_hunt": "In the same Step-0 review, independent blind agents actively hunt shared seams and compound partial truths across published prior art + internal bundles and emit testable PVF-T seam hypotheses right at Step 0.",
+    "depth_and_fanout_limiter": "Two-sided hard limiter via frm_review_budget.py (fail-closed on both ends): upper bound caps recursion depth <= 2 and fan-out against combinatorial blowup; lower/output Monkey Bound caps context and deliverable size to a minimal-viable human-legible graph against context rot."
+  },
+  "created_utc": "2026-12-13T18:16:00+00:00",
+  "trigger_precondition": {
+    "depends_on": "EXPERIMENT_2_AUDIT_CLOSEOUT",
+    "compute_policy": "LOCAL_ONLY_ZERO_VAST_SPEND_VIA_LOCAL_SCHEDULER",
+    "hardware_targets": [
+      "local_sm70_32gb_gpu",
+      "local_sm120a_rtx_pro_6000_blackwell_96gb"
+    ]
+  },
+  "trigger_artifact": {
+    "x_post_url": "https://x.com/unbug/status/2132171249849975293",
+    "author_handle": "@unbug",
+    "claimed_setup": "Strata running NVIDIA Qwen3.8-Flash NVFP4 combined with Unsloth BF16 PLE + mouse-following eyes UI",
+    "core_epistemic_rule": "High-information environment: never accept an unexplained delta. Measure and attribute every causal source of quality, speed, VRAM, RSS, and logit divergence, then rotate symmetrically to expose shared compound seams that break BOTH stacks."
+  },
+  "already_verified_atlas_baseline_anchors": {
+    "live_ple_overlay_report": "<local-results>/atlas_ingine_live_ple_overlay_1283/REPORT_1283.md",
+    "live_ple_overlay_verdict": "r4 PASS 6/6 on 1x sm_70 32GB GPU + sm_120a Blackwell build (19.07 GiB mmapped PLE behind 256 MiB host cache, 11.57/23.57 GiB peak VRAM, 39,277 active evictions with 0/3,973,120 FP32 logit diffs, live atomic POST/GET/DELETE /v1/ple-overlay + /export, 0 base edits, blind 24/24 SQLite Verified Ledger + 6/6 tamper fail-closed, digit-trigram suffix collision 443==8443 already proven)",
+    "localmaxxing_atlas_vs_unsloth_report": "<local-results>/localmaxxing_mtp_lazyple_1336/REPORT_1336.md",
+    "localmaxxing_verdict": "Atlas3D vs Unsloth Dynamic v3.1 on Qwen4-35B-A3B sm_70: causal header attribution of blk.40 MTP MoE protection (+82.5 MiB), Atlas-Q4_K_M fastest (109.34 tok/s) & lowest KLD (0.0592 nats, 90.36% Top-1) & 2,915 MiB RSS (--no-host)",
+    "omni_stack": "<local-results>/mv_human_first_omni_20261212/",
+    "dec12_wide_modality_and_cross_engine_inputs_wired_in": {
+      "status": "LANDED_ON_DISK_GATE0_FORENSIC_SOURCE_AUDITS_AWAITING_3C_GLASS_EXECUTION",
+      "assume_nothing_do_both_rule": "NEVER assume Gate-0 forensic predictions match glass. Measure BOTH on real GPU glass: (1) pre-Dec-12 baseline vs post-Dec-12 wired contracts (exact empirical before->after delta), and (2) BOTH Gate-0 survivors AND explicit falsification controls across Text/PLE/Quant + Image/Video/Joint-AV/Audio Plato's Key + 14-engine seams.",
+      "cross_modality_diffusion_synthesis": "<gate0-cross-modality-diffusion-synthesis>",
+      "quant_intersection_atlas_x_unsloth": "<gate0-quant-intersection-audit>",
+      "cross_engine_seams_14_engines": "<gate0-14-engine-seam-audit>",
+      "plato_key_av_image_audio_contracts": "<gate0-plato-key-av-audio-contracts>",
+      "hsi_omni_seams": "<gate0-hsi-omni-spec>"
+    },
+    "not_yet_measured_on_glass": "NVIDIA Qwen3.8-Flash NVFP4 specifically paired with Unsloth BF16 PLE inside atlas-ingine vs StrataEngine & Project Maya, plus live GPU glass verification of the Dec 12 Gate-0 cross-modality/Plato-Key/14-engine seam survivors"
+  },
+  "mandatory_external_baselines_policy": {
+    "baseline_comparator_policy": "Include at least two external baselines with verified measurements, preferably StrataEngine and Project Maya, plus upstream llama.cpp / Unsloth GGUF / vLLM where measured. Explicitly label all differences in hardware, workload, KV precision, context length, MTP, and sampler settings.",
+    "required_comparators": [
+      "Atlas3DSS/atlas-ingine (FP8/NVFP4/BF16-PLE + live .pleovl + Verified Ledger + Omni)",
+      "StrataEngine (NVIDIA Qwen3.8-Flash NVFP4 + Unsloth BF16 PLE)",
+      "Project Maya (verified comparator baseline)",
+      "Upstream llama.cpp / Unsloth GGUF reference (where applicable)"
+    ]
+  },
+  "phase_1_high_info_delta_attribution": {
+    "goal": "Reproduce @unbug's NVIDIA Qwen3.8-Flash NVFP4 + Unsloth BF16 PLE setup cleanly on local silicon and decompose 100% of any quality/speed/memory delta — zero unexplained residual.",
+    "required_decompositions": [
+      "Read-only tensor & header audit: exact dtypes, block scales, PLE shard layout, router/norm/MTP tensor protection across NVIDIA NVFP4, Unsloth BF16 PLE, StrataEngine, and Atlas builds",
+      "Isolated PLE-precision ablation on identical base trunk: BF16 PLE vs FP8 PLE vs Q8_0/Q4_K PLE (full-vocab FP32 per-token KLD, p95/p99 tail KLD, Top-1% flip rate, rare/long-tail token sensitivity)",
+      "Isolated trunk-precision ablation on identical PLE table: NVFP4 experts vs FP8 vs Q4_K_M/IQ4_XS vs BF16 anchor",
+      "Runtime/kernel/memory ablation: Strata RAM<->VRAM streaming vs atlas-ingine paged-PLE drawer (--ple-cache-mb 1 vs 256) vs llama.cpp lazy mmap/dio + MTP (cold vs warm tok/s, peak VRAM, peak RSS, J/tok, J/solve)",
+      "Confound audit: exact prompt template, thinking/reasoning toggle, greedy vs sampled decoding, KV cache dtype"
+    ]
+  },
+  "phase_2_symmetric_pvft_shared_seam_breaker": {
+    "goal": "Rotate symmetrically across BOTH Unsloth/Strata BF16-PLE+NVFP4 AND Atlas atlas-ingine to prove where bullshit bubbles over every shared seam and compound truth — breaking BOTH stacks wherever shared seams exist.",
+    "symmetric_pvft_suites": [
+      {
+        "id": "SEAM_1_PRELOOKUP_NGRAM_COLLISION",
+        "hypothesis": "Digit-trigram / suffix collisions ('443' vs '8443', numeric IDs, code tokens) live upstream of PLE quantization and therefore break Unsloth BF16 PLE identically to FP8 PLE."
+      },
+      {
+        "id": "SEAM_2_COMPOUND_QUANT_SATURATION",
+        "hypothesis": "Test where BF16 PLE residual precision gains survive through NVFP4 MoE experts vs where NVFP4 block-scale quantization noise saturates or drowns out BF16 PLE."
+      },
+      {
+        "id": "SEAM_3_MUTABLE_STATE_AND_ROUTING_VS_RECALL",
+        "hypothesis": "Static BF16 PLE cannot store mutable canonical facts; raw PLE overlay shifts routing without guaranteeing factual recall ([A5] unrelated-donor control); test where SQLite SHA-256 Verified Ledger survives (24/24, 0 hallucinations) AND adversarially fuzz our own Ledger/parser seam."
+      },
+      {
+        "id": "SEAM_4_EVICTION_OFFLOAD_PRECISION_AND_CLIFF",
+        "hypothesis": "Stress-test active evictions, RAM<->VRAM thrash, and 12/24/32/96 GB caps on BOTH stacks for silent latency cliffs, RSS blowups, or non-deterministic logit drift."
+      },
+      {
+        "id": "SEAM_5_METRIC_AND_BENCHMARK_CONFOUNDS",
+        "hypothesis": "Test where WikiText-2 PPL masks tail KLD spikes, where short-prompt tok/s masks long-context degradation, and where selective benchmark cherries hide multi-cell regressions."
+      }
+    ]
+  },
+  "handoff_to_experiment_3d": {
+    "designation": "EXPERIMENT_3D",
+    "charter_path": "prereg_charters/EXPERIMENT_3D_UNMOORED_ORTHOGONAL_PROBES_CHARTER.json",
+    "note": "Unmoored-POV random orthogonal seam probes kicked off each Phase-2 seam split cleanly into standalone Experiment 3.D."
+  },
+  "phase_3_hard_flex_public_package": {
+    "goal": "Embarrass via the flex: publish BOTH every shared fail seam that breaks both stacks AND every verified Atlas glass win so public scrutiny either surprises everyone or exposes deeper invisible seams we did not know existed.",
+    "evil_mirror_twin_symmetry_gate": {
+      "rule": "Top-of-stack boldness paired with mandatory blind self-negation (zero ego at t=0; bold claims allowed ONLY at the top of a verified falsification climb, immediately locked blind against an Evil Mirror Twin).",
+      "protocol": [
+        "1. Author emits explicit, falsifiable bold claims at the top of the stack and freezes them in BOLD_CLAIMS_MANIFEST.json.",
+        "2. Immediately emit the exact Evil Mirror Twin negation of every bold claim in EVIL_TWIN_NEGATIONS_MANIFEST.json (trying hard from the same peak to falsify every bold claim).",
+        "3. Before execution, freeze pre-run proper-scoring calibration pairs (p_0(S) baseline prior, q_author(S) stated confidence, explicit downside retraction stake) for every claim S.",
+        "4. Seal BOTH manifests BEFORE execution: the claim author CANNOT touch the verification harness/code or inspect intermediate outputs.",
+        "5. Independent deterministic runner + fresh Hostile Auditor (Author != Auditor, 0 CRIT / 0 MOD) evaluate both manifests on glass and score outcomes strictly via proper scoring rules (log-score, Brier score, and e-value wealth L(S)/L(not S)) to separate genuine low-prior signal (net wealth > 1) from overconfident miscalibration (net wealth < 1); only what survives the machine comes down off the mountain."
+      ]
+    },
+    "deliverables": [
+      "Minimal Viable Human-First Omni live over atlas-ingine (live atomic POST/DELETE /v1/ple-overlay, 0-diff restore, SHA-256 SQLite Verified Ledger, fail-closed interlocks, frm-tools gates, real NASA/ESA/ZTF expid 154841694 forensic repro, plus an original interactive monkey-on-a-bike eating a banana visual nod — monkey, not a bird!)",
+      "Side-by-side audited comparison matrix & plots (atlas-ingine vs StrataEngine vs Project Maya vs llama.cpp/Unsloth, exact hardware/settings labeled)",
+      "Symmetric PVF-T shared-seam breaker repo/bundle + full reproduction commands + SHA256SUMS.txt",
+      "Mandatory Fresh Hostile Pre-Flex Auditor (Author != Auditor, 0 CRIT / 0 MOD) BEFORE any public post or release"
+    ]
+  },
+  "experiment_3_family_index": {
+    "EXPERIMENT_3A": "prereg_charters/POST_EXP2_BLIND_OMNI_EXP1_AUDIT_CHARTER.json",
+    "EXPERIMENT_3B": "prereg_charters/EXPERIMENT_3B_2X2_DYAD_TILE_CHARTER.json",
+    "EXPERIMENT_3C": "prereg_charters/EXPERIMENT_3C_EMBARRASS_VIA_FLEX_CHARTER.json",
+    "EXPERIMENT_3D": "prereg_charters/EXPERIMENT_3D_UNMOORED_ORTHOGONAL_PROBES_CHARTER.json",
+    "EXPERIMENT_3E": "ML Seam-Patching Blueprint (Instrument Bandwidth Gate + Telescoping Wilson Bounds + Foveated Reverse Compound-Seam Patching / Triggered Looping Collar)"
+  }
+}

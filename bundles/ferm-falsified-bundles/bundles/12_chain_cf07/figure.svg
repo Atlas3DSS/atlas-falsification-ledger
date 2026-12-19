@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 540" width="980" height="540">
+  <style>
+    text { font-family: 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif; }
+    .title { font-size: 15px; font-weight: 700; fill: #0f172a; }
+    .sub { font-size: 11px; fill: #475569; }
+    .ptitle { font-size: 12.2px; font-weight: 700; fill: #1e293b; }
+    .axis { font-size: 10.5px; font-weight: 700; fill: #334155; }
+    .tick { font-size: 10px; fill: #475569; }
+    .val { font-size: 9.8px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 9.4px; fill: #475569; }
+    .foot { font-size: 9.2px; fill: #64748b; }
+  </style>
+  <rect width="980" height="540" fill="#ffffff"/>
+  <rect x="8" y="8" width="964" height="524" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="26" y="34" class="title">CF07: Catalog-Clean AllWISE Dust-Wall &amp; Cirrus Photobombers (#1, #4)</text>
+  <text x="26" y="52" class="sub">4/4 stars clear AAAB/0000/ext=0 and M2-M4 catalog screens; unWISE/IRAS cutouts confirm extended dust walls on #1 &amp; #4</text>
+  <rect x="836" y="18" width="120" height="26" rx="13" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.2"/>
+  <text x="896" y="35" text-anchor="middle" font-size="11" font-weight="700" fill="#0f766e">SURVIVED</text>
+  <rect x="24" y="68" width="466" height="422" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="38" y="90" class="ptitle">A. Galactic Dust &amp; unWISE W4 Diffuse Fraction (#1-#4)</text>
+  <text x="38" y="106" class="note">All 4 pass AllWISE AAAB/0000/ext=0; #1 &amp; #4 sit in &gt;=17 MJy/sr dust clouds</text>
+  <line x1="90" y1="406.0" x2="466" y2="406.0" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="82" y="410.0" text-anchor="end" class="tick">0</text>
+  <line x1="90" y1="351.6" x2="466" y2="351.6" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="82" y="355.6" text-anchor="end" class="tick">5</text>
+  <line x1="90" y1="297.2" x2="466" y2="297.2" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="82" y="301.2" text-anchor="end" class="tick">10</text>
+  <line x1="90" y1="242.8" x2="466" y2="242.8" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="82" y="246.8" text-anchor="end" class="tick">15</text>
+  <line x1="90" y1="188.4" x2="466" y2="188.4" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="82" y="192.4" text-anchor="end" class="tick">20</text>
+  <line x1="90" y1="134.0" x2="466" y2="134.0" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="82" y="138.0" text-anchor="end" class="tick">25</text>
+  <rect x="111.0" y="220.6" width="52" height="185.4" rx="4" fill="#0f766e"/>
+  <text x="137.0" y="203.6" text-anchor="middle" class="val" fill="#0f766e">17.0 MJy/sr</text>
+  <text x="137.0" y="215.6" text-anchor="middle" font-size="8.8" fill="#334155">E(B-V)=0.40</text>
+  <text x="137.0" y="421" text-anchor="middle" class="axis">Star #1</text>
+  <text x="137.0" y="434" text-anchor="middle" class="note">f_ann=0.58</text>
+  <text x="137.0" y="446" text-anchor="middle" class="note">ctr=0.26 IQR</text>
+  <rect x="205.0" y="377.8" width="52" height="28.2" rx="4" fill="#64748b"/>
+  <text x="231.0" y="360.8" text-anchor="middle" class="val" fill="#64748b">2.6 MJy/sr</text>
+  <text x="231.0" y="372.8" text-anchor="middle" font-size="8.8" fill="#334155">E(B-V)=0.05</text>
+  <text x="231.0" y="421" text-anchor="middle" class="axis">Star #2</text>
+  <text x="231.0" y="434" text-anchor="middle" class="note">f_ann=0.28</text>
+  <text x="231.0" y="446" text-anchor="middle" class="note">ctr=1.89 IQR</text>
+  <rect x="299.0" y="354.0" width="52" height="52.0" rx="4" fill="#64748b"/>
+  <text x="325.0" y="337.0" text-anchor="middle" class="val" fill="#64748b">4.8 MJy/sr</text>
+  <text x="325.0" y="349.0" text-anchor="middle" font-size="8.8" fill="#334155">E(B-V)=0.10</text>
+  <text x="325.0" y="421" text-anchor="middle" class="axis">Star #3</text>
+  <text x="325.0" y="434" text-anchor="middle" class="note">f_ann=0.82</text>
+  <text x="325.0" y="446" text-anchor="middle" class="note">ctr=-0.34 IQR</text>
+  <rect x="393.0" y="187.2" width="52" height="218.8" rx="4" fill="#0f766e"/>
+  <text x="419.0" y="170.2" text-anchor="middle" class="val" fill="#0f766e">20.1 MJy/sr</text>
+  <text x="419.0" y="182.2" text-anchor="middle" font-size="8.8" fill="#334155">E(B-V)=0.31</text>
+  <text x="419.0" y="421" text-anchor="middle" class="axis">Star #4</text>
+  <text x="419.0" y="434" text-anchor="middle" class="note">f_ann=0.58</text>
+  <text x="419.0" y="446" text-anchor="middle" class="note">ctr=0.59 IQR</text>
+  <line x1="90" y1="242.8" x2="466" y2="242.8" stroke="#0f766e" stroke-dasharray="5,4" stroke-width="1.3"/>
+  <rect x="182.0" y="225.8" width="192" height="14" rx="3" fill="#ffffff" stroke="#99f6e4" stroke-width="0.8"/>
+  <text x="278.0" y="236.3" text-anchor="middle" font-size="9.1" font-weight="700" fill="#0f766e">15 MJy/sr high-cirrus threshold</text>
+  <line x1="90" y1="406" x2="466" y2="406" stroke="#334155" stroke-width="1.2"/>
+  <line x1="90" y1="134" x2="90" y2="406" stroke="#334155" stroke-width="1.2"/>
+  <text x="46" y="270.0" text-anchor="middle" class="axis" transform="rotate(-90 46 270.0)">IRAS 100 um Background (MJy/sr)</text>
+  <text x="38" y="476" class="note">Star #1 PM=157.4 mas/yr (4.72"/30 yr); Star #4 has optical-less cirrus knot at 8.25".</text>
+  <rect x="506" y="68" width="450" height="422" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="520" y="90" class="ptitle">B. Why Image-Level Cutouts Are Required (n = 600 + Lit)</text>
+  <text x="520" y="106" class="note">Catalog-only screens leak M-dwarf W4 artifacts and pass 4/4 Post 2 targets</text>
+  <line x1="684.0" y1="122" x2="684.0" y2="408" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="684.0" y="424" text-anchor="middle" class="tick">0%</text>
+  <line x1="737.5" y1="122" x2="737.5" y2="408" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="737.5" y="424" text-anchor="middle" class="tick">25%</text>
+  <line x1="791.0" y1="122" x2="791.0" y2="408" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="791.0" y="424" text-anchor="middle" class="tick">50%</text>
+  <line x1="844.5" y1="122" x2="844.5" y2="408" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="844.5" y="424" text-anchor="middle" class="tick">75%</text>
+  <line x1="898.0" y1="122" x2="898.0" y2="408" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="898.0" y="424" text-anchor="middle" class="tick">100%</text>
+  <line x1="684" y1="122" x2="684" y2="408" stroke="#334155" stroke-width="1.2"/>
+  <text x="676" y="139" text-anchor="end" class="tick">Silverberg+2018 (lit)</text>
+  <text x="676" y="152" text-anchor="end" class="note">M-dwarf W4 FP rate</text>
+  <rect x="684" y="131" width="214.0" height="22" rx="3" fill="#dc2626"/>
+  <text x="892.0" y="146" text-anchor="end" font-size="9.5" font-weight="700" fill="#ffffff">100% (13/13)</text>
+  <text x="676" y="188" text-anchor="end" class="tick">Stratum A (n=500)</text>
+  <text x="676" y="201" text-anchor="end" class="note">Raw W4 artifact rate</text>
+  <rect x="684" y="180" width="211.9" height="22" rx="3" fill="#dc2626"/>
+  <text x="889.9" y="195" text-anchor="end" font-size="9.5" font-weight="700" fill="#ffffff">99.0% (495/500)</text>
+  <text x="676" y="237" text-anchor="end" class="tick">M2 Astrometric Offset</text>
+  <text x="676" y="250" text-anchor="end" class="note">Artifacts missed</text>
+  <rect x="684" y="229" width="211.4" height="22" rx="3" fill="#d97706"/>
+  <text x="889.4" y="244" text-anchor="end" font-size="9.5" font-weight="700" fill="#ffffff">98.8% (489/495)</text>
+  <text x="676" y="286" text-anchor="end" class="tick">M3 W3 SNR &gt;= 5*</text>
+  <text x="676" y="299" text-anchor="end" class="note">Stratum A artifacts pass</text>
+  <rect x="684" y="278" width="143.6" height="22" rx="3" fill="#d97706"/>
+  <text x="821.6" y="293" text-anchor="end" font-size="9.5" font-weight="700" fill="#ffffff">67.1% (332/495)</text>
+  <text x="676" y="335" text-anchor="end" class="tick">Post 2 Targets (#1-#4)</text>
+  <text x="676" y="348" text-anchor="end" class="note">Passing M2/M3 catalog</text>
+  <rect x="684" y="327" width="214.0" height="22" rx="3" fill="#1d4ed8"/>
+  <text x="892.0" y="342" text-anchor="end" font-size="9.5" font-weight="700" fill="#ffffff">100% (4/4 pass)</text>
+  <text x="676" y="384" text-anchor="end" class="tick">M4 RUWE or |b|&lt;30</text>
+  <text x="676" y="397" text-anchor="end" class="note">Clean W4 stars killed</text>
+  <rect x="684" y="376" width="79.4" height="22" rx="3" fill="#64748b"/>
+  <text x="769.4" y="391" class="val" fill="#64748b">37.1% (39/105)</text>
+  <text x="520" y="460" class="note">*M3 audited downgrade: combined Fisher p=8e-17 confounded by Stratum B G&lt;11</text>
+  <text x="520" y="476" class="note">(Stratum A Fisher p=0.179 NS). Star #3 pixel-rounded ctr=-0.34 (-0.72 bilinear).</text>
+  <text x="26" y="516" class="foot">Sources: ESA Gaia DR3, IRSA AllWISE/SFD/IRAS 100 um, unWISE FITS; Cutri+2013; Silverberg et al. (2018, ApJ 868, 43, DOI: 10.3847/1538-4357/aae3e3).</text>
+</svg>

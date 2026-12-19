@@ -1,0 +1,36 @@
+{
+  "bucket": "context_failed_1x",
+  "bundle_id": "17_chain_cf12",
+  "certifies_zero_unknowns": false,
+  "claim_id": "cf12_ruwe_singleness_close_binary_blindspot",
+  "counterfactual_pairs_tested": 1,
+  "de_morgan_split": {
+    "archival_activity_flags_quiet_except_vbroad_and_vg": true,
+    "intermediate_orbit_binary_screen_beats_50pct": true,
+    "post3_raw_c03_routed_survived_on_general_screen": true,
+    "ruwe_certifies_no_close_or_equal_mass_binary": false
+  },
+  "metrics": {
+    "arm4_exact_mcnemar_p": 1.0727474237140353e-22,
+    "arm4_overall_accuracy": 0.81,
+    "arm4_overall_binary_false_single_rate": 0.216,
+    "arm4_single_pass_rate": 0.836,
+    "close_binary_p_le_10d_false_single_rate": 0.597,
+    "close_binary_p_le_5d_false_single_rate": 0.694,
+    "equal_mass_q_ge_0p95_false_single_rate": 0.293,
+    "keplerian_sub_floor_blindspot_confirmed": true,
+    "keplerian_wobble_p100d_q098_mas": 0.0534,
+    "keplerian_wobble_p10d_q05_mas": 0.2096,
+    "keplerian_wobble_p365d_q05_mas": 2.3071,
+    "keplerian_wobble_p5d_q05_mas": 0.132,
+    "target_ruwe": 0.9925,
+    "target_v_g_pct": 8.106,
+    "target_v_helio_km_s": 22.746,
+    "target_v_lsr_km_s": 34.604,
+    "target_vbroad_km_s": 12.38
+  },
+  "schema": "ferm_counterfactual_record/v1",
+  "scope_limit": "Context-failed 1x for certifying physical singleness from RUWE <= 1.05 alone at 105.5 pc. Transparent source-routing disclosure: Post 3's raw report routed C03_mature_single_star_inference to survived/ (with explicit close-binary & zero-spectra caveats) because arm4 cleared its general-orbit binary screen (81.0% vs 50%, p=1.07e-22) and target archival flags are quiet (NSS=0, ROSAT=0, GALEX=0, H-alpha EW=-0.05 nm, heliocentric |V|=22.7 km/s / V_LSR=34.6 km/s). Isolating the stronger certification claim fails: 59.7% of P<=10 d, 69.4% of P<=5 d, and 29.3% of q>=0.95 binaries pass RUWE<=1.05 (analytic Keplerian photocenter wobble 0.13 mas at P=5 d, 0.21 mas at P=10 d, 0.05 mas at q=0.98 vs 2.31 mas at P=365 d), and vbroad=12.38 km/s + v_g=8.11% leave youth/activity open without Li 6708 A spectra.",
+  "stamp": "[x] 1x",
+  "verdict": "FALSIFIED"
+}

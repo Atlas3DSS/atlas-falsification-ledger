@@ -1,0 +1,63 @@
+{
+  "p1_fisher_ood_d12_d2_vs_d1": 1.0,
+  "p1_fisher_pooled_d2_vs_d1": 0.2827,
+  "png_path": "LANDING_VS_LINE_4B_DECONFOUNDED.png",
+  "png_sha256": "a622ad0aad0b4efaef769681e279479d6e7ce33ae70e4c39ea6dc2f65e27abb9",
+  "scope": "STRICTLY_UNBLINDED_FOLD12_4B_AND_E2T6_STOCK_ONLY",
+  "suite_a_ood_d12": [
+    {
+      "d12": "0/24",
+      "d50": 3.852,
+      "id": "D1",
+      "mode": "control_no_hh",
+      "x_pct": 70.0
+    },
+    {
+      "d12": "1/24",
+      "d50": 4.607,
+      "id": "D2",
+      "mode": "fast_add",
+      "x_pct": 58.33
+    }
+  ],
+  "suite_b_ood_d24": [
+    {
+      "d24": "0/24",
+      "d50": 4.517,
+      "fisher_vs_base": 1.0,
+      "id": "D3",
+      "leaked": false,
+      "name": "Mode2 Arm A",
+      "x_pct": 61.67
+    },
+    {
+      "d24": "2/24",
+      "d50": 5.575,
+      "fisher_vs_base": 1.0,
+      "id": "D4",
+      "leaked": true,
+      "name": "C5 Gemma-4",
+      "x_pct": 100.0
+    },
+    {
+      "d24": "2/24",
+      "d50": 6.203,
+      "fisher_vs_base": 1.0,
+      "id": "D5",
+      "leaked": true,
+      "name": "C5 Qwen-4B",
+      "x_pct": 100.0
+    },
+    {
+      "d24": "1/24",
+      "d50": 3.58,
+      "fisher_vs_base": 1.0,
+      "id": "D6",
+      "leaked": false,
+      "name": "Mode2 Arm B",
+      "x_pct": 66.67
+    }
+  ],
+  "zero_blind_vault_access": true,
+  "zero_sealed_holdout_access": true
+}

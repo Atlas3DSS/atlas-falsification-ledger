@@ -1,7 +1,7 @@
 {
-  "schema_version": "atlas-public-falsification-ledger-v2-commit6",
+  "schema_version": "atlas-public-falsification-ledger-v3-consolidated",
   "repository": "Atlas3DSS/atlas-falsification-ledger",
-  "commit_stage": 6,
+  "commit_stage": 7,
   "base_origin_main_commit": "9fea9795d5b9c787b27518e0a1cea612d76e17e3",
   "prior_commit5_baseline_studies": 50,
   "commit6_new_audited_studies": 11,
@@ -3025,5 +3025,639 @@
       "combined_coverage_pct": 99.51,
       "certifies_zero_unknowns": false
     }
-  }
+  },
+  "synced_through": "2026-12-18",
+  "consolidation": {
+    "purpose": "This repository is the single canonical public falsification ledger. Two former standalone repositories are merged here byte for byte at the pinned commits; the standalone repositories remain online and point back here.",
+    "merged_repositories": [
+      {
+        "source": "https://github.com/Atlas3DSS/ferm-falsified-bundles",
+        "pinned_commit": "c2264b061c73e7e7b84d9e56e3706d706c542913",
+        "ledger_path": "bundles/ferm-falsified-bundles/",
+        "files": 184,
+        "byte_identical_to_pinned_commit": true
+      },
+      {
+        "source": "https://github.com/Atlas3DSS/frm-falsified-maybes",
+        "pinned_commit": "f4c10d14ccef4ccdb62c95941bde3aa10ac9befa",
+        "ledger_path": "registries/frm-falsified-maybes/",
+        "files": 7,
+        "byte_identical_to_pinned_commit": true
+      }
+    ],
+    "provenance_file": "MERGE_PROVENANCE.json"
+  },
+  "ferm_falsified_bundles": {
+    "source_commit": "c2264b061c73e7e7b84d9e56e3706d706c542913",
+    "root": "bundles/ferm-falsified-bundles/",
+    "readme": "bundles/ferm-falsified-bundles/README.md",
+    "bundle_count": 27,
+    "bundles": [
+      {
+        "bundle_number": 1,
+        "title": "Literal-Zero, NaN, and Compiler Boundary Seams",
+        "status": "`PARTIAL_WITH_IRL_TEST`",
+        "path": "bundles/ferm-falsified-bundles/bundles/01_literal_zero_boundary_seams/BUNDLE.md"
+      },
+      {
+        "bundle_number": 2,
+        "title": "Healthcare & FDAAA-801 Policy Verification Suite",
+        "status": "`PARTIAL_WITH_IRL_TEST`",
+        "path": "bundles/ferm-falsified-bundles/bundles/02_healthcare_fdaaa801_policy_checkstrip/BUNDLE.md"
+      },
+      {
+        "bundle_number": 3,
+        "title": "Radio-Frequency (RF) Bench Verification Suite",
+        "status": "`PARTIAL_WITH_IRL_TEST`",
+        "path": "bundles/ferm-falsified-bundles/bundles/03_rf_bench_checkstrip/BUNDLE.md"
+      },
+      {
+        "bundle_number": 4,
+        "title": "Speculative Key-Value (KV) Rollback Critique",
+        "status": "`FALSIFIED`",
+        "path": "bundles/ferm-falsified-bundles/bundles/04_speculative_kv_rollback_critique/BUNDLE.md"
+      },
+      {
+        "bundle_number": 5,
+        "title": "Bi-Implication, Cadence, and Stack Falsifications",
+        "status": "`FALSIFIED`",
+        "path": "bundles/ferm-falsified-bundles/bundles/05_biimplication_cadence_and_stack_falsifications/BUNDLE.md"
+      },
+      {
+        "bundle_number": 6,
+        "title": "CF01: Sun-Like Warm Mid-IR Excess Within 326 ly",
+        "status": "`FALSIFIED` (`[x] 1x`)",
+        "path": "bundles/ferm-falsified-bundles/bundles/06_chain_cf01/README.md"
+      },
+      {
+        "bundle_number": 7,
+        "title": "CF02: NIR-Only Blackbody Photosphere Bias on Cool M-Dwarfs",
+        "status": "`FALSIFIED` (`[x] 1x`)",
+        "path": "bundles/ferm-falsified-bundles/bundles/07_chain_cf02/README.md"
+      },
+      {
+        "bundle_number": 8,
+        "title": "CF03: Live Catalog & JWST GO 8301 Replication (Cand F & 4936999799344230400)",
+        "status": "`SURVIVED`",
+        "path": "bundles/ferm-falsified-bundles/bundles/08_chain_cf03/README.md"
+      },
+      {
+        "bundle_number": 9,
+        "title": "CF04: Project Hephaistos 10-Star Cohort Resolution Accounting",
+        "status": "`FALSIFIED` (`[x] 1x`)",
+        "path": "bundles/ferm-falsified-bundles/bundles/09_chain_cf04/README.md"
+      },
+      {
+        "bundle_number": 10,
+        "title": "CF05: Two-Band W3/W4 Waste-Heat Identifiability & Hot DOG PPV",
+        "status": "`FALSIFIED` (`[x] 1x`)",
+        "path": "bundles/ferm-falsified-bundles/bundles/10_chain_cf05/README.md"
+      },
+      {
+        "bundle_number": 11,
+        "title": "CF06: `v_tan > 55 km/s` Thick-Disk/Halo Kinematic Self-Contradiction",
+        "status": "`FALSIFIED` (`[x] 1x`)",
+        "path": "bundles/ferm-falsified-bundles/bundles/11_chain_cf06/README.md"
+      },
+      {
+        "bundle_number": 12,
+        "title": "CF07: Catalog-Clean AllWISE Dust-Wall & Cirrus Photobombers",
+        "status": "`SURVIVED`",
+        "path": "bundles/ferm-falsified-bundles/bundles/12_chain_cf07/README.md"
+      },
+      {
+        "bundle_number": 13,
+        "title": "CF08: Star #3 `\"10\\\"\"` IR Galaxy Bleed (De Morgan Geometry Split)",
+        "status": "`FALSIFIED` (`[x] 1x`)",
+        "path": "bundles/ferm-falsified-bundles/bundles/13_chain_cf08/README.md"
+      },
+      {
+        "bundle_number": 14,
+        "title": "CF09: Selective Omission Audit of Star #2 (`6369814255228361216`)",
+        "status": "`FALSIFIED` (`[x] 1x`)",
+        "path": "bundles/ferm-falsified-bundles/bundles/14_chain_cf09/README.md"
+      },
+      {
+        "bundle_number": 15,
+        "title": "CF10: 30-Year Proper-Motion Figure Epoch-Marker Violation",
+        "status": "`FALSIFIED` (`[x] 1x`)",
+        "path": "bundles/ferm-falsified-bundles/bundles/15_chain_cf10/README.md"
+      },
+      {
+        "bundle_number": 16,
+        "title": "CF11: Cross-Post Physical Consensus on `Gaia DR3 1227155036451758208`",
+        "status": "`SURVIVED`",
+        "path": "bundles/ferm-falsified-bundles/bundles/16_chain_cf11/README.md"
+      },
+      {
+        "bundle_number": 17,
+        "title": "CF12: `RUWE = 0.993` Close-Binary Blind Spot & Maturity Certification",
+        "status": "`FALSIFIED` (`[x] 1x`)",
+        "path": "bundles/ferm-falsified-bundles/bundles/17_chain_cf12/README.md"
+      },
+      {
+        "bundle_number": 18,
+        "title": "CF13: Blue-Dominant Gaia Scatter (`BP > G > RP`) Occultation Rule",
+        "status": "`FALSIFIED` (`[x] 1x`)",
+        "path": "bundles/ferm-falsified-bundles/bundles/18_chain_cf13/README.md"
+      },
+      {
+        "bundle_number": 19,
+        "title": "CF14: CV Cutout Contrast (`\"63.8x\"`) & Sub-Beam Hot DOG Non-Identifiability",
+        "status": "`FALSIFIED` (`[x] 1x`)",
+        "path": "bundles/ferm-falsified-bundles/bundles/19_chain_cf14/README.md"
+      },
+      {
+        "bundle_number": 20,
+        "title": "CF15 (Cross-Post Seam #1): `expid 154841694` Fake Achromaticity vs. 4 Observatories",
+        "status": "`FALSIFIED` (`[x] 1x`)",
+        "path": "bundles/ferm-falsified-bundles/bundles/20_chain_cf15/README.md"
+      },
+      {
+        "bundle_number": 21,
+        "title": "CF16: Boyajian-Analog `\"10x Secular Bowl\"` & EDD Claim vs. Stationary DRW",
+        "status": "`FALSIFIED` (`[x] 1x`)",
+        "path": "bundles/ferm-falsified-bundles/bundles/21_chain_cf16/README.md"
+      },
+      {
+        "bundle_number": 22,
+        "title": "CF17 (Cross-Post Seam #2): Post 3 `\"Sole Survivor\"` Refuted by 26 Stars & Post 1 Target",
+        "status": "`FALSIFIED` (`[x] 1x`)",
+        "path": "bundles/ferm-falsified-bundles/bundles/22_chain_cf17/README.md"
+      },
+      {
+        "bundle_number": 23,
+        "title": "CF18: `Gaia DR3 1227155036451758208` `\"Zero Prior Papers\"` vs. Survey Catalogs & `ELG-4`",
+        "status": "`FALSIFIED` (`[x] 1x`)",
+        "path": "bundles/ferm-falsified-bundles/bundles/23_chain_cf18/README.md"
+      },
+      {
+        "bundle_number": 24,
+        "title": "CF19: Post 1 `C1` Autonomous Lookup-Free Discovery Provenance (Gate 0)",
+        "status": "`FALSIFIED` (`[x] 1x`)",
+        "path": "bundles/ferm-falsified-bundles/bundles/24_chain_cf19/README.md"
+      },
+      {
+        "bundle_number": 25,
+        "title": "CF20: Post 1 `C2` Unnamed Background-Galaxy Object Identifiability (Gate 0)",
+        "status": "`FALSIFIED` (`[x] 1x`)",
+        "path": "bundles/ferm-falsified-bundles/bundles/25_chain_cf20/README.md"
+      },
+      {
+        "bundle_number": 26,
+        "title": "Fold 1/2 4B Error Taxonomy & 3x Recursive Falsification Log",
+        "status": "`FALSIFIED`",
+        "path": "bundles/ferm-falsified-bundles/bundles/26_fold12_error_catalog_and_triple_falsification/FOLD12_ERROR_TAXONOMY_AND_TRIPLE_FALSIFICATION_LOG.md"
+      },
+      {
+        "bundle_number": 27,
+        "title": "Pre-Registered Experiment 3 Charters (`3.A` to `3.D`), 4B De-Confounded Replot (`0/6` OOD), & Six Unblinded External Audits",
+        "status": "`PREREG_LOCKED_AND_FALSIFIED_AUDITS`",
+        "path": "bundles/ferm-falsified-bundles/bundles/27_exp3_prereg_charters_4b_deconfounded_and_unblinded_audits/README.md"
+      }
+    ]
+  },
+  "frm_falsified_maybes": {
+    "source_commit": "f4c10d14ccef4ccdb62c95941bde3aa10ac9befa",
+    "root": "registries/frm-falsified-maybes/",
+    "registry": "registries/frm-falsified-maybes/REGISTRY.json",
+    "entry_count": 5,
+    "certifies_zero_unknowns": false,
+    "credits": {
+      "primary_spark": "Vivien Cheng (Stanford Hazy Research), public X/Twitter post introducing Plato's Key (Cheng, Liu, Yau, & Re, 2026)",
+      "speech_neuron_catalog": "areu01or00/qwen-tts-neuron-mapping (417 Qwen3-TTS 0.6B speech neurons)"
+    },
+    "entries": [
+      {
+        "id": "PRIOR_P01",
+        "kind": "prior_art_anchor",
+        "live_urls": [
+          "https://github.com/Atlas3DSS/platos-key-swiglu-pullback",
+          "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+          "https://github.com/areu01or00/qwen-tts-neuron-mapping"
+        ],
+        "status": "PRIOR_ART_ANCHOR",
+        "summary": "Foundational attribution to Vivien Cheng, Jerry Liu, Morris Yau, & Chris Re (Stanford Hazy Research, Plato's Key), areu01or00/qwen-tts-neuron-mapping, and model-stitching / gated-MLP prior art."
+      },
+      {
+        "id": "FM-01",
+        "kind": "falsified_and_partial_survival",
+        "live_urls": [
+          "https://github.com/Atlas3DSS/platos-key-swiglu-pullback",
+          "https://atlas3dss.github.io/platos-key-swiglu-pullback/"
+        ],
+        "metrics": {
+          "arm_c_61kb_overall_wer": 0.0091,
+          "arm_c_61kb_payload_bytes": 61448,
+          "arm_c_native_agreement": "4/5",
+          "arm_c_prereg_direction": "3/5",
+          "dense_l27_margin": 0.0087,
+          "dense_text_margin": 0.022,
+          "gemma4_l24_strict_nonlatin_auroc": 0.6386,
+          "gemma4_l28_exploratory_auroc": 0.7839,
+          "reverse_tok12hz_lpc_voicing": 0.0,
+          "sparse_17_switches_direct_ridge_r": 0.6007,
+          "sparse_17_switches_dualweight_r": 0.9159,
+          "sparse_17_switches_holm_p": 4.58e-05
+        },
+        "status": "PARTIAL_SURVIVAL_AND_FALSIFICATIONS",
+        "summary": "Dense L27 speech and dense text collapse to linear ridge; Gemma-4 L24 strict Latin-free recovery falsifies (L28 exploratory); text write fails 15/15 cells; 17/17 sparse speech switches survive at 12.5 Hz (8.2 KB/neuron, donor evicted)."
+      },
+      {
+        "id": "FM-02",
+        "kind": "falsified_with_near_miss",
+        "live_urls": [
+          "https://github.com/Atlas3DSS/platos-key-swiglu-pullback/tree/main/experiments/06_global_text_manifold_dual_h3_part1",
+          "https://huggingface.co/Atlas3D/platos-flashlight-speech-stage0-keys"
+        ],
+        "metrics": {
+          "geospatial_n_languages": 26796,
+          "m3_panphon_prosody_4d_best_holm_p": 0.0519,
+          "m3_panphon_prosody_4d_n_ood_families": 12,
+          "m3_panphon_prosody_4d_rigid_range": [
+            0.5983,
+            0.807
+          ],
+          "m5_m6_dual_h3_verdict": "BOTH_H3_NULL"
+        },
+        "status": "FALSIFIED_WITH_NEAR_MISS",
+        "summary": "Global text phylogeny (M1), WALS prosody typology (M4), and Dual-H3 (M5/M6) all falsify (BOTH_H3_NULL); M3_PANPHON_PROSODY_4D beats skewed Ridge on 6/6 banks (+0.60..+0.81) but misses Holm alpha=0.05 (p=0.0519 on n=12)."
+      },
+      {
+        "id": "FM-03",
+        "kind": "falsified_1hop_survived_anchor",
+        "live_urls": [
+          "https://github.com/Atlas3DSS/platos-key-swiglu-pullback/tree/main/experiments/05_speech_talker_vs_text_tts_part2",
+          "https://huggingface.co/Atlas3D/platos-flashlight-speech-stage0-keys"
+        ],
+        "metrics": {
+          "speech_anchor_06b_17b_rsa": 0.9748,
+          "speech_anchor_06b_17b_skew_tax": 0.0009,
+          "speech_anchor_06b_17b_stiefel_r": 0.8884,
+          "speech_anchor_17b_06b_stiefel_r": 0.9238,
+          "text_4b_to_06b_stiefel_r": 0.1225,
+          "text_4b_to_17b_stiefel_r": 0.1407
+        },
+        "status": "FALSIFIED_1HOP_SURVIVED_ANCHOR",
+        "summary": "Direct 1-hop Text->TTS falsifies (BOTH_NULL, +0.1225/+0.1407) with isolated single-switch hints (L26#281 +0.4612, L21#1474 +0.4866), while Speech-to-Speech Talker Anchor (0.6B <-> 1.7B) survives rigidly."
+      },
+      {
+        "id": "FM-04",
+        "kind": "survived_with_physics_seam",
+        "live_urls": [
+          "https://github.com/Atlas3DSS/platos-key-swiglu-pullback/tree/main/experiments/04_speech_prosody_mosaic_stage0",
+          "https://huggingface.co/Atlas3D/platos-flashlight-speech-stage0-keys"
+        ],
+        "metrics": {
+          "contour_loo_acc": 1.0,
+          "double_held_out_ambient_r": 0.3392,
+          "simultaneous_gpa_3family_r": 0.7248,
+          "simultaneous_gpa_expanded_r": 0.6423,
+          "text_null_variance": 0.0,
+          "unseen_carrier_ambient_r": 0.3312,
+          "unseen_carrier_holm_p": 0.0042,
+          "unseen_seed_ambient_r": 0.8431,
+          "voiceless_wavlm_qwen_tok_holm_p": 0.1722,
+          "voiceless_wavlm_qwen_tok_r": 0.2105
+        },
+        "status": "SURVIVED_WITH_PHYSICS_SEAM",
+        "summary": "Stage 0 v4 constant-carrier ambient rigid O(d) speech prosody mosaic survives across Whisper, WavLM, and Qwen3-TTS-Tokenizer-12Hz (0.0 text null, 100% contour LOO), with voiceless F0=0 physics seam pinned."
+      }
+    ]
+  },
+  "s0_public_falsification_entries": [
+    {
+      "entry_id": "S0-20261218-01",
+      "date": "2026-12-18",
+      "title": "Inverted escalation controller benchmark with the heavy-model bubble disabled",
+      "blindness": "non-blind, S=0, no blind vault bits opened",
+      "verdict": "PASSED 4/4 gates (not yet falsified in the tested regimes)",
+      "gates": {
+        "TB_G1_exact_trap_regime_without_heavy_calls": true,
+        "TB_G2_pareto_dominance_over_baselines": true,
+        "TB_G3_adversarial_loop_escape": true,
+        "TB_G4_monotonic_commit_or_keep": true
+      },
+      "key_metrics": {
+        "seeds": [
+          601,
+          602,
+          603
+        ],
+        "regime_b_acc_inverted": 1.0,
+        "regime_b_acc_always_local": 0.1178,
+        "solvable_acc_inverted": 0.7965,
+        "solvable_acc_always_heavy": 0.4791,
+        "solvable_acc_naive_entropy": 0.5652,
+        "cost_fraction_of_always_heavy": 0.0956,
+        "trap_steps_inverted_vs_local": [
+          1.0,
+          12.0
+        ],
+        "monotonic_commit_regression_rate": 0.0,
+        "naive_overwrite_regression_rate": 0.3037,
+        "elapsed_s": 16.45
+      },
+      "caveats": "Result is bounded to four constructed regimes and 3 seeds (601 to 603). The result file references no external benchmark dataset or deployed model, so the 1.0 accuracy on regime B and the cost ratios do not transfer to other workloads. Regime C accuracy is identical to the always-local baseline for the inverted controller (0.5412 mean).",
+      "principal_caveat": "Four constructed regimes and 3 seeds with no external benchmark data; the regime B accuracy of 1.0 and the cost ratios do not transfer to other workloads.",
+      "hardware": "NVIDIA GeForce RTX 3090",
+      "source_provenance": {
+        "source_result_file": "s0_inverted_tinkerbench_bubbleoff_20261218.json",
+        "bytes": 9898,
+        "sha256": "206ac18b0a5290edfc7bd15dfd80bfc22a42632cbe952c9ba97e48100e18b570"
+      }
+    },
+    {
+      "entry_id": "S0-20261218-02",
+      "date": "2026-12-18",
+      "title": "Low-rank structured CRF decoding with exact algebra, hard veto, and skip-2 coupling",
+      "blindness": "non-blind, S=0, no blind vault bits opened",
+      "verdict": "PASSED 3/3 gates (not yet falsified in the tested settings)",
+      "gates": {
+        "JD_G1_exact_low_rank_algebra_and_speedup": true,
+        "JD_G2_joint_crf_and_hard_veto": true,
+        "JD_G3_multiscale_skip2_coupling": true
+      },
+      "key_metrics": {
+        "seeds": [
+          701,
+          702,
+          703
+        ],
+        "max_logz_abs_err_seq": 0.0,
+        "max_logz_abs_err_pscan": 1.52587890625e-05,
+        "v8192_pscan_speedup_x": 34.97,
+        "v8192_seq_speedup_x": 3.63,
+        "v8192_step_matrix_mem_reduction_x": 256.0,
+        "valid_independent": 0.0,
+        "valid_soft_crf": 0.89,
+        "valid_crf_plus_hard_veto": 0.9156,
+        "valid_linear_chain_stride2": 0.0,
+        "valid_skip2_multiscale": 0.9061,
+        "elapsed_s": 124.47
+      },
+      "caveats": "Speedups were measured at sequence length 32 and rank 16. The sequential low-rank path is slower than the dense path for vocabulary sizes 256 to 2048 (0.58x to 0.61x) and only the parallel scan beats dense at every size. The independent-decoder validity of 0.0 is defined by a structural coherence metric on constructed tasks, so the 89 to 92 point lifts are bounded to that metric.",
+      "principal_caveat": "The sequential low-rank path is slower than dense for vocabulary sizes 256 to 2048; speedups hold at sequence length 32 and rank 16.",
+      "hardware": "NVIDIA GeForce RTX 3090",
+      "source_provenance": {
+        "source_result_file": "s0_jodd_lowrank_crf_veto_20261218.json",
+        "bytes": 5734,
+        "sha256": "ecd169ab8f65eb4a5d7abfa3c2d1a83f31784c0afbe61350961b12893a81a306"
+      }
+    },
+    {
+      "entry_id": "S0-20261218-03",
+      "date": "2026-12-18",
+      "title": "Cross-architecture disagreement trigger and paraphrase-robust semantic matcher",
+      "blindness": "non-blind, S=0, no blind vault bits opened",
+      "verdict": "PASSED 3/3 gates (not yet falsified in the tested settings)",
+      "gates": {
+        "SY_G1_cross_architecture_disagreement_trigger": true,
+        "SY_G2_paraphrase_robust_semantic_matcher": true,
+        "SY_G3_anti_collapse_referee": true
+      },
+      "key_metrics": {
+        "seeds": [
+          801,
+          802,
+          803
+        ],
+        "cross_architecture_auroc": 1.0,
+        "same_architecture_auroc": 0.8585,
+        "ood_paraphrase_tpr_literal_matcher": 0.0,
+        "ood_paraphrase_tpr_neural_classifier": 0.5725,
+        "ood_paraphrase_tpr_semantic_matcher": 1.0,
+        "ood_fpr_semantic_matcher": 0.0,
+        "naive_mutual_distill_auroc": 0.6899,
+        "anti_collapse_referee_auroc": 1.0,
+        "elapsed_s": 98.67
+      },
+      "caveats": "Perfect in-distribution accuracy and AUROC 1.0 values come from small constructed tasks over 3 seeds (801 to 803) and indicate a saturated test, not a general detection rate. The literal matcher baseline scores 0.0 by construction on paraphrases.",
+      "principal_caveat": "Perfect in-distribution accuracy and AUROC 1.0 come from small constructed tasks over 3 seeds and indicate a saturated test, not a general detection rate.",
+      "hardware": "NVIDIA GeForce RTX 3090",
+      "source_provenance": {
+        "source_result_file": "s0_symbiote_immune_bios_20261218.json",
+        "bytes": 2811,
+        "sha256": "5136a7c47196cee4c8b952e00cc542bc77d783d3afb74c76b54a16ee5a54dbb2"
+      }
+    },
+    {
+      "entry_id": "S0-20261218-04",
+      "date": "2026-12-18",
+      "title": "Speaker-orthogonal pitch axis in a frozen speech codec latent (Experiment 8, stage 1)",
+      "blindness": "non-blind, S=0, no blind vault bits opened",
+      "verdict": "FALSIFIED on gate E8_S1_G3 (audible steering); PASSED 3/4 gates",
+      "gates": {
+        "E8_S1_G1_unseen_speaker_readout": true,
+        "E8_S1_G2_speaker_orthogonal_separation": true,
+        "E8_S1_G3_audible_steering": false,
+        "E8_S1_G4_reserved_split_hygiene": true
+      },
+      "key_metrics": {
+        "fit_speakers": 53,
+        "val_unseen_speakers": 12,
+        "val_log_f0_r2": 0.9627,
+        "val_panphon_mean_r": 0.6269,
+        "val_panphon_shuffled_null_r": -0.0411,
+        "orth_axis_speaker_leak_norm": 0.0,
+        "naive_axis_speaker_leak_norm": 0.3063,
+        "mean_audible_shift_semitones_orthogonal_axis": 0.1,
+        "mean_audible_shift_semitones_random_control": 0.067,
+        "mean_audible_shift_semitones_codec_wall_baseline": 0.405,
+        "exact_signflip_perm_p": 0.000488,
+        "whisper_wer_stock_vs_steered": [
+          0.0175,
+          0.0143
+        ],
+        "confirm_reserve_reads": 0,
+        "elapsed_s": 86.81
+      },
+      "caveats": "The frozen axis reads out pitch on unseen speakers (R2 0.9627) but moves audible pitch by only 0.1 semitones on average, 0.25x the codec baseline and 1.48x a random control, so the audible steering claim fails. The reserved confirmation split was not read (0 reads). 12 unseen validation speakers only.",
+      "principal_caveat": "The frozen axis reads out pitch on unseen speakers (R2 0.9627) but moves audible pitch by only 0.1 semitones on average, 0.25x the codec baseline and 1.48x a random control, so the audible steering claim fails.",
+      "hardware": "NVIDIA GeForce RTX 3090",
+      "source_provenance": {
+        "source_result_file": "exp8_stage1_manifold_codec_proof_20261218.json",
+        "bytes": 10717,
+        "sha256": "cf010c8fb93e072a3a78086c0fe7e084ffdca1c3b8636a008459341f4716239f"
+      }
+    },
+    {
+      "entry_id": "S0-20261218-05",
+      "date": "2026-12-18",
+      "title": "Learned collar for audible orthogonal pitch steering with timbre and articulation lock (Experiment 8, stage 2)",
+      "blindness": "non-blind, S=0, no blind vault bits opened",
+      "verdict": "PASSED 4/4 gates (not yet falsified on 12 unseen speakers)",
+      "gates": {
+        "E8_S2_G1_audible_orthogonal_pitch_steering": true,
+        "E8_S2_G2_intelligibility": true,
+        "E8_S2_G3_timbre_and_articulation_lock": true,
+        "E8_S2_G4_reserved_split_hygiene": true
+      },
+      "key_metrics": {
+        "fit_paired_trajectories": 594,
+        "val_unseen_speakers": 12,
+        "mean_collar_semitones": 6.359,
+        "stage1_frozen_baseline_semitones": 0.1,
+        "mean_random_control_semitones": 0.311,
+        "exact_signflip_perm_p": 0.000244,
+        "whisper_wer_stock": 0.0175,
+        "whisper_wer_steered": 0.076,
+        "mean_timbre_envelope_cosine": 0.9429,
+        "mean_articulation_readout_cosine": 1.0,
+        "confirm_reserve_reads": 0,
+        "elapsed_s": 102.85
+      },
+      "caveats": "Steering costs intelligibility: Whisper WER rises from 0.0175 to 0.0760 (+0.0585) and individual demos show word substitutions at large pitch shifts. The collar is trained on trajectories at a fixed 3.5 semitone shift, and validation covers 12 unseen speakers. The reserved confirmation split was not read (0 reads).",
+      "principal_caveat": "Steering costs intelligibility: Whisper WER rises from 0.0175 to 0.0760 (+0.0585) and individual demos show word substitutions at large pitch shifts.",
+      "hardware": "NVIDIA GeForce RTX 3090",
+      "source_provenance": {
+        "source_result_file": "exp8_stage2_ohc_disentanglement_collar_20261218.json",
+        "bytes": 11214,
+        "sha256": "41384981e1094d03637ed9cab4f0ad113277bb7cd6416ab5548fd0f14f78596d"
+      }
+    },
+    {
+      "entry_id": "S0-20261218-06",
+      "date": "2026-12-18",
+      "title": "Parallelized test-time-training memory layer: contraction boundary, speedup, and nonlinear recall",
+      "blindness": "non-blind, S=0, no blind vault bits opened",
+      "verdict": "FALSIFIED on gate PT_G3 (nonlinear recall below the linear baseline); PASSED 3/4 gates",
+      "gates": {
+        "PT_G1_convergence_and_contraction_boundary": true,
+        "PT_G2_parallel_speedup": true,
+        "PT_G3_nonlinear_recall_vs_linear_baseline": false,
+        "PT_G4_norm_brake_contraction": true
+      },
+      "key_metrics": {
+        "speedup_at_L1024_x": 130.0,
+        "rmse_at_L1024": 0.000204,
+        "deltanet_linear_mean_acc_pct": 52.18,
+        "parattt_nonlinear_mean_acc_pct": 33.75,
+        "gain_pp": -18.43,
+        "noncontractive_eta120_raw_max_err": 1000000.0,
+        "noncontractive_eta120_with_norm_brake_max_err_L128": 0.116207,
+        "bf16_vs_fp32_max_abs_diff": 0.004932,
+        "elapsed_s": 17.69
+      },
+      "caveats": "Independent re-implementation, no upstream code copied. Unbounded Picard refinement diverges when the inner learning rate times gradient norm violates contraction (error capped at the 1e6 sentinel), and a norm brake restores convergence. The speedup is against a sequential reference of the same layer on one GPU, not against a tuned production kernel. On the constructed XOR recall task the nonlinear memory reaches 33.75 percent against 52.18 percent for the linear DeltaNet baseline (3 seeds).",
+      "principal_caveat": "On the constructed recall task the nonlinear memory reaches 33.75 percent against 52.18 percent for the linear baseline.",
+      "hardware": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+      "upstream_credit": {
+        "paper": "ParaTTT: Parallelizing Test-Time Training Layers with Deep Memories (arXiv:2610.38255v3)",
+        "authors": "Loo, Tumma, Rusch, Lechner, Amini, Rus (Liquid AI / MIT)",
+        "repo": "https://github.com/ntumm120/paraTTT",
+        "clean_room": "Independent first-principles PyTorch CUDA falsification; zero upstream code copied."
+      },
+      "source_provenance": {
+        "source_result_file": "s0_parattt_nonlinear_memory_audit_20261218.json",
+        "bytes": 2704,
+        "sha256": "c5e38ccedd941c87712e3eb9ce37e15bc5cbac0fed575cf6367252a1111f023c"
+      }
+    },
+    {
+      "entry_id": "S0-20261218-07",
+      "date": "2026-12-18",
+      "title": "Weight-space autoencoder: permutation canonicalization, latent interpolation, and refinement",
+      "blindness": "non-blind, S=0, no blind vault bits opened",
+      "verdict": "FALSIFIED on gates TH_G2 and TH_G3; PASSED 1/3 gates",
+      "gates": {
+        "TH_G1_permutation_symmetry_and_reconstruction": true,
+        "TH_G2_latent_interpolation": false,
+        "TH_G3_latent_refinement_and_exact_state": false
+      },
+      "key_metrics": {
+        "source_mean_acc_pct": 89.86,
+        "raw_latent_cosine_under_permutation": 0.3977,
+        "canonicalized_latent_cosine_under_permutation": 1.0,
+        "raw_midpoint_acc_pct": 68.99,
+        "canonicalized_midpoint_acc_pct": 72.27,
+        "latent_refined_acc_pct": 83.05,
+        "noisy_corrupted_acc_pct": 78.0,
+        "exact_parity_reconstruction_acc_pct": 2.08,
+        "elapsed_s": 254.31
+      },
+      "caveats": "Independent small-scale re-implementation, no upstream weights or code copied. Canonicalization makes the latent permutation invariant (cosine 0.3977 to 1.0), but the interpolated midpoint reaches only 72.27 percent against a 89.86 percent source and the refined model stays below the clean source. The autoencoder reconstructs a brittle exact parity network at 2.08 percent, so exact state does not survive a lossy weight autoencoder in this test.",
+      "principal_caveat": "The interpolated midpoint reaches 72.27 percent against an 89.86 percent source, and a brittle exact parity network reconstructs at 2.08 percent.",
+      "hardware": "Tesla V100-PCIE-32GB",
+      "upstream_credit": {
+        "paper": "Theta: A Foundation Model of Neural Networks (arXiv:2612.25075v1)",
+        "authors": "Knyazev, Lutz, Falk, Jin, Asefaw, Meynent, Gravinghoff, Ettling, Tzevelekakis, Stadeli, Borth (WeightSpaceLabs)",
+        "repo": "https://github.com/weightspacelabs/theta",
+        "clean_room": "Independent first-principles PyTorch CUDA falsification; zero upstream weights or code copied."
+      },
+      "source_provenance": {
+        "source_result_file": "s0_theta_weight_space_ae_audit_20261218.json",
+        "bytes": 1915,
+        "sha256": "225b168720c08e2a42b199c5a4ca05a4ae286a3f9c441ff3bb96e0627d6c2f46"
+      }
+    },
+    {
+      "entry_id": "S0-20261218-08",
+      "date": "2026-12-18",
+      "title": "Structural survey of 180 public audio-synthesis model specs for continuous pitch control",
+      "blindness": "non-blind, S=0, no blind vault bits opened",
+      "verdict": "SURVEY, no pass/fail gate: 0 of 114 text-to-speech and music specs carry a continuous microtonal pitch marker",
+      "gates": {},
+      "key_metrics": {
+        "total_model_specs": 180,
+        "docs_matched": 163,
+        "tts_and_music_specs": 114,
+        "continuous_microtonal_pitch_marker_count": 0,
+        "codec_rvq_fsq_marker_count": 58,
+        "dit_flow_match_marker_count": 44,
+        "ar_llm_marker_count": 38,
+        "lora_adapter_marker_count": 19,
+        "offline_pipelines_found": 4
+      },
+      "caveats": "Counts come from keyword markers over spec metadata and documentation, not from running the models. A zero count means no spec metadata matched the marker, not that the models cannot produce microtonal pitch. Upstream source was not retained; only structural metadata was extracted.",
+      "principal_caveat": "Counts come from keyword markers over spec metadata and documentation, not from running the models.",
+      "upstream_credit": {
+        "repo": "https://github.com/0xShug0/audio.cpp",
+        "license": "Apache-2.0",
+        "clean_room": "Zero upstream source retained; structural metadata extracted and temp tarball purged."
+      },
+      "source_provenance": {
+        "source_result_file": "s0_reverse_eenah_audiocpp_atlas_20261218.json",
+        "bytes": 42436,
+        "sha256": "f2f2e5a39ddfaea3090ac0a27c15b5327246b608c876abdced3766439e0f761e"
+      }
+    }
+  ],
+  "related_standalone_repositories": [
+    {
+      "url": "https://github.com/Atlas3DSS/PVF-T-0",
+      "description": "Deterministic live-filling empirical GPU falsification tracker (4B core): Init -> Land charts, clickable evidence JSONs, and SHA-256 verification",
+      "hosts_own_artifacts": true
+    },
+    {
+      "url": "https://github.com/Atlas3DSS/lorentz-phonology-falsification",
+      "description": "Pre-registered falsification of bare-word Lorentz semantic fusion, unseen-family PanPhon codebook geometry, frozen-LLM probing, and playable offline Show-and-Tell audio demos (Apache-2.0)",
+      "hosts_own_artifacts": true
+    },
+    {
+      "url": "https://github.com/Atlas3DSS/conservation-of-verification-work",
+      "description": "Conservation of Verification Work: Six pre-locked empirical falsifications (0/6, 10.14 bits), raw GPU & SQLite verification logs, and zero-dependency offline verifier.",
+      "hosts_own_artifacts": true
+    },
+    {
+      "url": "https://github.com/Atlas3DSS/ancient-script-and-voice-manifold-open-log",
+      "description": "Open falsification logbook for ancient/historical voice & undeciphered-script manifold projections (Egyptian/Coptic offline kit, Aramaic, Sanskrit, Latin, Greek, Linear A/B blind probe). Every pass/fail/partial/null logged verbatim for expert critique; all audio strictly synthetic and plausible only.",
+      "hosts_own_artifacts": true
+    },
+    {
+      "url": "https://github.com/Atlas3DSS/muse-glimmer-1p5-30b-platos-key-audit",
+      "description": "S=0 Pre-Registered Plato's Key, Family-Tree Delta, QAD Quantization, DFlash-2 & Vision-Seam Audit of Meta Muse-Glimmer-1.5-30B-GGUF (Apache-2.0, zero weights committed)",
+      "hosts_own_artifacts": true
+    },
+    {
+      "url": "https://github.com/Atlas3DSS/platos-toolkit",
+      "description": "Plato's Toolkit (Apache-2.0): atomic geometry, acoustic physics, routing, and comparative folklore tools plus living catalog of upstream open inspirations (1523-2026)",
+      "hosts_own_artifacts": true
+    },
+    {
+      "url": "https://github.com/Atlas3DSS/platos-key-swiglu-pullback",
+      "description": "Backing repository for the Plato's Key registry entries (FM-01 to FM-04) in registries/frm-falsified-maybes/.",
+      "hosts_own_artifacts": true
+    }
+  ]
 }

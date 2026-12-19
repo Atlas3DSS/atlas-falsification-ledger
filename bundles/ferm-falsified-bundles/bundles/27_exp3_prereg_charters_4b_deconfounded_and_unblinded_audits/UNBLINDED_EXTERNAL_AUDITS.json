@@ -1,0 +1,513 @@
+{
+  "schema": "bundle27_unblinded_external_audits/v1",
+  "created_utc": "2026-12-13T18:52:00Z",
+  "certifies_zero_unknowns": false,
+  "scope": "STRICTLY_SIX_OWNER_UNBLINDED_EXTERNAL_AUDITS",
+  "aggregate_summary": {
+    "audits_count": 6,
+    "astronomical_x_post_audits": {
+      "count": 4,
+      "atomic_claims_total": 32,
+      "atomic_claims_survived": 12,
+      "atomic_claims_context_failed_1x": 20,
+      "paired_ratchet_arms_total": 16,
+      "paired_ratchet_arms_raw_pass_screen": 5,
+      "paired_ratchet_arms_post_audit_survived": 4,
+      "paired_ratchet_arms_raw_failed": 11,
+      "paired_ratchet_arms_post_audit_failed": 12,
+      "all_ratchet_manifests_verified": true
+    },
+    "math_and_verification_audits": {
+      "count": 2,
+      "stack_items_total": 19,
+      "stack_items_survived_for_glass_test": 2,
+      "stack_items_context_failed_1x": 17,
+      "pure_math_transfers_survived": 0,
+      "audit_governance_mechanisms_survived": 2,
+      "cpu_unit_tests_passed": 40,
+      "cpu_unit_tests_total": 40,
+      "gpu_spend_usd": 0.0
+    }
+  },
+  "audits": [
+    {
+      "audit_id": "x_post1_2131870046297190460",
+      "category": "astronomical_x_post",
+      "target_url": "https://x.com/chiefofautism/status/2131870046297190460",
+      "target_created_utc": "2026-12-12T21:53:21Z",
+      "source_anchors": {
+        "local_dir_id": "<local-results>/blind_x_post1_2131870046297190460",
+        "report_sha256": "0e849ed3dbf0218278ade62e705393406187d3d61f17b8584391c1960bb78cb8",
+        "dir_sha256sums_sha256": "0af455e5c951ad9c16f7752b355d97d03931e0c0054b745d73a60890d25107d0",
+        "prereg_sha256": "7f95a4a657b72c25b4841c0dbba6800cf331e7b72c79e0e73202f1dd875afbd0",
+        "paired_ratchet_manifest_sha256": "9a4573f12c4f6d1d4c3a760fa9087ad10ff3a878aeaaae68b91f0dc762480058",
+        "paired_ratchet_verified": true
+      },
+      "counts": {
+        "atomic_claims_total": 8,
+        "atomic_claims_survived": 2,
+        "atomic_claims_context_failed_1x": 6,
+        "paired_arms_total": 3,
+        "paired_arms_raw_pass_screen": 1,
+        "paired_arms_post_audit_survived": 1,
+        "paired_arms_raw_failed": 2,
+        "paired_arms_post_audit_failed": 2
+      },
+      "survived_ids": [
+        "C3_hephaistos_cand_f_metrics",
+        "C5_jwst_mdwarf_metrics"
+      ],
+      "context_failed_1x_ids": [
+        "C1_agent_provenance_no_lookup",
+        "C2_unnamed_bg_galaxy_candidate",
+        "C4_hephaistos_cand_i_metrics",
+        "C6_exactly_two_unresolved_hephaistos",
+        "C7_zero_sunlike_warm_midir_326ly",
+        "C8_wasteheat_model_identifiability_and_beam_null"
+      ],
+      "paired_arms": {
+        "fold": 1,
+        "alpha": 0.001,
+        "survived_raw": [
+          "arm3_c8_dyson_bb_vs_dust_mbb_sed"
+        ],
+        "failed_raw": [
+          "arm1_c7_zero_sunlike_326ly_claim",
+          "arm2_c8_single_bb_mdwarf_photosphere"
+        ],
+        "auditor_note": "arm3 passed raw screen (n=300, 58/6, net_delta=+0.1733, p=9.03e-12) on southern-polar AllWISE sources (Dec in [-86.5, -72.4] deg), showing pure beta=0 blackbody fits 45.7% (137/300) of natural AGB/YSO/AGN interlopers vs 28.3% (85/300) for beta=1 — reinforcing C8 non-identifiability rather than Dyson-swarm specificity."
+      },
+      "verified_key_numbers": {
+        "cand_f_gaia_id": "2956570141274256512",
+        "cand_f_dist_ly": 874.97,
+        "cand_f_w4_ratio_gaia_mono": 32.25,
+        "cand_f_w4_ratio_true_wright2010": 32.03,
+        "cand_f_w4_snr": 4.47,
+        "cand_i_gaia_id": "3854090071297359616",
+        "cand_i_dist_ly": 553.38,
+        "cand_i_teff_gaia_k": 3327.1,
+        "cand_i_teff_claimed_k": 3900.0,
+        "cand_i_teff_bias_k": 572.9,
+        "cand_i_gamma_claimed_pct": 6.3,
+        "cand_i_gamma_true_wright2010_pct": 12.464,
+        "cand_i_l_ir_over_l_star_true_wright2010_pct": 14.239,
+        "cand_i_w3_snr": 2.42,
+        "cand_i_neighbor_sep_arcsec": 11.55,
+        "jwst_mdwarf_gaia_id": "4936999799344230400",
+        "jwst_mdwarf_dist_ly": 292.0,
+        "jwst_mdwarf_w4_ratio_true_wright2010": 15.27,
+        "jwst_mdwarf_w3_snr": 31.93,
+        "jwst_mdwarf_w4_snr": 8.97,
+        "stsci_go8301_pdf_bytes": 137884,
+        "hephaistos_cohort_total": 10,
+        "hephaistos_definitively_resolved": 3,
+        "sunlike_100pc_gaia_total": 12250,
+        "sunlike_100pc_clean_w4_total": 7200,
+        "sunlike_100pc_w1_saturated": 6408,
+        "sunlike_100pc_w1_saturated_pct": 89.0,
+        "sunlike_100pc_clean_warm_excess_cc0000": 82,
+        "sunlike_100pc_clean_w4_ge_2x": 14,
+        "sunlike_100pc_top15_high_lat_abs_b_ge_10": 9,
+        "sunlike_100pc_clean_high_lat_w4_ge_10x": 0,
+        "hot_dog_ppv_2arcsec_pct": 15.0,
+        "mdwarf_single_bb_hit_pct": 23.2,
+        "mdwarf_calibrated_ks_minus_042_hit_pct": 84.4
+      },
+      "disclosed_frozen_script_defects": [
+        "Corrupted Wright (2010) Table 1 f_c arrays and W3 zero-point mismatch in frozen script (exact corrected values recomputed in post_audit_checks.json).",
+        "urls[:1] slice skipped STScI 8301.pdf in frozen run (verified directly in post_audit_checks.json: 137,884 B, Target #17 confirmed).",
+        "C5 teff_gspphot=null fallback substituted optical-TiO-biased 2690 K under gaia_teff label in frozen run.",
+        "Arm 1 HEALPix class imbalance (1/500 true excess), Arm 2 uncalibrated Ks-0.20 control, Arm 3 southern-polar population selection."
+      ]
+    },
+    {
+      "audit_id": "x_post2_2131872636703506673",
+      "category": "astronomical_x_post",
+      "target_url": "https://x.com/chiefofautism/status/2131872636703506673",
+      "target_created_utc": "2026-12-12T22:03:39Z",
+      "source_anchors": {
+        "local_dir_id": "<local-results>/blind_x_post2_2131872636703506673",
+        "report_sha256": "91bdbb892dd0f3b56fdd354bfe4db65de0e4edffb402e842b48ffbe3beeab145",
+        "dir_sha256sums_sha256": "719477d50c867a147034ea85cd7a025ed406c53c7cb4c4c7b531924b3bb481c2",
+        "prereg_sha256": "3bc40c472c1b9e905d17c493faddfdb8961278d9080c48303e32b6caee57d06b",
+        "paired_ratchet_manifest_sha256": "4cfd4f0c04edd892a5772ed7039edd0a46240d3f9571c32c142fbe7e273b1680",
+        "paired_ratchet_verified": true
+      },
+      "counts": {
+        "atomic_claims_total": 8,
+        "atomic_claims_survived": 4,
+        "atomic_claims_context_failed_1x": 4,
+        "paired_arms_total": 4,
+        "paired_arms_raw_pass_screen": 1,
+        "paired_arms_post_audit_survived": 0,
+        "paired_arms_raw_failed": 3,
+        "paired_arms_post_audit_failed": 4,
+        "combined_gate4_items_total": 12,
+        "combined_gate4_items_survived": 4,
+        "combined_gate4_items_context_failed_1x": 8
+      },
+      "survived_ids": [
+        "C02_gaia_dr3_astrometry_photometry_accuracy",
+        "C03_wise_w4_excess_and_blackbody_fit",
+        "C04_star1_orion_eridanus_dust_wall_pm",
+        "C06_star4_diffuse_galactic_dust_cirrus"
+      ],
+      "context_failed_1x_ids": [
+        "C01_high_velocity_mature_population",
+        "C05_star3_ir_galaxy_10arcsec_wise_bleed",
+        "C07_star2_omitted_candidate_unexplained_check",
+        "C08_30yr_proper_motion_overlay_and_survey_fidelity"
+      ],
+      "paired_arms": {
+        "fold": 1,
+        "population_n": 600,
+        "survived_raw": [
+          "M3_w3_snr_and_color_consistency_filter"
+        ],
+        "failed_raw": [
+          "M1_vtan55_kinematic_filter",
+          "M2_pm_epoch_offset_photobomber_filter",
+          "M4_ruwe_and_galactic_lat_filter"
+        ],
+        "audited_downgrades": [
+          "C08_30yr_proper_motion_overlay_and_survey_fidelity",
+          "M3_w3_snr_and_color_consistency_filter"
+        ],
+        "auditor_note": "M3 cleared raw ratchet (p=1.71e-49) but was downgraded on Author != Auditor review for stale label/code mismatch (& W1-W3 >= 0.5 uncoded, would hard-fail drift=-0.9905) and Stratum B G<11 brightness confound (Stratum A M-dwarf Fisher p=0.179 NS; passes 4/4 target false positives)."
+      },
+      "verified_key_numbers": {
+        "targets_meeting_vtan_gt_55": 0,
+        "target_vtan_km_s": [35.9, 35.44, 27.17, 11.87],
+        "target_bensby_td_over_d_range": [0.0129, 0.0368],
+        "m1_clean_w4_killed": 86,
+        "m1_clean_w4_total": 105,
+        "m1_clean_w4_killed_pct": 81.9,
+        "m1_stratum_a_clean_mdwarfs_killed_pct": 100.0,
+        "stratum_a_raw_w4_artifacts": 495,
+        "stratum_a_total": 500,
+        "star1_ebv_sfd": 0.3957,
+        "star1_iras100_mjy_sr": 17.04,
+        "star2_gaia_id": "6369814255228361216",
+        "star2_ebv_sfd": 0.0531,
+        "star2_w4_snr": 3.4,
+        "star2_unwise_w4_peak_sep_arcsec": 5.83,
+        "star2_unwise_w4_contrast_iqr": 1.88,
+        "star2_ls_dr10_uncatalogued_red_sources": 3,
+        "star3_primary_galaxy_sep_arcsec": 14.33,
+        "star3_primary_galaxy_w4_wing_pct": 1.92,
+        "star3_companion_2masxi_sep_arcsec": 11.37,
+        "star3_companion_overlap_pct": 8.3,
+        "star3_unwise_w4_center_mean": -3569,
+        "star4_ebv_sfd": 0.3082,
+        "star4_iras100_mjy_sr": 20.11,
+        "wise_panels_with_red_2010_circle": 0,
+        "wise_panels_with_cyan_only_at_2010_center": 8,
+        "wise_panels_total": 8
+      },
+      "disclosed_frozen_script_defects": [
+        "C08 pixel detector clipped Star #1 yellow-background cyan rings (audited downgrade to context_failed_1x).",
+        "M3 stale context string (& W1-W3 >= 0.5) and Stratum B brightness confound (audited downgrade to context_failed_1x).",
+        "C07 frozen NED query self-matched Star #2 (retracted: 0 true catalog neighbors <= 15 arcsec; C07 still fails on W4 offset, 1.88 IQR contrast, and 3 faint red LS-DR10 sources).",
+        "C05 frozen NED type filter missed blank-type companion 2MASXi J2310480+292722 at 11.37 arcsec."
+      ]
+    },
+    {
+      "audit_id": "x_post3_2131875326892429718",
+      "category": "astronomical_x_post",
+      "target_url": "https://x.com/chiefofautism/status/2131875326892429718",
+      "target_created_utc": "2026-12-12T22:14:20Z",
+      "target_object": "Gaia DR3 1227155036451758208",
+      "source_anchors": {
+        "local_dir_id": "<local-results>/blind_x_post3_2131875326892429718",
+        "report_sha256": "dabc154b51faca7f70b0d970bb51e5b9accaac43bf7eea819756d3744111391e",
+        "dir_sha256sums_sha256": "edcd061c18e0894ff396e6f8dd581f7716f7656cbbbd36c8760a2cd5e9c10fb6",
+        "prereg_sha256": "6ae4edbdb99142eceadf37f3d17e8cb640fd357951f0a6a328cfe135677e5a58",
+        "paired_ratchet_manifest_sha256": "0c27387a8eb954c7f852a4213c3e43d37b791f43a1b72224093d8d00c1f9f410",
+        "paired_ratchet_verified": true
+      },
+      "counts": {
+        "atomic_claims_total": 9,
+        "atomic_claims_survived": 5,
+        "atomic_claims_context_failed_1x": 4,
+        "paired_arms_total": 4,
+        "paired_arms_raw_pass_screen": 1,
+        "paired_arms_post_audit_survived": 1,
+        "paired_arms_raw_failed": 3,
+        "paired_arms_post_audit_failed": 3
+      },
+      "survived_ids": [
+        "C01_identity_distance_sky",
+        "C02_catalog_k7v_ruwe_cmd",
+        "C03_mature_single_star_inference",
+        "C04_gaia_variability_not_in_varcat",
+        "C06_mid_ir_thermal_excess_sed"
+      ],
+      "context_failed_1x_ids": [
+        "C05_optical_dimming_occulting_material",
+        "C07_cv_isolation_no_contaminant",
+        "C08_zero_prior_papers_uncataloged",
+        "C09_sole_survivor_435ly_new_filter"
+      ],
+      "paired_arms": {
+        "fold": 1,
+        "alpha": 0.001,
+        "survived_raw": [
+          "arm4_ruwe_singleness_vs_close_binary"
+        ],
+        "failed_raw": [
+          "arm1_chromaticity_rule_vs_null",
+          "arm2_cv_contrast_vs_subbeam_dog",
+          "arm3_lightcurve_dip_vs_periodic_null"
+        ],
+        "auditor_note": "arm4 cleared vs 50% constant-prior dummy (209/54, p=1.07e-22) but leaks 59.7% of P<=10d, 69.4% of P<=5d, and 29.3% of q>=0.95 close binaries at RUWE<=1.05."
+      },
+      "verified_key_numbers": {
+        "dist_ly": 344.134,
+        "gal_b_deg": 66.193,
+        "ruwe": 0.9925,
+        "gaia_v_bp_pct": 9.887,
+        "gaia_v_g_pct": 8.106,
+        "gaia_v_rp_pct": 7.447,
+        "w3_snr": 44.9,
+        "w4_snr": 17.8,
+        "unwise_w3_centroid_arcsec": 0.169,
+        "unwise_w4_centroid_arcsec": 0.269,
+        "unwise_w3_peak_over_mad": 66.6,
+        "unwise_w4_peak_over_mad": 20.42,
+        "claimed_w4_contrast": 63.8,
+        "decals_south_dirty_halo_sep_arcsec": 5.404,
+        "tess_s50_cadences": 2141,
+        "tess_s50_rms_pct": 0.3,
+        "tess_s50_dips_gt_5sigma": 0,
+        "arm1_starspot_fp_count": 250,
+        "arm1_starspot_total": 250,
+        "arm2_subbeam_hotdog_fp_count": 250,
+        "arm2_subbeam_hotdog_total": 250,
+        "arm4_close_binary_p_le_10d_leak_pct": 59.7,
+        "arm4_close_binary_p_le_5d_leak_pct": 69.4,
+        "elg4_precedence_hours": 58.5,
+        "gaia_435ly_scanned": 100734,
+        "clean_ms_survivors_abs_b_ge_20": 26,
+        "clean_ms_survivors_abs_b_ge_30": 12,
+        "clean_ms_survivors_abs_b_ge_60": 2
+      },
+      "disclosed_frozen_script_defects": [
+        "arm3 paired sorted order statistics of an autocorrelated time series (invalidating naive McNemar p=3.44e-13; C05 fails independently on Cody M < +0.25, TESS 0.30% flat RMS, brightening wave, and arm1).",
+        "Tautological null_toggle_diff self-subtraction in frozen script.",
+        "NED, NOIRLab LS-DR10 Tractor, NEOWISE-R TAP, and VizieR all-catalogs timed out/returned HTTP 400/503 during live run (unWISE FITS and DECaLS South closed in forensic_audit_closures.json)."
+      ]
+    },
+    {
+      "audit_id": "x_post4_2131876974645608630",
+      "category": "astronomical_x_post",
+      "target_url": "https://x.com/chiefofautism/status/2131876974645608630",
+      "target_created_utc": "2026-12-12T22:20:53Z",
+      "target_object": "Gaia DR3 1227155036451758208",
+      "source_anchors": {
+        "local_dir_id": "<local-results>/blind_x_post4_2131876974645608630",
+        "report_sha256": "d73e4d36e4ebe43079cb44325542be73e984eb26323bed23702016982501b34a",
+        "dir_sha256sums_sha256": "f752e8e17177d52ef3eee28ffad5d1834456fbb67487bc4f3fecf95bc171d2e0",
+        "prereg_sha256": "50481418a88ccdf8895cc7551d6c7e7595231e906e34079dd9bf3cddfeb6c7ef",
+        "paired_ratchet_manifest_sha256": "334e27d966a3c6780f29bf23b16fa549893c9f9dfc790ee7d551fe82c8711e4d",
+        "paired_ratchet_verified": true
+      },
+      "counts": {
+        "atomic_claims_total": 7,
+        "atomic_claims_survived": 1,
+        "atomic_claims_context_failed_1x": 6,
+        "paired_arms_total": 5,
+        "paired_arms_raw_pass_screen": 2,
+        "paired_arms_post_audit_survived": 2,
+        "paired_arms_raw_failed": 3,
+        "paired_arms_post_audit_failed": 3
+      },
+      "survived_ids": [
+        "C6_22um_thermal_glow_17_2x"
+      ],
+      "context_failed_1x_ids": [
+        "C1_ztf_sample_and_identity",
+        "C2_uncataloged_zero_papers",
+        "C3_aperiodic_plunges_20_28pct",
+        "C4_achromatic_opaque_material",
+        "C5_boyajian_bowl_10x_deeper",
+        "C7_extreme_debris_disk_hypothesis"
+      ],
+      "paired_arms": {
+        "fold": 1,
+        "alpha": 0.001,
+        "survived_raw": [
+          "arm1_c3_ztf_plunges_vs_field_controls",
+          "arm5_c5_secular_bowl_10x_boyajian"
+        ],
+        "failed_raw": [
+          "arm2_c3_aperiodic_vs_short_periodic",
+          "arm3_c4a_optical_achromatic_vs_thin_dust",
+          "arm4_c4b_ir_neowise_lockstep_dimming"
+        ],
+        "auditor_note": "arm1 (195/0, n=1423) and arm5 (179/0, n=624) cleared raw exposure-level screen, but autocorrelation (rho1=0.956-0.964, tau=232.8 d) deflates 30-day block McNemar to 7/0 (p=0.015625 > 0.0002 Holm cutoff); empirical ctrl2-vs-ctrl1 confirmed 0/1,354 and 0/607 false dips."
+      },
+      "verified_key_numbers": {
+        "corrupted_ztf_expid": 154841694,
+        "corrupted_expid_mjd": 59302.4169444,
+        "corrupted_expid_target_chi": 10.94,
+        "corrupted_expid_target_sharp": 0.877,
+        "corrupted_expid_target_delta_mag": 1.835,
+        "corrupted_expid_ctrl1_drop_mag": 2.4,
+        "corrupted_expid_ctrl2_drop_mag": 1.7,
+        "std_zg_clean_mag": 0.1108,
+        "std_zr_with_bad_frame_mag": 0.1112,
+        "std_zr_clean_mag": 0.0891,
+        "std_zi_clean_mag": 0.0701,
+        "deming_dg_over_dr": 1.267,
+        "deming_30d_block_ci": [1.22, 1.329],
+        "atlas_rms_c_over_o": 1.58,
+        "neowise_epochs": 302,
+        "neowise_delta_w1_mag": 0.0215,
+        "neowise_delta_w2_mag": 0.008,
+        "neowise_dips_ge_15pct": 0,
+        "neowise_arm4_n": 86,
+        "drw_tau_days": 232.8,
+        "drw_p_bowl": 0.398,
+        "block_30d_mcnemar_p": 0.015625,
+        "unwise_w3_minus_w1_arcsec": 0.2234,
+        "unwise_w4_minus_w1_arcsec": 0.6923,
+        "vbroad_km_s": 12.38
+      },
+      "disclosed_frozen_script_defects": [
+        "CRITICAL: Exposure-level McNemar in arm1/arm5 treated autocorrelated epochs (rho1=0.956-0.964) as i.i.d.; 30-day block McNemar gives 7/0 (p=0.015625).",
+        "CRITICAL: Frozen null-toggle predicates were tautological (re-verified empirically in auditor_followup_checks.json: 0/1,354 and 0/607).",
+        "CRITICAL: arm2 failed Fold 1 due to unmasked 1-day Palomar diurnal alias (P=0.996 d) and asymmetric CV.",
+        "Unmatched seasonal medians inflated bowl g/r to 1.449 (matched-pair 1.391 / Deming 1.267); arm3 p10 baseline offset reversed to 38/166 under recovery baseline."
+      ]
+    },
+    {
+      "audit_id": "poincare_em_pdf_20261212",
+      "category": "math_and_physics_pdf",
+      "target_title": "The Intrinsic Geometry of Electromagnetism Is the Poincare Homology Sphere",
+      "target_pdf_sha256": "042e4de4cad525a66dbae6692657ff031c99121856b6e044081e44c0bf2388a8",
+      "target_pdf_pages": 29,
+      "target_pdf_bytes": 982831,
+      "source_anchors": {
+        "local_dir_id": "<local-results>/blind_poincare_em_eval_20261212",
+        "report_sha256": "ceb70f3b8f5cc439e582b261f994b9892c1bcb8f03042ba0e4ade0a6c4f64066",
+        "results_summary_sha256": "b5f4ab4f9f7b49453b22ddf1b47a9b81c6a64b50a8e935af6dfb61767e20ae5d",
+        "dir_sha256sums_sha256": "3d6b85e3e4734e71884aebd2dea4caad329e7f1ebff896995265965fd9a0a114"
+      },
+      "counts": {
+        "stack_areas_total": 8,
+        "stack_areas_survived_for_glass_test": 0,
+        "stack_areas_context_failed_1x": 8,
+        "cpu_unit_tests_passed": 18,
+        "cpu_unit_tests_total": 18,
+        "gpu_spend_usd": 0.0
+      },
+      "verified_key_numbers": {
+        "subgroup_counterexamples_count": 7,
+        "subgroup_descent_max_err": 2.322e-16,
+        "page1_em_sec_over_u": 2.0,
+        "page3_flrw_sec_over_u": -1.0,
+        "davenport_heilbronn_fe_rel_err": 1.801e-14,
+        "davenport_heilbronn_offline_zero_re_z": 0.3085171825,
+        "davenport_heilbronn_abs_f_at_zero": 3.21e-15,
+        "table2_integer_rows_of_60": 1,
+        "table2_negative_x_rows_of_60": 15,
+        "table2_proton_sigma_pull": 2075042.88,
+        "table2_electron_sigma_pull": 647655.85,
+        "table2_muon_sigma_pull": 57241.49,
+        "table2_neutron_sigma_pull": 927.12,
+        "table2_w_boson_sigma_pull": 40.08,
+        "table2_grammar_size": 9560,
+        "canonical25_e_star_median_pct": 0.0451,
+        "canonical25_null_600_1200_median_pct": 0.041,
+        "canonical25_null_600_1200_p_median": 0.6484,
+        "canonical25_null_100_5000_median_pct": 0.0446,
+        "canonical25_null_100_5000_p_median": 0.5137,
+        "cmb_t_xi_k": 2.7266555,
+        "cmb_fixsen_sigma": 2.0623,
+        "cmb_fixsen_two_sided_p": 0.0392,
+        "poincare_em_verify_wall_s": 3.56,
+        "poincare_em_verify_peak_rss_mib": 88.2,
+        "quant_600cell_gauss_45bpw_sqnr_db": 11.616,
+        "quant_nvfp4_gauss_45bpw_sqnr_db": 20.414,
+        "quant_q4_0_gauss_45bpw_sqnr_db": 20.928,
+        "quant_600cell_3bpw_gauss_hadamard_raw_db": [11.59, 11.46, 11.4],
+        "quant_lloydmax_3bpw_gauss_hadamard_raw_db": [14.65, 13.18, 10.98],
+        "quant_uniform_int3_325bpw_gauss_hadamard_raw_db": [14.23, 14.39, 11.25],
+        "quant_tcq_exl3_gauss_2bpw_sqnr_db": 10.148,
+        "quant_kmeans4d_gauss_2bpw_sqnr_db": 9.78,
+        "quant_600cell_gauss_2bpw_sqnr_db": 9.688,
+        "s5_to_istar_valid_homomorphisms": 2,
+        "s5_to_istar_max_image_size": 2,
+        "s5_len32_istar_empirical_acc": 0.025,
+        "s5_len32_su2_bayes_ceiling": 0.016667,
+        "s5_len32_householder_exact_acc": 1.0,
+        "platos_key_d64_svd_1024_r2": 0.4797,
+        "platos_key_d64_hlinear_1024_r2": 0.257,
+        "platos_key_d64_istar_1024_r2": 0.239,
+        "platos_key_d64_full_ridge_r2": 0.9982,
+        "rank1_lora_quat_energy_retained": 0.25,
+        "fock_prime_tests_to_isolate_1_in_1e6": 78498
+      }
+    },
+    {
+      "audit_id": "mit_drew_abc_eval_20261212",
+      "category": "formal_verification_audit",
+      "target_url": "https://math.mit.edu/~drew/abc/",
+      "target_html_sha256": "9a99d88c6a84f723851caa3b18a62a9b8960e6d8f285287462e3f4ebdc63e07a",
+      "upstream_repo_commit": "openai/math@0a7d702ba75db81ba09de7600adeefcd637588c1",
+      "source_anchors": {
+        "local_dir_id": "<local-results>/blind_mit_drew_abc_eval_20261212",
+        "report_sha256": "37076b0b54f1fb128534364c3ed0db7f4ace9a102d035219cf646b6971c94418",
+        "results_summary_sha256": "21250c72aa7d96029f62d9ffda87277615e1c2091a2a9452cd940164e891a0d6",
+        "dir_sha256sums_sha256": "c2dd787468cd344cea26f33a94371480afa9a650e069ccd3fd7280b5bb6a72f2"
+      },
+      "counts": {
+        "stack_connections_total": 11,
+        "stack_connections_survived_for_glass_test": 2,
+        "stack_connections_context_failed_1x": 9,
+        "cpu_unit_tests_passed": 22,
+        "cpu_unit_tests_total": 22,
+        "gpu_spend_usd": 0.0
+      },
+      "survived_mechanisms": [
+        "Lean V5 MetaM statement-fidelity audit of the 4 small challenge files (627 lines total, $0 GPU), targeting totalization sites (finsum, finprod, iSup, Set.ncard, run_cmd) left outside proof-term kernel checks.",
+        "Two verifier-governance invariants for frm_ratchet v0.2 and Lean V5: mandatory rejection of author-disabled checker flags (e.g. ClassicalABC.json enable_nanoda: false) and structured export/record parsing plus pristine dependency-tree hashing (preventing single-line regex wrap bugs such as timeline.txt 10-of-11 vs axioms.log 11-of-11)."
+      ],
+      "verified_key_numbers": {
+        "lean_modules_total": 1189,
+        "lean_lines_total": 248201,
+        "challenge_files_count": 4,
+        "challenge_files_lines_total": 627,
+        "leanchecker_ok_modules": 1189,
+        "lean4lean_ok_modules": 1189,
+        "mathlib_identity_trees_same": 8,
+        "mathlib_identity_oleans": 8926,
+        "build_log_warnings": 11,
+        "warned_packages_overlapping_built_closure": 0,
+        "classical_challenge_ndjson_bytes": 70445404,
+        "classical_solution_ndjson_bytes": 920430309,
+        "classical_solution_ndjson_lines": 16941260,
+        "classical_solution_sorry_ax_count": 0,
+        "classical_solution_oai_opaques_count": 2,
+        "classical_targets_alpha_equiv": 5,
+        "classical_targets_total": 5,
+        "axioms_log_standard_theorems": 11,
+        "timeline_txt_regex_undercount": 10,
+        "comparator_mismatch_type_len_chars": 861,
+        "comparator_mismatch_first_diff_char": 7207,
+        "admissibility_pairs_checked": 14400,
+        "admissibility_mismatches": 0,
+        "literature_triples_verified": 12,
+        "reyssat_1987_quality": 1.6299116841,
+        "effective_abc_grid_pairs_checked": 625,
+        "effective_abc_grid_mismatches": 0,
+        "effective_abc_min_e_all_positive_delta": 128001,
+        "effective_abc_global_min_cutoff": "3^(2^(2^(3 * 2^6400050)))",
+        "sieve_c1000_triples": 303791,
+        "sieve_c1000_triples_per_s": 5540943.8,
+        "abc_at_home_triples_q_gt_1": 23827716,
+        "quadratic_years_to_2_pow_63": "1.479e+23"
+      }
+    }
+  ]
+}

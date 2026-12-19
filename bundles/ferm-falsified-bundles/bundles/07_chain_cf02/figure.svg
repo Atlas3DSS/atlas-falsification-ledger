@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 540" width="980" height="540">
+  <style>
+    text { font-family: 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif; }
+    .title { font-size: 15px; font-weight: 700; fill: #0f172a; }
+    .sub { font-size: 11px; fill: #475569; }
+    .ptitle { font-size: 12px; font-weight: 700; fill: #1e293b; }
+    .axis { font-size: 10.2px; font-weight: 700; fill: #334155; }
+    .tick { font-size: 9.8px; fill: #475569; }
+    .val { font-size: 9.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 9.1px; fill: #475569; }
+    .foot { font-size: 9.1px; fill: #64748b; }
+  </style>
+  <rect width="980" height="540" fill="#ffffff"/>
+  <rect x="8" y="8" width="964" height="524" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="26" y="34" class="title">CF02: NIR-Only Blackbody Photosphere Bias on Cool M-Dwarfs (Candidate I &amp; n = 500)</text>
+  <text x="26" y="52" class="sub">1.6 um H- opacity minimum inflates T* by +573 to +646 K, cutting inferred L_IR/L* in half and failing 76.8% of M-dwarfs</text>
+  <rect x="822" y="18" width="134" height="26" rx="13" fill="#fef2f2" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="889" y="35" text-anchor="middle" font-size="11" font-weight="700" fill="#b91c1c">FALSIFIED [x] 1x</text>
+  <rect x="24" y="68" width="466" height="422" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="38" y="90" class="ptitle">A. Candidate I (3854090071297359616): T* &amp; L_IR/L*</text>
+  <text x="38" y="106" class="note">Uniform ratio f = L_IR / L* = gamma / (1 - gamma) across all 5 rows</text>
+  <text x="132" y="124" class="axis">Stellar Effective Temperature T* (K)</text>
+  <line x1="168.3" y1="130" x2="168.3" y2="268" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="168.3" y="282" text-anchor="middle" class="tick">3000</text>
+  <line x1="213.7" y1="130" x2="213.7" y2="268" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="213.7" y="282" text-anchor="middle" class="tick">3250</text>
+  <line x1="259.1" y1="130" x2="259.1" y2="268" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="259.1" y="282" text-anchor="middle" class="tick">3500</text>
+  <line x1="304.5" y1="130" x2="304.5" y2="268" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="304.5" y="282" text-anchor="middle" class="tick">3750</text>
+  <line x1="349.8" y1="130" x2="349.8" y2="268" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="349.8" y="282" text-anchor="middle" class="tick">4000</text>
+  <rect x="200.5" y="130" width="54.5" height="138" fill="#0f766e" opacity="0.12"/>
+  <text x="124" y="149" text-anchor="end" class="tick">Post 1 Claim</text>
+  <rect x="132" y="138" width="199.7" height="15" rx="3" fill="#dc2626"/>
+  <text x="336.7" y="149" class="val">3900 K</text>
+  <text x="124" y="175" text-anchor="end" class="tick">NIR-BB Repro</text>
+  <rect x="132" y="164" width="193.3" height="15" rx="3" fill="#d97706"/>
+  <text x="330.3" y="175" class="val">3865 K</text>
+  <text x="124" y="201" text-anchor="end" class="tick">Gaia Mono BB</text>
+  <rect x="132" y="190" width="95.7" height="15" rx="3" fill="#1d4ed8"/>
+  <text x="232.7" y="201" class="val">3327 K</text>
+  <text x="124" y="227" text-anchor="end" class="tick">True Wright+10</text>
+  <rect x="132" y="216" width="95.7" height="15" rx="3" fill="#0f766e"/>
+  <text x="232.7" y="227" class="val">3327 K</text>
+  <text x="124" y="253" text-anchor="end" class="tick">Hephaistos III</text>
+  <rect x="132" y="242" width="82.4" height="15" rx="3" fill="#0f766e"/>
+  <text x="219.4" y="253" class="val">3254+/-44 K</text>
+  <text x="132" y="310" class="axis">Uniform Fractional Luminosity L_IR / L* (%)</text>
+  <line x1="132.0" y1="316" x2="132.0" y2="454" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="132.0" y="468" text-anchor="middle" class="tick">0%</text>
+  <line x1="185.6" y1="316" x2="185.6" y2="454" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="185.6" y="468" text-anchor="middle" class="tick">5%</text>
+  <line x1="239.3" y1="316" x2="239.3" y2="454" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="239.3" y="468" text-anchor="middle" class="tick">10%</text>
+  <line x1="292.9" y1="316" x2="292.9" y2="454" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="292.9" y="468" text-anchor="middle" class="tick">15%</text>
+  <line x1="346.5" y1="316" x2="346.5" y2="454" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="346.5" y="468" text-anchor="middle" class="tick">20%</text>
+  <text x="124" y="335" text-anchor="end" class="tick">Post 1 Claim</text>
+  <rect x="132" y="324" width="72.1" height="15" rx="3" fill="#dc2626"/>
+  <text x="209.1" y="335" class="val">6.72%</text>
+  <text x="124" y="361" text-anchor="end" class="tick">NIR-BB Repro</text>
+  <rect x="132" y="350" width="74.5" height="15" rx="3" fill="#d97706"/>
+  <text x="211.5" y="361" class="val">6.94%</text>
+  <text x="124" y="387" text-anchor="end" class="tick">Gaia Mono BB</text>
+  <rect x="132" y="376" width="99.9" height="15" rx="3" fill="#1d4ed8"/>
+  <text x="236.9" y="387" class="val">9.31%</text>
+  <text x="124" y="413" text-anchor="end" class="tick">True Wright+10</text>
+  <rect x="132" y="402" width="152.7" height="15" rx="3" fill="#0f766e"/>
+  <text x="289.7" y="413" class="val">14.24%</text>
+  <text x="124" y="439" text-anchor="end" class="tick">Hephaistos III</text>
+  <rect x="132" y="428" width="157.7" height="15" rx="3" fill="#0f766e"/>
+  <line x1="240.3" y1="435.5" x2="339.0" y2="435.5" stroke="#0f172a" stroke-width="1.5"/>
+  <line x1="240.3" y1="431" x2="240.3" y2="440" stroke="#0f172a" stroke-width="1.5"/>
+  <line x1="339.0" y1="431" x2="339.0" y2="440" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="344.0" y="439" class="val">14.7+/-4.6%</text>
+  <rect x="506" y="68" width="450" height="422" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="520" y="90" class="ptitle">B. Live M-Dwarf Benchmark (n = 500 Clean Gaia x AllWISE)</text>
+  <text x="520" y="106" class="note">W3 (12 um) prediction accuracy within +/-0.15 mag &amp; residual IQR</text>
+  <line x1="562" y1="394.0" x2="932" y2="394.0" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="554" y="398.0" text-anchor="end" class="tick">0%</text>
+  <line x1="562" y1="342.0" x2="932" y2="342.0" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="554" y="346.0" text-anchor="end" class="tick">20%</text>
+  <line x1="562" y1="290.0" x2="932" y2="290.0" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="554" y="294.0" text-anchor="end" class="tick">40%</text>
+  <line x1="562" y1="238.0" x2="932" y2="238.0" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="554" y="242.0" text-anchor="end" class="tick">60%</text>
+  <line x1="562" y1="186.0" x2="932" y2="186.0" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="554" y="190.0" text-anchor="end" class="tick">80%</text>
+  <line x1="562" y1="134.0" x2="932" y2="134.0" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="554" y="138.0" text-anchor="end" class="tick">100%</text>
+  <line x1="562" y1="394" x2="932" y2="394" stroke="#334155" stroke-width="1.2"/>
+  <line x1="562" y1="134" x2="562" y2="394" stroke="#334155" stroke-width="1.2"/>
+  <rect x="581.2" y="356.3" width="54" height="37.7" rx="4" fill="#dc2626"/>
+  <text x="608.2" y="350.3" text-anchor="middle" class="val" fill="#dc2626">14.5%</text>
+  <text x="608.2" y="410" text-anchor="middle" class="tick">Single-BB</text>
+  <text x="608.2" y="422" text-anchor="middle" class="tick">(3100-3300 K)</text>
+  <rect x="673.8" y="333.7" width="54" height="60.3" rx="4" fill="#dc2626"/>
+  <text x="700.8" y="315.7" text-anchor="middle" class="val" fill="#dc2626">23.2%</text>
+  <text x="700.8" y="327.7" text-anchor="middle" class="val" fill="#dc2626">IQR 0.52m</text>
+  <text x="700.8" y="410" text-anchor="middle" class="tick">Single-BB</text>
+  <text x="700.8" y="422" text-anchor="middle" class="tick">(all 500 M)</text>
+  <rect x="766.2" y="321.7" width="54" height="72.3" rx="4" fill="#d97706"/>
+  <text x="793.2" y="303.7" text-anchor="middle" class="val" fill="#d97706">27.8%</text>
+  <text x="793.2" y="315.7" text-anchor="middle" class="val" fill="#d97706">(audit note)</text>
+  <text x="793.2" y="410" text-anchor="middle" class="tick">Uncalibrated</text>
+  <text x="793.2" y="422" text-anchor="middle" class="tick">Ks-0.20*</text>
+  <rect x="858.8" y="174.6" width="54" height="219.4" rx="4" fill="#0f766e"/>
+  <text x="885.8" y="156.6" text-anchor="middle" class="val" fill="#0f766e">84.4%</text>
+  <text x="885.8" y="168.6" text-anchor="middle" class="val" fill="#0f766e">IQR 0.15m</text>
+  <text x="885.8" y="410" text-anchor="middle" class="tick">Calibrated</text>
+  <text x="885.8" y="422" text-anchor="middle" class="tick">Ks-0.42</text>
+  <line x1="562" y1="264.0" x2="932" y2="264.0" stroke="#dc2626" stroke-dasharray="5,4" stroke-width="1.2"/>
+  <rect x="568.0" y="247.0" width="184" height="14" rx="3" fill="#ffffff" stroke="#fecaca" stroke-width="0.7"/>
+  <text x="573.0" y="257.5" text-anchor="start" font-size="9.1" font-weight="700" fill="#b91c1c">50% minimum reliability floor</text>
+  <text x="520" y="452" class="note">*Audit: frozen Ks-0.20 control had -18.3% bias (true median Ks-W3=0.42m).</text>
+  <text x="520" y="468" class="note">Cand I also fails W3 SNR (2.42, AACB) &amp; has a G=20.17 neighbor at 11.55&quot;.</text>
+  <text x="524" y="264.0" text-anchor="middle" class="axis" transform="rotate(-90 524 264.0)">Hit Rate Within +/-0.15 mag (%)</text>
+  <text x="26" y="516" class="foot">Sources: ESA Gaia DR3, 2MASS, AllWISE; Wright et al. (2010, AJ 140, 1868, arXiv:1008.0031 Table 1); Korn et al. (2026, arXiv:2607.25701 Hephaistos III).</text>
+</svg>

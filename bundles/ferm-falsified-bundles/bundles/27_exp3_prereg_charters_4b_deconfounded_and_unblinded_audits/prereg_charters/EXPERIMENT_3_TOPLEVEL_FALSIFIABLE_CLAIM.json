@@ -1,0 +1,28 @@
+{
+  "id": "EXPERIMENT_3_TOPLEVEL_FALSIFIABLE_CLAIM",
+  "status": "PRE_REGISTERED_BEFORE_EXP2_CLOSEOUT_AND_BEFORE_EXP3_EXECUTION",
+  "created_utc": "2026-12-13T19:07:30+00:00",
+  "bold_claim": {
+    "id": "H_WRAP_EXP3_EFFICIENCY_AND_YIELD",
+    "verbatim_statement": "this will generate more right plausible answers than exerpiment 1 or 2 did for less total compute and human attn",
+    "operational_claim": "Experiment 3 (recursive depth-limited Rule 0 + two-sided combinatorial/Monkey-Bound limiter + blind Evil-Mirror-Twin proper-scoring gate) will yield strictly more independently verified surviving answers than Experiment 1 AND strictly more than Experiment 2, while consuming strictly less total GPU compute AND strictly less total human attention than each comparator.",
+    "falsification_condition": "FALSIFIED immediately if Experiment 3 fails ANY of the three conjunction clauses against either Experiment 1 or Experiment 2: (1) verified_surviving_answers(Exp3) <= max(Exp1, Exp2), OR (2) total_gpu_hours(Exp3) >= min(Exp1, Exp2), OR (3) total_human_attention(Exp3) >= min(Exp1, Exp2).",
+    "on_survival_handoff": "If H_WRAP survives all three conjunction clauses after blind audit, freeze the exact surviving Experiment 3 full method and structure as the init baseline for a hypothetical Experiment 4 (subject to its own Rule 0 recursive blind hostile lit review and falsification ratchet)."
+  },
+  "evil_mirror_twin_negation": {
+    "id": "NOT_H_WRAP_EXP3_EFFICIENCY_AND_YIELD",
+    "statement": "Experiment 3 will fail to strictly dominate both Experiment 1 and Experiment 2 simultaneously on verified surviving answers, total GPU compute, and total human attention — either gate/Step-0 overhead consumes more compute/attention, or stricter blinding/multiplicity filters produce fewer or equal verified survivors."
+  },
+  "fixed_measurement_denominators": {
+    "verified_surviving_answers": "Count of pre-registered claims surviving all deterministic host gates (frm_experiment_gate.py global Holm + Russo-Zou) AND fresh Hostile Post-Run Audit (Author != Auditor, 0 CRIT / 0 MOD).",
+    "total_gpu_hours": "Sum of actual GPU wall-hours across all executed jobs from scheduler logs (including canaries, retries, and failures; zero exclusions).",
+    "total_human_attention": "Total owner turns, owner words written, and owner review artifacts opened during the experiment window, counted identically across Exp 1, Exp 2, and Exp 3.",
+    "proper_scoring_slots": "Scored via pre-run log-score, Brier score, and e-value wealth once all three experiment ledgers close blind."
+  },
+  "linked_charters": {
+    "EXPERIMENT_3A": "6bf07e4570044086477419c14c75aa9843d92525aab6d78f35d66a3e27c150e8",
+    "EXPERIMENT_3B": "014f3594850820145501be2632d6ced910a69ea8f9cc4cf31ec4439aeedce018",
+    "EXPERIMENT_3C": "e498c53f5acc8205d574ce5a1b1e8a81d65442ec5bed5caf2069077d362734f0",
+    "EXPERIMENT_3D": "afb5cdbb0453c2c2a5d5463c3dcf36e3b7caadfb7526677b36ddee3fcbda72ca"
+  }
+}

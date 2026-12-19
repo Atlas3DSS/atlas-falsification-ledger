@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 540" width="980" height="540">
+  <style>
+    text { font-family: 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif; }
+    .title { font-size: 14.8px; font-weight: 700; fill: #0f172a; }
+    .sub { font-size: 10.8px; fill: #475569; }
+    .ptitle { font-size: 12px; font-weight: 700; fill: #1e293b; }
+    .axis { font-size: 10.5px; font-weight: 700; fill: #334155; }
+    .tick { font-size: 10px; fill: #475569; }
+    .val { font-size: 9.8px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 9.3px; fill: #475569; }
+    .foot { font-size: 9.1px; fill: #64748b; }
+  </style>
+  <rect width="980" height="540" fill="#ffffff"/>
+  <rect x="8" y="8" width="964" height="524" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="26" y="34" class="title">CF17 (Seam #2): Post 3 "Sole Survivor" Refuted by 26 Stars &amp; Post 1's Target</text>
+  <text x="26" y="52" class="sub">435-ly scan finds 26 clean stars (|b|&gt;=20 deg) &amp; 2 at |b|&gt;=60 deg: Post 3's star + Post 1's M-dwarf</text>
+  <rect x="822" y="18" width="134" height="26" rx="13" fill="#fef2f2" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="889" y="35" text-anchor="middle" font-size="11" font-weight="700" fill="#b91c1c">FALSIFIED [x] 1x</text>
+  <rect x="24" y="68" width="444" height="422" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="38" y="90" class="ptitle">A. 435-ly Full-Sky Survivor Cascade (100,734 Scanned)</text>
+  <text x="38" y="106" class="note">Even the tightest |b|&gt;=60 deg cut retains 2 stars, never 1</text>
+  <line x1="186.0" y1="122" x2="186.0" y2="446" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="186.0" y="462" text-anchor="middle" class="tick">0</text>
+  <line x1="223.7" y1="122" x2="223.7" y2="446" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="223.7" y="462" text-anchor="middle" class="tick">25</text>
+  <line x1="261.5" y1="122" x2="261.5" y2="446" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="261.5" y="462" text-anchor="middle" class="tick">50</text>
+  <line x1="299.2" y1="122" x2="299.2" y2="446" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="299.2" y="462" text-anchor="middle" class="tick">75</text>
+  <line x1="336.9" y1="122" x2="336.9" y2="446" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="336.9" y="462" text-anchor="middle" class="tick">100</text>
+  <line x1="186" y1="122" x2="186" y2="446" stroke="#334155" stroke-width="1.2"/>
+  <text x="178" y="143" text-anchor="end" class="tick">Raw AB (|b|&gt;=20)</text>
+  <rect x="186" y="131" width="155.4" height="18" rx="3" fill="#64748b"/>
+  <text x="347.4" y="144" class="val" fill="#64748b">103</text>
+  <text x="178" y="184" text-anchor="end" class="tick">Clean MS (|b|&gt;=20)</text>
+  <rect x="186" y="172" width="39.2" height="18" rx="3" fill="#1d4ed8"/>
+  <text x="231.2" y="185" class="val" fill="#1d4ed8">26 (incl. TW Hya)</text>
+  <text x="178" y="225" text-anchor="end" class="tick">Clean MS (|b|&gt;=30)</text>
+  <rect x="186" y="213" width="18.1" height="18" rx="3" fill="#1d4ed8"/>
+  <text x="210.1" y="226" class="val" fill="#1d4ed8">12</text>
+  <text x="178" y="266" text-anchor="end" class="tick">Not Gaia var (|b|&gt;=30)</text>
+  <rect x="186" y="254" width="15.1" height="18" rx="3" fill="#1d4ed8"/>
+  <text x="207.1" y="267" class="val" fill="#1d4ed8">10</text>
+  <text x="178" y="307" text-anchor="end" class="tick">BP &gt; G &gt; RP (|b|&gt;=30)</text>
+  <rect x="186" y="295" width="10.6" height="18" rx="3" fill="#0f766e"/>
+  <text x="202.6" y="308" class="val" fill="#0f766e">7</text>
+  <text x="178" y="343" text-anchor="end" font-size="9.2" fill="#475569">AAAA, RUWE&lt;=1.1</text>
+  <text x="178" y="355" text-anchor="end" font-size="9.2" fill="#475569">&amp; W1-W4&gt;=3 (|b|&gt;=30)</text>
+  <rect x="186" y="336" width="6.0" height="18" rx="3" fill="#0f766e"/>
+  <text x="198.0" y="349" class="val" fill="#0f766e">4 (incl. K7V twin)</text>
+  <text x="178" y="389" text-anchor="end" class="tick">Clean MS (|b|&gt;=60)</text>
+  <rect x="186" y="377" width="4.0" height="18" rx="3" fill="#d97706"/>
+  <text x="196.0" y="390" class="val" fill="#d97706">2 (Post 3 + Post 1)</text>
+  <text x="178" y="430" text-anchor="end" class="tick">Post 3 H0 Claim</text>
+  <rect x="186" y="418" width="4.0" height="18" rx="3" fill="#dc2626"/>
+  <text x="196.0" y="431" class="val" fill="#dc2626">1 (claimed sole)</text>
+  <text x="38" y="476" class="note">Prior art: Suazo+2024, Contardo &amp; Hogg (2024), Silverberg+2018, Barber+2023.</text>
+  <rect x="484" y="68" width="472" height="422" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="498" y="90" class="ptitle">B. All 12 Clean |b| &gt;= 30 deg Survivors (435-ly Sky)</text>
+  <text x="498" y="106" class="note">Galactic latitude |b| vs. WISE W1-W4 excess (mag); Post 1 target sits at |b|=62 deg</text>
+  <rect x="822.3" y="134" width="109.7" height="280" fill="#fffbeb" opacity="0.7"/>
+  <line x1="548.0" y1="134" x2="548.0" y2="414" stroke="#e2e8f0"/>
+  <text x="548.0" y="430" text-anchor="middle" class="tick">30 deg</text>
+  <line x1="639.4" y1="134" x2="639.4" y2="414" stroke="#e2e8f0"/>
+  <text x="639.4" y="430" text-anchor="middle" class="tick">40 deg</text>
+  <line x1="730.9" y1="134" x2="730.9" y2="414" stroke="#e2e8f0"/>
+  <text x="730.9" y="430" text-anchor="middle" class="tick">50 deg</text>
+  <line x1="822.3" y1="134" x2="822.3" y2="414" stroke="#d97706" stroke-dasharray="5,4"/>
+  <text x="822.3" y="430" text-anchor="middle" class="tick">60 deg</text>
+  <line x1="913.7" y1="134" x2="913.7" y2="414" stroke="#e2e8f0"/>
+  <text x="913.7" y="430" text-anchor="middle" class="tick">70 deg</text>
+  <line x1="548" y1="414.0" x2="932" y2="414.0" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="540" y="418.0" text-anchor="end" class="tick">3.0</text>
+  <line x1="548" y1="336.2" x2="932" y2="336.2" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="540" y="340.2" text-anchor="end" class="tick">4.0</text>
+  <line x1="548" y1="258.4" x2="932" y2="258.4" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="540" y="262.4" text-anchor="end" class="tick">5.0</text>
+  <line x1="548" y1="180.7" x2="932" y2="180.7" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="540" y="184.7" text-anchor="end" class="tick">6.0</text>
+  <text x="879.1" y="148" text-anchor="middle" font-size="8.4" font-weight="700" fill="#b45309">|b|&gt;=60 (2 stars)</text>
+  <circle cx="628.5" cy="169.0" r="6.0" fill="#0f766e" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="769.3" cy="263.9" r="4.5" fill="#64748b" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="756.5" cy="270.9" r="4.5" fill="#64748b" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="796.7" cy="298.9" r="4.5" fill="#64748b" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="609.3" cy="307.4" r="4.5" fill="#64748b" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="786.6" cy="315.2" r="4.5" fill="#64748b" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="621.1" cy="322.2" r="4.5" fill="#64748b" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="665.0" cy="340.9" r="4.5" fill="#64748b" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="840.6" cy="370.4" r="6.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="615.7" cy="375.9" r="4.5" fill="#64748b" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="879.0" cy="378.2" r="6.5" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="781.1" cy="383.7" r="4.5" fill="#64748b" stroke="#ffffff" stroke-width="1.2"/>
+  <rect x="745.0" y="388.2" width="136" height="26" rx="3" fill="#ffffff" stroke="#bfdbfe" stroke-width="0.7"/>
+  <text x="877.0" y="398.2" text-anchor="end" font-size="9.2" font-weight="700" fill="#1d4ed8">Post 3 Target</text>
+  <text x="877.0" y="410.2" text-anchor="end" font-size="8.6" fill="#1d4ed8">1227155... (b=+66.2 deg)</text>
+  <rect x="672.6" y="334.4" width="164" height="26" rx="3" fill="#ffffff" stroke="#fecaca" stroke-width="0.7"/>
+  <text x="832.6" y="344.4" text-anchor="end" font-size="9.2" font-weight="700" fill="#b91c1c">Post 1 JWST M-Dwarf</text>
+  <text x="832.6" y="356.4" text-anchor="end" font-size="8.6" fill="#b91c1c">4936999... (292 ly, b=-62.0 deg)</text>
+  <rect x="635.5" y="162.5" width="212" height="14" rx="3" fill="#ffffff" stroke="#ccfbf1" stroke-width="0.7"/>
+  <text x="638.5" y="173.0" text-anchor="start" font-size="9.2" font-weight="700" fill="#0f766e">K7V Twin 4404112... (W1-W4=6.15)</text>
+  <line x1="548" y1="414" x2="932" y2="414" stroke="#334155" stroke-width="1.2"/>
+  <line x1="548" y1="134" x2="548" y2="414" stroke="#334155" stroke-width="1.2"/>
+  <text x="740.0" y="448" text-anchor="middle" class="axis">Absolute Galactic Latitude |b| (degrees)</text>
+  <text x="506" y="274.0" text-anchor="middle" class="axis" transform="rotate(-90 506 274.0)">AllWISE Color Excess W1 - W4 (mag)</text>
+  <text x="498" y="476" class="note">Post 1's own star passes v_g&gt;3% (14.7%), BP&gt;G&gt;RP, RUWE=1.09, not Gaia var, |b|=62 deg.</text>
+  <text x="26" y="516" class="foot">Sources: ESA Gaia DR3 x AllWISE full-sky TAP (100,734 stars); Suazo+2024 (MNRAS 531, 695); Contardo &amp; Hogg (2024, AJ 168, 157); Barber &amp; Mann (2023, ApJ 953, 127).</text>
+</svg>
