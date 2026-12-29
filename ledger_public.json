@@ -3026,7 +3026,7 @@
       "certifies_zero_unknowns": false
     }
   },
-  "synced_through": "2026-12-18",
+  "synced_through": "2026-12-29",
   "consolidation": {
     "purpose": "This repository is the single canonical public falsification ledger. Two former standalone repositories are merged here byte for byte at the pinned commits; the standalone repositories remain online and point back here.",
     "merged_repositories": [
@@ -3620,6 +3620,49 @@
         "source_result_file": "s0_reverse_eenah_audiocpp_atlas_20261218.json",
         "bytes": 42436,
         "sha256": "f2f2e5a39ddfaea3090ac0a27c15b5327246b608c876abdced3766439e0f761e"
+      }
+    },
+    {
+      "entry_id": "S0-20261229-01",
+      "date": "2026-12-29",
+      "title": "Monkey Trainer (M108) Bounded-Needle Two-Stop Continuous (BNTC) collar and zero-flip scale brine audit",
+      "blindness": "non-blind, S=0, chronological future split, no blind vault bits opened",
+      "verdict": "FALSIFIED on 4/5 gates (B0 boundary pulses, B2 unconstrained quadratic, B4 small-slice zero-KD Frozen-Q, B5 host-only deferral); PASSED 1/5 gate (monotone clamped linear BNTC decode collar)",
+      "gates": {
+        "MT_G1_monotone_linear_bntc_decode_collar": true,
+        "MT_G2_boundary_pulses_e3": false,
+        "MT_G3_unconstrained_quadratic_collar": false,
+        "MT_G4_small_slice_zero_kd_frozen_q": false,
+        "MT_G5_host_only_all_or_nothing_deferral": false
+      },
+      "key_metrics": {
+        "chronological_train_docs": 80,
+        "chronological_future_eval_docs": 96,
+        "eval_tokens": 237222,
+        "suffix_mutation_max_diff": 0.0,
+        "monotone_linear_bntc_net_kib_vs_fixed_1zone": -124.96,
+        "monotone_linear_bntc_net_kib_vs_2048cell_online_adaptive": -52.26,
+        "monotone_linear_bntc_param_rent_kib_2x": 2.816,
+        "unconstrained_quad_delta_kib_vs_monotone_linear": 5.12,
+        "unconstrained_quad_bit0_min_host_weight": -0.0403,
+        "small_slice_zero_kd_frozen_q_overfit_kib_min": 705.7,
+        "small_slice_zero_kd_frozen_q_overfit_kib_max": 854.9,
+        "host_only_deferral_delta_kib_vs_monotone_linear": 7.32,
+        "boundary_pulses_heldout_panel_passes": 0,
+        "boundary_pulses_heldout_panel_total": 3
+      },
+      "caveats": "Monotone clamped linear BNTC decode collar survived chronological held-out replay (0.0 suffix-mutation causality diff across three cut boundaries, -124.96 KiB net vs fixed 1-zone mixer and -52.26 KiB net atop a 2,048-cell online adaptive baseline after charging duplicated FP16 parameter bytes), while boundary pulses (0/3 panels), unconstrained quadratic polynomials (negative bit-0 weight -0.0403, +5.12 KiB worse), small-slice zero-KD Frozen-Q fine-tuning (+705.7 to +854.9 KiB overfit), and all-or-nothing host-only deferral (+7.32 KiB worse) all falsified. Reference implementation and pure-CPU tests live in Atlas3DSS/platos-toolkit/tools/monkey_trainer/. Real compiled binary latency and end-to-end archive savings remain unverified.",
+      "principal_caveat": "Monotone clamped linear BNTC decode collar survived chronological held-out replay (0.0 suffix-mutation causality diff, -52.26 KiB net atop a 2,048-cell online adaptive baseline after charging duplicated FP16 parameter bytes), while boundary pulses, unconstrained quadratic polynomials, small-slice zero-KD fine-tuning, and host-only deferral all falsified; real compiled binary latency and end-to-end archive savings remain unverified.",
+      "hardware": "NVIDIA RTX PRO 6000 Blackwell & CPU deterministic verifier",
+      "upstream_credit": {
+        "lineage": "Anderson (1972) Reference Monitor; Jacobs, Jordan, Nowlan & Hinton (1991) Adaptive Mixtures of Local Experts; Robbins & Monro (1951); Bengio, Leonard & Courville (2013) STE",
+        "reference_repo": "https://github.com/Atlas3DSS/platos-toolkit/tree/main/tools/monkey_trainer",
+        "clean_room": "Standalone pure-NumPy reference and deterministic S=0 test suite; zero third-party weights or proprietary corpus shipped."
+      },
+      "source_provenance": {
+        "source_result_file": "probe_monkey_trainer_brine_s0_results.json",
+        "bytes": 17274,
+        "sha256": "3b27a313f1b5652ed5e134f300eba6a71f81f1f2c0e86026a409451943ffe9a4"
       }
     }
   ],
